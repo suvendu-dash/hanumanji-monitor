@@ -2,67 +2,54 @@
 0-courier.sandbox.push.apple.com
 0-courier2.push.apple.com
 0-courier2.sandbox.push.apple.com
+009bw.apple.com
 012.ts.apple.com
-01hfcw.apple.com
-024.apple.com
-02ybo.apple.com
-03h6x.apple.com
-03k4mw.apple.com
-03qne.apple.com
-04zfzw.apple.com
-05pnrw.apple.com
-05qpi.apple.com
-066867origin-getsupport-prn1.apple.com
-06cpt-ads01-phobos.apple.com
-071w6w.apple.com
-07e2ww.apple.com
-082311430654377w.apple.com
-0b63cea8a2f347739.apple.com
-0b6ln.apple.com
-0cnk8w.apple.com
-0d1ax.apple.com
-0dayyw.apple.com
-0ewdp.apple.com
-0goje.apple.com
-0gqrtw.apple.com
-0hgje.apple.com
-0hkviw.apple.com
-0hpfn.apple.com
-0iknj.apple.com
-0jfd5w.apple.com
-0js1f.apple.com
-0kiqqw.apple.com
-0kyzkw.apple.com
-0l2kdw.apple.com
-0lqhzw.apple.com
-0lzaww.apple.com
-0mldew.apple.com
-0my4lw.apple.com
-0n76l.apple.com
-0ndls.apple.com
-0nqrt.apple.com
-0nr6ww.apple.com
-0nueo.apple.com
-0puqf.apple.com
-0qr7fw.apple.com
-0qvkl.apple.com
-0qyuc.apple.com
-0s5rb.apple.com
-0tv65w.apple.com
-0u8d6.apple.com
-0ver-doze.apple.com
-0vsif.apple.com
-0vujq.apple.com
-0vuql.apple.com
-0wo6v.apple.com
-0woic.apple.com
-0wtcmw.apple.com
-0x4q7.apple.com
-0xuwvw.apple.com
-0yfpypfp5.apple.com
-0yq6c.apple.com
-0yw7zw.apple.com
-0yww.apple.com
+01mistery3.apple.com
+01wetw.apple.com
+020-um-out-1-ls.apple.com
+03zwq.apple.com
+041yow.apple.com
+04bjk.apple.com
+04hmx.apple.com
+04td5.apple.com
+04z60.apple.com
+08ftkcuq-sorrel-ipmp1w.apple.com
+08ubjw.apple.com
+09v2sw.apple.com
+0brcq.apple.com
+0bxvs.apple.com
+0c3fu.apple.com
+0d2lz.apple.com
+0elwnw.apple.com
+0enmow.apple.com
+0fompw.apple.com
+0fvbow.apple.com
+0fvdd.apple.com
+0g8pr.apple.com
+0hermw.apple.com
+0ii3wlci-phobos.apple.com
+0iupx.apple.com
+0j9new.apple.com
+0k1ohw.apple.com
+0kfxaw.apple.com
+0kqz4w.apple.com
+0m2pdw.apple.com
+0ndbjw.apple.com
+0ojc5.apple.com
+0p9i7.apple.com
+0pt9y.apple.com
+0qj2edpp4a1w3bt4fg2vtn.apple.com
+0ra21w.apple.com
+0s13h.apple.com
+0sygz.apple.com
+0tzzb.apple.com
+0uio2w.apple.com
+0ujfiw.apple.com
+0vtjmw.apple.com
+0wpc2.apple.com
+0xao8w.apple.com
+0ykrjrcm-sfs-corp5.apple.com
+0zccmw.apple.com
 1-courier.push.apple.com
 1-courier.sandbox.push.apple.com
 1-courier2.push.apple.com
@@ -72,8 +59,8 @@
 10-courier.sandbox.push.apple.com
 10-courier2.push.apple.com
 10-courier2.sandbox.push.apple.com
-1005.idmsauth-uat.corp.apple.com
 100best.music.apple.com
+1065.rn1-cmacst-lapp43.rno.apple.com
 108.160.142.179.apple.com
 108.61.217.98.apple.com
 11-courier.push.apple.com
@@ -94,6 +81,7 @@
 16-courier2.push.apple.com
 16.ts.apple.com
 163.15tunes-old.apple.com
+166.st11p01ad-ext-display-cloud.iad.apple.com
 167.179.73.141.apple.com
 17-121-112-1.applebot.apple.com
 17-121-112-10.applebot.apple.com
@@ -184,6 +172,7 @@
 17-121-112-177.applebot.apple.com
 17-121-112-178.applebot.apple.com
 17-121-112-179.applebot.apple.com
+17-121-112-17y.applebot.apple.com
 17-121-112-18.applebot.apple.com
 17-121-112-180.applebot.apple.com
 17-121-112-181.applebot.apple.com
@@ -344,8 +333,8 @@
 17-121-112-91.applebot.apple.com
 17-121-112-92.applebot.apple.com
 17-121-112-93.applebot.apple.com
+17-121-112-93w.applebot.apple.com
 17-121-112-94.applebot.apple.com
-17-121-112-94w.applebot.apple.com
 17-121-112-95.applebot.apple.com
 17-121-112-96.applebot.apple.com
 17-121-112-97.applebot.apple.com
@@ -415,7 +404,6 @@
 17-121-113-153.applebot.apple.com
 17-121-113-154.applebot.apple.com
 17-121-113-155.applebot.apple.com
-17-121-113-155y.applebot.apple.com
 17-121-113-156.applebot.apple.com
 17-121-113-157.applebot.apple.com
 17-121-113-158.applebot.apple.com
@@ -440,6 +428,7 @@
 17-121-113-175.applebot.apple.com
 17-121-113-176.applebot.apple.com
 17-121-113-177.applebot.apple.com
+17-121-113-177y.applebot.apple.com
 17-121-113-178.applebot.apple.com
 17-121-113-179.applebot.apple.com
 17-121-113-18.applebot.apple.com
@@ -476,13 +465,13 @@
 17-121-113-207.applebot.apple.com
 17-121-113-208.applebot.apple.com
 17-121-113-209.applebot.apple.com
-17-121-113-209y.applebot.apple.com
 17-121-113-21.applebot.apple.com
 17-121-113-210.applebot.apple.com
 17-121-113-211.applebot.apple.com
 17-121-113-212.applebot.apple.com
 17-121-113-213.applebot.apple.com
 17-121-113-214.applebot.apple.com
+17-121-113-214y.applebot.apple.com
 17-121-113-215.applebot.apple.com
 17-121-113-216.applebot.apple.com
 17-121-113-217.applebot.apple.com
@@ -591,6 +580,7 @@
 17-121-113-80.applebot.apple.com
 17-121-113-81.applebot.apple.com
 17-121-113-82.applebot.apple.com
+17-121-113-82w.applebot.apple.com
 17-121-113-83.applebot.apple.com
 17-121-113-84.applebot.apple.com
 17-121-113-85.applebot.apple.com
@@ -703,7 +693,6 @@
 17-121-114-180.applebot.apple.com
 17-121-114-181.applebot.apple.com
 17-121-114-182.applebot.apple.com
-17-121-114-182y.applebot.apple.com
 17-121-114-183.applebot.apple.com
 17-121-114-184.applebot.apple.com
 17-121-114-185.applebot.apple.com
@@ -727,6 +716,7 @@
 17-121-114-200.applebot.apple.com
 17-121-114-201.applebot.apple.com
 17-121-114-202.applebot.apple.com
+17-121-114-202y.applebot.apple.com
 17-121-114-203.applebot.apple.com
 17-121-114-204.applebot.apple.com
 17-121-114-205.applebot.apple.com
@@ -978,7 +968,6 @@
 17-121-115-197.applebot.apple.com
 17-121-115-198.applebot.apple.com
 17-121-115-199.applebot.apple.com
-17-121-115-199y.applebot.apple.com
 17-121-115-2.applebot.apple.com
 17-121-115-20.applebot.apple.com
 17-121-115-200.applebot.apple.com
@@ -996,6 +985,7 @@
 17-121-115-211.applebot.apple.com
 17-121-115-212.applebot.apple.com
 17-121-115-213.applebot.apple.com
+17-121-115-213y.applebot.apple.com
 17-121-115-214.applebot.apple.com
 17-121-115-215.applebot.apple.com
 17-121-115-216.applebot.apple.com
@@ -1107,6 +1097,7 @@
 17-121-115-82.applebot.apple.com
 17-121-115-83.applebot.apple.com
 17-121-115-84.applebot.apple.com
+17-121-115-84w.applebot.apple.com
 17-121-115-85.applebot.apple.com
 17-121-115-86.applebot.apple.com
 17-121-115-87.applebot.apple.com
@@ -1146,7 +1137,6 @@
 17-121-116-116.applebot.apple.com
 17-121-116-117.applebot.apple.com
 17-121-116-118.applebot.apple.com
-17-121-116-118y.applebot.apple.com
 17-121-116-119.applebot.apple.com
 17-121-116-12.applebot.apple.com
 17-121-116-120.applebot.apple.com
@@ -1267,6 +1257,7 @@
 17-121-116-224.applebot.apple.com
 17-121-116-225.applebot.apple.com
 17-121-116-226.applebot.apple.com
+17-121-116-226y.applebot.apple.com
 17-121-116-227.applebot.apple.com
 17-121-116-228.applebot.apple.com
 17-121-116-229.applebot.apple.com
@@ -1350,6 +1341,7 @@
 17-121-116-7.applebot.apple.com
 17-121-116-70.applebot.apple.com
 17-121-116-71.applebot.apple.com
+17-121-116-71w.applebot.apple.com
 17-121-116-72.applebot.apple.com
 17-121-116-73.applebot.apple.com
 17-121-116-74.applebot.apple.com
@@ -1515,7 +1507,6 @@
 17-121-117-217.applebot.apple.com
 17-121-117-218.applebot.apple.com
 17-121-117-219.applebot.apple.com
-17-121-117-219y.applebot.apple.com
 17-121-117-22.applebot.apple.com
 17-121-117-220.applebot.apple.com
 17-121-117-221.applebot.apple.com
@@ -1725,6 +1716,7 @@
 17-121-118-175.applebot.apple.com
 17-121-118-176.applebot.apple.com
 17-121-118-177.applebot.apple.com
+17-121-118-177y.applebot.apple.com
 17-121-118-178.applebot.apple.com
 17-121-118-179.applebot.apple.com
 17-121-118-18.applebot.apple.com
@@ -1906,7 +1898,6 @@
 17-121-119-107.applebot.apple.com
 17-121-119-108.applebot.apple.com
 17-121-119-109.applebot.apple.com
-17-121-119-10u.applebot.apple.com
 17-121-119-11.applebot.apple.com
 17-121-119-110.applebot.apple.com
 17-121-119-111.applebot.apple.com
@@ -1959,7 +1950,6 @@
 17-121-119-154.applebot.apple.com
 17-121-119-155.applebot.apple.com
 17-121-119-156.applebot.apple.com
-17-121-119-156y.applebot.apple.com
 17-121-119-157.applebot.apple.com
 17-121-119-158.applebot.apple.com
 17-121-119-159.applebot.apple.com
@@ -2370,7 +2360,6 @@
 17-121-120-63.applebot.apple.com
 17-121-120-64.applebot.apple.com
 17-121-120-65.applebot.apple.com
-17-121-120-65w.applebot.apple.com
 17-121-120-66.applebot.apple.com
 17-121-120-67.applebot.apple.com
 17-121-120-68.applebot.apple.com
@@ -2396,6 +2385,7 @@
 17-121-120-86.applebot.apple.com
 17-121-120-87.applebot.apple.com
 17-121-120-88.applebot.apple.com
+17-121-120-88w.applebot.apple.com
 17-121-120-89.applebot.apple.com
 17-121-120-9.applebot.apple.com
 17-121-120-90.applebot.apple.com
@@ -2454,6 +2444,7 @@
 17-121-121-137.applebot.apple.com
 17-121-121-138.applebot.apple.com
 17-121-121-139.applebot.apple.com
+17-121-121-13y.applebot.apple.com
 17-121-121-14.applebot.apple.com
 17-121-121-140.applebot.apple.com
 17-121-121-141.applebot.apple.com
@@ -2576,6 +2567,7 @@
 17-121-121-247.applebot.apple.com
 17-121-121-248.applebot.apple.com
 17-121-121-249.applebot.apple.com
+17-121-121-24y.applebot.apple.com
 17-121-121-25.applebot.apple.com
 17-121-121-250.applebot.apple.com
 17-121-121-251.applebot.apple.com
@@ -2596,7 +2588,6 @@
 17-121-121-35.applebot.apple.com
 17-121-121-36.applebot.apple.com
 17-121-121-37.applebot.apple.com
-17-121-121-37w.applebot.apple.com
 17-121-121-38.applebot.apple.com
 17-121-121-39.applebot.apple.com
 17-121-121-4.applebot.apple.com
@@ -2625,6 +2616,7 @@
 17-121-121-60.applebot.apple.com
 17-121-121-61.applebot.apple.com
 17-121-121-62.applebot.apple.com
+17-121-121-62w.applebot.apple.com
 17-121-121-63.applebot.apple.com
 17-121-121-64.applebot.apple.com
 17-121-121-65.applebot.apple.com
@@ -2664,6 +2656,7 @@
 17-121-121-96.applebot.apple.com
 17-121-121-97.applebot.apple.com
 17-121-121-98.applebot.apple.com
+17-121-121-98w.applebot.apple.com
 17-121-121-99.applebot.apple.com
 17-121-122-0.applebot.apple.com
 17-121-122-1.applebot.apple.com
@@ -2717,6 +2710,7 @@
 17-121-122-142.applebot.apple.com
 17-121-122-143.applebot.apple.com
 17-121-122-144.applebot.apple.com
+17-121-122-144y.applebot.apple.com
 17-121-122-145.applebot.apple.com
 17-121-122-146.applebot.apple.com
 17-121-122-147.applebot.apple.com
@@ -2738,6 +2732,7 @@
 17-121-122-161.applebot.apple.com
 17-121-122-162.applebot.apple.com
 17-121-122-163.applebot.apple.com
+17-121-122-163y.applebot.apple.com
 17-121-122-164.applebot.apple.com
 17-121-122-165.applebot.apple.com
 17-121-122-166.applebot.apple.com
@@ -2747,6 +2742,7 @@
 17-121-122-17.applebot.apple.com
 17-121-122-170.applebot.apple.com
 17-121-122-171.applebot.apple.com
+17-121-122-171y.applebot.apple.com
 17-121-122-172.applebot.apple.com
 17-121-122-173.applebot.apple.com
 17-121-122-174.applebot.apple.com
@@ -2844,6 +2840,7 @@
 17-121-122-27.applebot.apple.com
 17-121-122-28.applebot.apple.com
 17-121-122-29.applebot.apple.com
+17-121-122-2y.applebot.apple.com
 17-121-122-3.applebot.apple.com
 17-121-122-30.applebot.apple.com
 17-121-122-31.applebot.apple.com
@@ -2875,7 +2872,6 @@
 17-121-122-55.applebot.apple.com
 17-121-122-56.applebot.apple.com
 17-121-122-57.applebot.apple.com
-17-121-122-57w.applebot.apple.com
 17-121-122-58.applebot.apple.com
 17-121-122-59.applebot.apple.com
 17-121-122-6.applebot.apple.com
@@ -2946,7 +2942,6 @@
 17-121-123-117.applebot.apple.com
 17-121-123-118.applebot.apple.com
 17-121-123-119.applebot.apple.com
-17-121-123-119y.applebot.apple.com
 17-121-123-12.applebot.apple.com
 17-121-123-120.applebot.apple.com
 17-121-123-121.applebot.apple.com
@@ -3229,7 +3224,6 @@
 17-121-124-140.applebot.apple.com
 17-121-124-141.applebot.apple.com
 17-121-124-142.applebot.apple.com
-17-121-124-142y.applebot.apple.com
 17-121-124-143.applebot.apple.com
 17-121-124-144.applebot.apple.com
 17-121-124-145.applebot.apple.com
@@ -3264,6 +3258,7 @@
 17-121-124-171.applebot.apple.com
 17-121-124-172.applebot.apple.com
 17-121-124-173.applebot.apple.com
+17-121-124-173y.applebot.apple.com
 17-121-124-174.applebot.apple.com
 17-121-124-175.applebot.apple.com
 17-121-124-176.applebot.apple.com
@@ -3578,6 +3573,7 @@
 17-121-125-223.applebot.apple.com
 17-121-125-224.applebot.apple.com
 17-121-125-225.applebot.apple.com
+17-121-125-225y.applebot.apple.com
 17-121-125-226.applebot.apple.com
 17-121-125-227.applebot.apple.com
 17-121-125-228.applebot.apple.com
@@ -3716,7 +3712,6 @@
 17-121-126-117.applebot.apple.com
 17-121-126-118.applebot.apple.com
 17-121-126-119.applebot.apple.com
-17-121-126-119y.applebot.apple.com
 17-121-126-12.applebot.apple.com
 17-121-126-120.applebot.apple.com
 17-121-126-121.applebot.apple.com
@@ -3749,6 +3744,7 @@
 17-121-126-146.applebot.apple.com
 17-121-126-147.applebot.apple.com
 17-121-126-148.applebot.apple.com
+17-121-126-148y.applebot.apple.com
 17-121-126-149.applebot.apple.com
 17-121-126-15.applebot.apple.com
 17-121-126-150.applebot.apple.com
@@ -3785,7 +3781,6 @@
 17-121-126-179.applebot.apple.com
 17-121-126-18.applebot.apple.com
 17-121-126-180.applebot.apple.com
-17-121-126-180w.applebot.apple.com
 17-121-126-181.applebot.apple.com
 17-121-126-182.applebot.apple.com
 17-121-126-183.applebot.apple.com
@@ -3851,7 +3846,6 @@
 17-121-126-237.applebot.apple.com
 17-121-126-238.applebot.apple.com
 17-121-126-239.applebot.apple.com
-17-121-126-239y.applebot.apple.com
 17-121-126-24.applebot.apple.com
 17-121-126-240.applebot.apple.com
 17-121-126-241.applebot.apple.com
@@ -3879,6 +3873,7 @@
 17-121-126-31.applebot.apple.com
 17-121-126-32.applebot.apple.com
 17-121-126-33.applebot.apple.com
+17-121-126-33w.applebot.apple.com
 17-121-126-34.applebot.apple.com
 17-121-126-35.applebot.apple.com
 17-121-126-36.applebot.apple.com
@@ -3944,7 +3939,6 @@
 17-121-126-90.applebot.apple.com
 17-121-126-91.applebot.apple.com
 17-121-126-92.applebot.apple.com
-17-121-126-92w.applebot.apple.com
 17-121-126-93.applebot.apple.com
 17-121-126-94.applebot.apple.com
 17-121-126-95.applebot.apple.com
@@ -4009,6 +4003,7 @@
 17-121-127-147.applebot.apple.com
 17-121-127-148.applebot.apple.com
 17-121-127-149.applebot.apple.com
+17-121-127-149y.applebot.apple.com
 17-121-127-15.applebot.apple.com
 17-121-127-150.applebot.apple.com
 17-121-127-151.applebot.apple.com
@@ -4034,6 +4029,7 @@
 17-121-127-17.applebot.apple.com
 17-121-127-170.applebot.apple.com
 17-121-127-171.applebot.apple.com
+17-121-127-171y.applebot.apple.com
 17-121-127-172.applebot.apple.com
 17-121-127-173.applebot.apple.com
 17-121-127-174.applebot.apple.com
@@ -4067,7 +4063,6 @@
 17-121-127-2.applebot.apple.com
 17-121-127-20.applebot.apple.com
 17-121-127-200.applebot.apple.com
-17-121-127-200w.applebot.apple.com
 17-121-127-201.applebot.apple.com
 17-121-127-202.applebot.apple.com
 17-121-127-203.applebot.apple.com
@@ -4131,7 +4126,6 @@
 17-121-127-27.applebot.apple.com
 17-121-127-28.applebot.apple.com
 17-121-127-29.applebot.apple.com
-17-121-127-29w.applebot.apple.com
 17-121-127-3.applebot.apple.com
 17-121-127-30.applebot.apple.com
 17-121-127-31.applebot.apple.com
@@ -4255,7 +4249,6 @@
 17-142-151-221.applebot.apple.com
 17-142-151-247.applebot.apple.com
 17-142-151-64.applebot.apple.com
-17-142-151-64y.applebot.apple.com
 17-142-151-76.applebot.apple.com
 17-142-152-10.applebot.apple.com
 17-142-152-126.applebot.apple.com
@@ -4303,7 +4296,6 @@
 17-142-154-235.applebot.apple.com
 17-142-154-250.applebot.apple.com
 17-142-154-27.applebot.apple.com
-17-142-154-27y.applebot.apple.com
 17-142-154-31.applebot.apple.com
 17-142-154-35.applebot.apple.com
 17-142-154-36.applebot.apple.com
@@ -4433,7 +4425,6 @@
 17-22-237-10.applebot.apple.com
 17-22-237-100.applebot.apple.com
 17-22-237-101.applebot.apple.com
-17-22-237-101q.applebot.apple.com
 17-22-237-102.applebot.apple.com
 17-22-237-103.applebot.apple.com
 17-22-237-104.applebot.apple.com
@@ -4488,6 +4479,7 @@
 17-22-237-149.applebot.apple.com
 17-22-237-15.applebot.apple.com
 17-22-237-150.applebot.apple.com
+17-22-237-150u.applebot.apple.com
 17-22-237-151.applebot.apple.com
 17-22-237-152.applebot.apple.com
 17-22-237-153.applebot.apple.com
@@ -4611,7 +4603,6 @@
 17-22-237-3.applebot.apple.com
 17-22-237-30.applebot.apple.com
 17-22-237-31.applebot.apple.com
-17-22-237-31s.applebot.apple.com
 17-22-237-32.applebot.apple.com
 17-22-237-33.applebot.apple.com
 17-22-237-34.applebot.apple.com
@@ -4685,7 +4676,6 @@
 17-22-237-97.applebot.apple.com
 17-22-237-98.applebot.apple.com
 17-22-237-99.applebot.apple.com
-17-22-237-9w.applebot.apple.com
 17-22-245-1.applebot.apple.com
 17-22-245-10.applebot.apple.com
 17-22-245-100.applebot.apple.com
@@ -4944,7 +4934,6 @@
 17-22-253-10.applebot.apple.com
 17-22-253-100.applebot.apple.com
 17-22-253-101.applebot.apple.com
-17-22-253-101a.applebot.apple.com
 17-22-253-102.applebot.apple.com
 17-22-253-103.applebot.apple.com
 17-22-253-104.applebot.apple.com
@@ -5025,7 +5014,6 @@
 17-22-253-172.applebot.apple.com
 17-22-253-173.applebot.apple.com
 17-22-253-174.applebot.apple.com
-17-22-253-174i.applebot.apple.com
 17-22-253-175.applebot.apple.com
 17-22-253-176.applebot.apple.com
 17-22-253-177.applebot.apple.com
@@ -5050,7 +5038,6 @@
 17-22-253-194.applebot.apple.com
 17-22-253-195.applebot.apple.com
 17-22-253-196.applebot.apple.com
-17-22-253-196m.applebot.apple.com
 17-22-253-197.applebot.apple.com
 17-22-253-198.applebot.apple.com
 17-22-253-199.applebot.apple.com
@@ -5126,11 +5113,11 @@
 17-22-253-32.applebot.apple.com
 17-22-253-33.applebot.apple.com
 17-22-253-34.applebot.apple.com
+17-22-253-34y.applebot.apple.com
 17-22-253-35.applebot.apple.com
 17-22-253-36.applebot.apple.com
 17-22-253-37.applebot.apple.com
 17-22-253-38.applebot.apple.com
-17-22-253-38u.applebot.apple.com
 17-22-253-39.applebot.apple.com
 17-22-253-4.applebot.apple.com
 17-22-253-40.applebot.apple.com
@@ -5233,7 +5220,6 @@
 17-241-200-164.applebot.apple.com
 17-241-200-165.applebot.apple.com
 17-241-200-166.applebot.apple.com
-17-241-200-166w.applebot.apple.com
 17-241-200-167.applebot.apple.com
 17-241-200-168.applebot.apple.com
 17-241-200-169.applebot.apple.com
@@ -5577,7 +5563,6 @@
 17-241-227-127.applebot.apple.com
 17-241-227-128.applebot.apple.com
 17-241-227-129.applebot.apple.com
-17-241-227-129m.applebot.apple.com
 17-241-227-13.applebot.apple.com
 17-241-227-130.applebot.apple.com
 17-241-227-131.applebot.apple.com
@@ -5615,6 +5600,7 @@
 17-241-227-160.applebot.apple.com
 17-241-227-161.applebot.apple.com
 17-241-227-162.applebot.apple.com
+17-241-227-162i.applebot.apple.com
 17-241-227-163.applebot.apple.com
 17-241-227-164.applebot.apple.com
 17-241-227-165.applebot.apple.com
@@ -5647,6 +5633,7 @@
 17-241-227-19.applebot.apple.com
 17-241-227-190.applebot.apple.com
 17-241-227-191.applebot.apple.com
+17-241-227-191i.applebot.apple.com
 17-241-227-192.applebot.apple.com
 17-241-227-193.applebot.apple.com
 17-241-227-194.applebot.apple.com
@@ -5751,6 +5738,7 @@
 17-241-227-54.applebot.apple.com
 17-241-227-55.applebot.apple.com
 17-241-227-56.applebot.apple.com
+17-241-227-56e.applebot.apple.com
 17-241-227-57.applebot.apple.com
 17-241-227-58.applebot.apple.com
 17-241-227-59.applebot.apple.com
@@ -5924,9 +5912,7 @@
 17-241-75-21.applebot.apple.com
 17-241-75-210.applebot.apple.com
 17-241-75-211.applebot.apple.com
-17-241-75-211a.applebot.apple.com
 17-241-75-212.applebot.apple.com
-17-241-75-212e.applebot.apple.com
 17-241-75-213.applebot.apple.com
 17-241-75-214.applebot.apple.com
 17-241-75-215.applebot.apple.com
@@ -6038,6 +6024,7 @@
 17-241-75-82.applebot.apple.com
 17-241-75-83.applebot.apple.com
 17-241-75-84.applebot.apple.com
+17-241-75-84i.applebot.apple.com
 17-241-75-85.applebot.apple.com
 17-241-75-86.applebot.apple.com
 17-241-75-87.applebot.apple.com
@@ -6093,7 +6080,6 @@
 17-246-15-132.applebot.apple.com
 17-246-15-133.applebot.apple.com
 17-246-15-134.applebot.apple.com
-17-246-15-134c.applebot.apple.com
 17-246-15-135.applebot.apple.com
 17-246-15-136.applebot.apple.com
 17-246-15-137.applebot.apple.com
@@ -6228,6 +6214,7 @@
 17-246-15-252.applebot.apple.com
 17-246-15-253.applebot.apple.com
 17-246-15-254.applebot.apple.com
+17-246-15-254u.applebot.apple.com
 17-246-15-26.applebot.apple.com
 17-246-15-27.applebot.apple.com
 17-246-15-28.applebot.apple.com
@@ -6293,7 +6280,6 @@
 17-246-15-82.applebot.apple.com
 17-246-15-83.applebot.apple.com
 17-246-15-84.applebot.apple.com
-17-246-15-84w.applebot.apple.com
 17-246-15-85.applebot.apple.com
 17-246-15-86.applebot.apple.com
 17-246-15-87.applebot.apple.com
@@ -6534,6 +6520,7 @@
 17-246-19-7.applebot.apple.com
 17-246-19-70.applebot.apple.com
 17-246-19-71.applebot.apple.com
+17-246-19-71u.applebot.apple.com
 17-246-19-72.applebot.apple.com
 17-246-19-73.applebot.apple.com
 17-246-19-74.applebot.apple.com
@@ -6725,6 +6712,7 @@
 17-246-23-244.applebot.apple.com
 17-246-23-245.applebot.apple.com
 17-246-23-246.applebot.apple.com
+17-246-23-246q.applebot.apple.com
 17-246-23-247.applebot.apple.com
 17-246-23-248.applebot.apple.com
 17-246-23-249.applebot.apple.com
@@ -6881,7 +6869,6 @@
 17-58-100-38.applebot.apple.com
 17-58-100-39.applebot.apple.com
 17-58-100-40.applebot.apple.com
-17-58-100-40u.applebot.apple.com
 17-58-100-49.applebot.apple.com
 17-58-100-50.applebot.apple.com
 17-58-100-51.applebot.apple.com
@@ -7010,6 +6997,7 @@
 17-58-102-161.applebot.apple.com
 17-58-102-164.applebot.apple.com
 17-58-102-165.applebot.apple.com
+17-58-102-165w.applebot.apple.com
 17-58-102-166.applebot.apple.com
 17-58-102-171.applebot.apple.com
 17-58-102-175.applebot.apple.com
@@ -7042,7 +7030,6 @@
 17-58-102-34.applebot.apple.com
 17-58-102-35.applebot.apple.com
 17-58-102-43.applebot.apple.com
-17-58-102-43u.applebot.apple.com
 17-58-102-44.applebot.apple.com
 17-58-102-45.applebot.apple.com
 17-58-102-51.applebot.apple.com
@@ -7093,7 +7080,6 @@
 17-58-103-196.applebot.apple.com
 17-58-103-20.applebot.apple.com
 17-58-103-205.applebot.apple.com
-17-58-103-205u.applebot.apple.com
 17-58-103-206.applebot.apple.com
 17-58-103-207.applebot.apple.com
 17-58-103-21.applebot.apple.com
@@ -7158,7 +7144,6 @@
 17-58-106-87.applebot.apple.com
 17-58-106-88.applebot.apple.com
 17-58-106-89.applebot.apple.com
-17-58-106-89u.applebot.apple.com
 17-58-106-90.applebot.apple.com
 17-58-106-91.applebot.apple.com
 17-58-106-92.applebot.apple.com
@@ -7356,6 +7341,7 @@
 17-58-98-230.applebot.apple.com
 17-58-98-231.applebot.apple.com
 17-58-98-234.applebot.apple.com
+17-58-98-234u.applebot.apple.com
 17-58-98-236.applebot.apple.com
 17-58-98-239.applebot.apple.com
 17-58-98-240.applebot.apple.com
@@ -7447,6 +7433,7 @@
 17-58-99-31.applebot.apple.com
 17-58-99-36.applebot.apple.com
 17-58-99-41.applebot.apple.com
+17-58-99-41s.applebot.apple.com
 17-58-99-42.applebot.apple.com
 17-58-99-43.applebot.apple.com
 17-58-99-44.applebot.apple.com
@@ -7484,9 +7471,10 @@
 170.0.184-144.central01.netlsupport-mdn.apple.com
 18-courier.push.apple.com
 18-courier2.push.apple.com
-1889.pv-ssl-apple.apple.com
 19-courier.push.apple.com
 19-courier2.push.apple.com
+19.npv11p01sa-q01.siri.apple.com
+19c.linear-ap-b-isp2.tv.apple.com
 1bc09d9831ef1c07dae8.apple.com
 2-courier.push.apple.com
 2-courier.sandbox.push.apple.com
@@ -7499,9 +7487,9 @@
 21-courier2.push.apple.com
 22-courier.push.apple.com
 22-courier2.push.apple.com
-221.rv224.apple.com
 23-courier.push.apple.com
 23-courier2.push.apple.com
+235a.gateway.qa1.push.apple.com
 24-courier.push.apple.com
 24-courier2.push.apple.com
 240affiliate.itunes.apple.com
@@ -7511,6 +7499,7 @@
 240salesdownloadit.corp.apple.com
 240stations.itunes.apple.com
 240storeqa1.corp.apple.com
+246.apple.com
 25-courier.push.apple.com
 25-courier2.push.apple.com
 26-courier.push.apple.com
@@ -7569,6 +7558,7 @@
 40-courier2.push.apple.com
 41-courier.push.apple.com
 41-courier2.push.apple.com
+41-couriero.apple.com
 42-courier.push.apple.com
 42-courier2.push.apple.com
 43-courier.push.apple.com
@@ -7579,6 +7569,7 @@
 45-courier2.push.apple.com
 45.32.193.77.apple.com
 45.77.3.31.apple.com
+457.mailex07t.apple.com
 46-courier.push.apple.com
 46-courier2.push.apple.com
 47-courier.push.apple.com
@@ -7595,6 +7586,7 @@
 50-courier2.push.apple.com
 53.4f.3fa9.ip4.static.sl-reverws01.apple.com
 5e3ff3e6-0820-4c08-977f-dc1a630b59c6.apple.com
+5rover-omspreview-uat-mdn.corp.apple.com
 6-courier.push.apple.com
 6-courier.sandbox.push.apple.com
 6-courier2.push.apple.com
@@ -7605,11 +7597,9 @@
 7-courier.sandbox.push.apple.com
 7-courier2.push.apple.com
 7-courier2.sandbox.push.apple.com
-70i.pv11p03sa-p15.siri.apple.com
-76.fox-kestrel.apple.com
+70g.nwktxn-msbadger0304.apple.com
 7cbb42c1907c-redash.apple.com
 7cbb42c1907c-uat-ilb.apple.com
-7cbb42c1907c-uat-ilbw.apple.com
 7cbb42c1907c-uat-migrate.apple.com
 7cbb42c1907c-uat-redash.apple.com
 7cbb42c1907c-uat.apple.com
@@ -7620,7 +7610,6 @@
 8-courier2.sandbox.push.apple.com
 8.8.8.8.apple.com
 80.24.3fa9.ip4.static.sdwo2.apple.com
-85q.v251v.ie-dmz-lb.euro.apple.com
 87v-sg.apple.com
 9-courier.push.apple.com
 9-courier.sandbox.push.apple.com
@@ -8066,14 +8055,12 @@ a1240.phobos.apple.com
 a1240.v.phobos.apple.com
 a1241.phobos.apple.com
 a1242.phobos.apple.com
-a1242.v.phobos.apple.com
 a1243.phobos.apple.com
 a1244.phobos.apple.com
 a1244.v.phobos.apple.com
 a1245.phobos.apple.com
 a1246.phobos.apple.com
 a1247.phobos.apple.com
-a1247.v.phobos.apple.com
 a1248.phobos.apple.com
 a1249.phobos.apple.com
 a1249.v.phobos.apple.com
@@ -8105,6 +8092,7 @@ a1265.phobos.apple.com
 a1266.phobos.apple.com
 a1267.phobos.apple.com
 a1267.v.phobos.apple.com
+a12677.phobos.apple.com
 a1268.phobos.apple.com
 a1269.phobos.apple.com
 a1269.v.phobos.apple.com
@@ -8331,7 +8319,6 @@ a141.phobos.apple.com
 a141.v.phobos.apple.com
 a1410.phobos.apple.com
 a1410.v.phobos.apple.com
-a14105.phobos.apple.com
 a1411.phobos.apple.com
 a1412.phobos.apple.com
 a1412.v.phobos.apple.com
@@ -8376,7 +8363,6 @@ a144.phobos.apple.com
 a1440.phobos.apple.com
 a1441.phobos.apple.com
 a1442.phobos.apple.com
-a1442.v.phobos.apple.com
 a1443.phobos.apple.com
 a1443.v.phobos.apple.com
 a1444.phobos.apple.com
@@ -8419,6 +8405,7 @@ a1466.v.phobos.apple.com
 a1467.phobos.apple.com
 a1467.v.phobos.apple.com
 a1468.phobos.apple.com
+a14685.phobos.apple.com
 a1469.phobos.apple.com
 a1469.v.phobos.apple.com
 a147.phobos.apple.com
@@ -8454,7 +8441,6 @@ a1487.v.phobos.apple.com
 a1488.phobos.apple.com
 a1488.v.phobos.apple.com
 a1489.phobos.apple.com
-a14895.phobos.apple.com
 a149.phobos.apple.com
 a149.v.phobos.apple.com
 a1490.phobos.apple.com
@@ -8472,7 +8458,6 @@ a1495.v.phobos.apple.com
 a1496.phobos.apple.com
 a1496.v.phobos.apple.com
 a1497.phobos.apple.com
-a14977.phobos.apple.com
 a1498.phobos.apple.com
 a1498.v.phobos.apple.com
 a1499.phobos.apple.com
@@ -8501,6 +8486,7 @@ a1513.phobos.apple.com
 a1513.v.phobos.apple.com
 a1514.phobos.apple.com
 a1515.phobos.apple.com
+a15157.phobos.apple.com
 a1516.phobos.apple.com
 a1516.v.phobos.apple.com
 a1517.phobos.apple.com
@@ -8607,6 +8593,7 @@ a1582.phobos.apple.com
 a1582.v.phobos.apple.com
 a1583.phobos.apple.com
 a1584.phobos.apple.com
+a15847.phobos.apple.com
 a1585.phobos.apple.com
 a1585.v.phobos.apple.com
 a1586.phobos.apple.com
@@ -8681,6 +8668,7 @@ a1630.phobos.apple.com
 a1631.phobos.apple.com
 a1632.phobos.apple.com
 a1633.phobos.apple.com
+a16337.phobos.apple.com
 a1634.phobos.apple.com
 a1635.phobos.apple.com
 a1635.v.phobos.apple.com
@@ -8883,6 +8871,7 @@ a1753.v.phobos.apple.com
 a1754.phobos.apple.com
 a1754.v.phobos.apple.com
 a1755.phobos.apple.com
+a17557.phobos.apple.com
 a1756.phobos.apple.com
 a1757.phobos.apple.com
 a1758.phobos.apple.com
@@ -8897,7 +8886,6 @@ a1763.phobos.apple.com
 a1763.v.phobos.apple.com
 a1764.phobos.apple.com
 a1764.v.phobos.apple.com
-a17647.phobos.apple.com
 a1765.phobos.apple.com
 a1766.phobos.apple.com
 a1767.phobos.apple.com
@@ -8950,7 +8938,6 @@ a1795.phobos.apple.com
 a1796.phobos.apple.com
 a1796.v.phobos.apple.com
 a1797.phobos.apple.com
-a17977.phobos.apple.com
 a1798.phobos.apple.com
 a1798.v.phobos.apple.com
 a1799.phobos.apple.com
@@ -9237,6 +9224,7 @@ a1973.v.phobos.apple.com
 a1974.phobos.apple.com
 a1974.v.phobos.apple.com
 a1975.phobos.apple.com
+a1975.v.phobos.apple.com
 a1976.phobos.apple.com
 a1976.v.phobos.apple.com
 a1977.phobos.apple.com
@@ -9654,7 +9642,6 @@ a43.v.phobos.apple.com
 a430.phobos.apple.com
 a431.phobos.apple.com
 a432.phobos.apple.com
-a4327.phobos.apple.com
 a433.phobos.apple.com
 a434.phobos.apple.com
 a435.phobos.apple.com
@@ -9716,6 +9703,7 @@ a472.phobos.apple.com
 a473.phobos.apple.com
 a474.phobos.apple.com
 a475.phobos.apple.com
+a4757.phobos.apple.com
 a476.phobos.apple.com
 a476.v.phobos.apple.com
 a477.phobos.apple.com
@@ -9789,6 +9777,7 @@ a520.phobos.apple.com
 a521.phobos.apple.com
 a522.phobos.apple.com
 a522.v.phobos.apple.com
+a522c.phobos.apple.com
 a523.phobos.apple.com
 a524.phobos.apple.com
 a524.v.phobos.apple.com
@@ -9870,7 +9859,6 @@ a570.phobos.apple.com
 a571.phobos.apple.com
 a572.phobos.apple.com
 a572.v.phobos.apple.com
-a572s.0rgaassm-phobos.apple.com
 a573.phobos.apple.com
 a574.phobos.apple.com
 a574.v.phobos.apple.com
@@ -9918,6 +9906,7 @@ a60.phobos.apple.com
 a600.phobos.apple.com
 a600.v.phobos.apple.com
 a601.phobos.apple.com
+a601.v.phobos.apple.com
 a602.phobos.apple.com
 a603.phobos.apple.com
 a604.phobos.apple.com
@@ -10266,6 +10255,7 @@ a811.phobos.apple.com
 a812.phobos.apple.com
 a813.phobos.apple.com
 a814.phobos.apple.com
+a8147.phobos.apple.com
 a815.phobos.apple.com
 a815.v.phobos.apple.com
 a816.phobos.apple.com
@@ -10460,6 +10450,7 @@ a938.phobos.apple.com
 a938.v.phobos.apple.com
 a939.phobos.apple.com
 a939.v.phobos.apple.com
+a9397.phobos.apple.com
 a94-132-a929.v.phobos.apple.com
 a94.phobos.apple.com
 a940.phobos.apple.com
@@ -10468,6 +10459,7 @@ a942.phobos.apple.com
 a942.v.phobos.apple.com
 a943.phobos.apple.com
 a943.v.phobos.apple.com
+a9433.phobos.apple.com
 a944.phobos.apple.com
 a945.phobos.apple.com
 a945.v.phobos.apple.com
@@ -10504,7 +10496,6 @@ a964.phobos.apple.com
 a964.v.phobos.apple.com
 a965.phobos.apple.com
 a966.phobos.apple.com
-a9667.phobos.apple.com
 a967.phobos.apple.com
 a967.v.phobos.apple.com
 a968.phobos.apple.com
@@ -10528,7 +10519,6 @@ a98.phobos.apple.com
 a98.v.phobos.apple.com
 a980.phobos.apple.com
 a980.v.phobos.apple.com
-a9803.phobos.apple.com
 a981.phobos.apple.com
 a982.phobos.apple.com
 a982.v.phobos.apple.com
@@ -10651,7 +10641,6 @@ ac01p01uw-msbadger01102.apple.com
 ac01p01uw-msbadger01103.apple.com
 ac01p01uw-msbadger01104.apple.com
 ac01p01uw-msbadger01105.apple.com
-ac01p01uw-msbadger01105y.apple.com
 ac01p01uw-msbadger01106.apple.com
 ac01p01uw-msbadger01107.apple.com
 ac01p01uw-msbadger01108.apple.com
@@ -10941,6 +10930,7 @@ acivr-mlq4-primary-pbz.apple.com
 acivr-mlq4-primary-pbz.corp.apple.com
 acivr-mlq4-secondary-pbz.apple.com
 acivr-mlq4-secondary-pbz.corp.apple.com
+acivr-mlq4-secondary-pbza.apple.com
 acivr-odin-datasync1-primary-pbz.apple.com
 acivr-odin-datasync1-primary-pbz.corp.apple.com
 acivr-odin-datasync1-secondary-pbz.apple.com
@@ -10965,7 +10955,6 @@ acivr-profile1-primary-pbz.corp.apple.com
 acivr-profile1-primary.apple.com
 acivr-profile1-secondary-pbz.apple.com
 acivr-profile1-secondary-pbz.corp.apple.com
-acivr-profile1-secondary-pbzi.apple.com
 acivr-profile3-primary-pbz.apple.com
 acivr-profile3-primary-pbz.corp.apple.com
 acivr-profile3-secondary-pbz.apple.com
@@ -11100,6 +11089,7 @@ acmp-val.rno.spbz.apple.com
 acmp.corp.apple.com
 acmp.g.apple.com
 acmultimediachat-dr.apple.com
+acmultimediachat-dre.apple.com
 acmultimediachat-mdn.apple.com
 acmultimediachat-nwk.apple.com
 acmultimediachat-prn.apple.com
@@ -11257,6 +11247,7 @@ adiad3.apple.com
 adintg-iad.apple.com
 adintgiad.apple.com
 adipurintg-iad.apple.com
+adm-axm-vipw.dslb.apple.com
 admin-new.0-courier.sandbox.push.apple.com
 admin-new.0-courier2.sandbox.push.apple.com
 admin-qa.splunk.iso.apple.com
@@ -11553,6 +11544,7 @@ aicoach.alcnb.sbz.apple.com
 aidc-nc.apple.com
 aidc-nwk.apple.com
 aidc-rno.apple.com
+aidc-rnom.apple.com
 aidc.apple.com
 aidcnc.apple.com
 aidcnwk.apple.com
@@ -11619,7 +11611,6 @@ albert1a.apple.com
 albert1b.apple.com
 albert2a.apple.com
 albert2b.apple.com
-albertb.apple.com
 albertomisura.altervista.org.cdbert2a.apple.com
 alchemy-workspace-ext-auth.awuse1.sbz.apple.com
 alchemy-workspace-ext-auth.awusw2.sbz.apple.com
@@ -11721,7 +11712,6 @@ alpha.linear.tv.apple.com
 alpha.liveradio.music.apple.com
 alpha.ns.apple.com
 alsmtp.apple.com
-alt-1037.apple.com
 alt-wwwstage.apple.com
 alt.siri.apple.com
 alt2.siri.apple.com
@@ -11990,6 +11980,7 @@ apay-card-wdp-device-prod-pci.apay.apple.com
 apay-card-wdp-device-qa-pci.apay.apple.com
 apay-card-wdp-device-sbox-pci.apay.apple.com
 apay-cash-wdp-device-prod-pci.apay.apple.com
+apay-cash-wdp-device-sbox-pci.apay.apple.com
 apay-cdp-saf-services-cert.apay.apple.com
 apay-cdp-saf-services-cert.apple.com
 apay-cdp-saf-services.apay.apple.com
@@ -12369,9 +12360,7 @@ api-glb-bln.smoot.apple.com
 api-glb-bos.smoot.apple.com
 api-glb-cdn.smoot.apple.com
 api-glb-chi.smoot.apple.com
-api-glb-dali.smoot.apple.com
 api-glb-drf.smoot.apple.com
-api-glb-eu1.smoot.apple.com
 api-glb-euc1a.smoot.apple.com
 api-glb-euc1b.smoot.apple.com
 api-glb-euc1c.smoot.apple.com
@@ -12396,7 +12385,6 @@ api-glb-sjccdn.smoot.apple.com
 api-glb-sjcdm1.smoot.apple.com
 api-glb-syd.smoot.apple.com
 api-glb-tyo.smoot.apple.com
-api-glb-us1m.smoot.apple.com
 api-glb-use1a.smoot.apple.com
 api-glb-use1b.smoot.apple.com
 api-glb-use1c.smoot.apple.com
@@ -12473,7 +12461,6 @@ api-music-ci.smoot.apple.com
 api-music-data-match.smoot.apple.com
 api-music-r.smoot.apple.com
 api-music-recommendations.smoot.apple.com
-api-music-rk.smoot.apple.com
 api-music-stg.smoot.apple.com
 api-music.smoot.apple.com
 api-new.0-courier.push.apple.com
@@ -12504,7 +12491,6 @@ api-p-ap-q.smoot.apple.com
 api-p-ap-r.smoot.apple.com
 api-p-ap-s.smoot.apple.com
 api-p-ap-t.smoot.apple.com
-api-p-ap-tk.smoot.apple.com
 api-p-apac.smoot.apple.com
 api-par.smoot.apple.com
 api-partner-connect-mdn-uat.apple.com
@@ -12582,6 +12568,7 @@ api-siri-aaps1b.smoot.apple.com
 api-siri-aaps1c.smoot.apple.com
 api-siri-aapse1b.smoot.apple.com
 api-siri-aapse1c.smoot.apple.com
+api-siri-aapse1cu.smoot.apple.com
 api-siri-aapse2c.smoot.apple.com
 api-siri-aeuc1a.smoot.apple.com
 api-siri-aeuc1b.smoot.apple.com
@@ -12726,7 +12713,6 @@ api-use1c.smoot.apple.com
 api-use2b.smoot.apple.com
 api-use2c.smoot.apple.com
 api-usw2b.smoot.apple.com
-api-usw2bg.apple.com
 api-usw2c.smoot.apple.com
 api-video-ci.smoot.apple.com
 api-video-stg.smoot.apple.com
@@ -12865,6 +12851,7 @@ api.shazam.apple.com
 api.sjc.smoot.apple.com
 api.smoot.apple.com
 api.sports.apple.com
+api.sse.sports.apple.com
 api.storefront.apple.com
 api.storekit-sandbox.apple.com
 api.storekit-sandbox.itunes.apple.com
@@ -12994,6 +12981,7 @@ apne1b-storepass.apple.com
 apne1b-web.mmap.apple.com
 apne1b.commerce.apple.com
 apne1b.mobileapp.apple.com
+apne1d.apple.com
 apne2-wwfde-ping.apple.com
 apne2-wwfde-tcp.apple.com
 apne2-wwfde-udp.apple.com
@@ -13151,7 +13139,6 @@ apple-e-v2uat.edge.apple.com
 apple-e-vod.apple.com
 apple-e.apple.com
 apple-e.edge.apple.com
-apple-ei.edge.apple.com
 apple-gojhbgr9i.siri.apple.com
 apple-guest.asia.apple.com
 apple-guest2.asia.apple.com
@@ -13308,6 +13295,7 @@ apple-pay-gateway-qa6b.apple.com
 apple-pay-gateway-sh-pod1.apple.com
 apple-pay-gateway-sh-pod2.apple.com
 apple-pay-gateway-sh-pod3.apple.com
+apple-pay-gateway-sh-podk.apple.com
 apple-pay-gateway-sh.apple.com
 apple-pay-gateway-stage.apple.com
 apple-pay-gateway-tj-pod1.apple.com
@@ -13335,6 +13323,7 @@ apple-ticketing-uat.apple.com
 apple-tv-plus-press-int.apple.com
 apple-tv-plus-press.apple.com
 apple.apple.com
+apple.com.rtl.apple.com
 apple.pha.localhost.apple.com
 apple1.badwerk-online.dele-pay-gateway-sh.apple.com
 appleads-prz.apple.com
@@ -13403,7 +13392,6 @@ applecustchatuat.apple.com
 appledirectory-at.apple.com
 appledirectory-dev.apple.com
 appledirectory.apple.com
-appledownload.apple.com
 applegiftcard.apple.com
 applegiftcardvolumeprogramdownloadtool.apple.com
 appleguest.asia.apple.com
@@ -13475,7 +13463,6 @@ applepay-siq-us-east-prod.apple.com
 applepay-siq-us-west-prod.apple.com
 applepay-siq.apple.com
 applepay-stage-ext.apple.com
-applepay-stage-extt.apple.com
 applepay-stage.apple.com
 applepay.ireporter.apple.com
 applepaydemo.apple.com
@@ -13529,6 +13516,7 @@ applesurveysintegrations-st.apple.com
 applesurveysintegrations.apple.com
 appletalkback.apple.com
 appleteacher-corp.apple.com
+appleteacher-it-originw.apple.com
 appleteacher-it.apple.com
 appleteacher-origin-nonprod-it.apple.com
 appleteacher-origin-nonprod-qa.apple.com
@@ -13577,6 +13565,7 @@ apply-api.apple.com
 apply-euro.apple.com
 apply-irp.forms.apple.com
 apply.apple.com
+approval.apple.com
 apps-marketplace.apple.com
 apps-ui.corp.apple.com
 apps.apple.com
@@ -13584,7 +13573,6 @@ apps.iad.apple.com
 apps.itunes.apple.com
 apps.usspk02.pie.apple.com
 appslionwiki.apple.com
-appsq.usspk02.pie.apple.com
 appstore.apple.com
 appstoreconnect.apple.com
 appswiki.apple.com
@@ -13608,7 +13596,6 @@ aps1-wwfde-udp.apple.com
 aps1-wwfde-wave.apple.com
 apse1-acivr-cds1-primary-pbz-prod.apple.com
 apse1-acivr-cds1-primary-pbz-prod.spbz.apple.com
-apse1-acivr-cds1-primary-pbz-prodc.spbz.apple.com
 apse1-acivr-cds3-primary-pbz-stage.apple.com
 apse1-acivr-cds3-primary-pbz-stage.spbz.apple.com
 apse1-acivr-d01-primary-pbz-prod.apple.com
@@ -13741,7 +13728,6 @@ apts-uw2-pcms.apple.com
 apts.pcms.apple.com
 apvc-merchandise-prod.awusw2.rit.apple.com
 aquabionica.prowww.apple.com
-aquabionicae.prowww.apple.com
 aquarium-old.apple.com
 aquarium.apple.com
 aquariumold.apple.com
@@ -13850,6 +13836,7 @@ as-in-images-stage.apple.com
 as-in-images.apple.com
 as-in-images2-stage-ns.apple.com
 as-in-images2-stage.apple.com
+as-in-images2-stagem.apple.com
 as-tdp.apple.com
 as-waldo-test.apple.com
 as-waldo.apple.com
@@ -13919,6 +13906,7 @@ asis.apple.com
 asistenciaimap6.apple.com
 askapple-pvt.apple.com
 askapple-uat.apple.com
+askapple-z.apple.com
 askapple.apple.com
 askasa.apple.com
 askasa.rno.sbz.apple.com
@@ -14149,7 +14137,6 @@ atlc-prod.apple.com
 atlc.apple.com
 atmyinfo.apple.com
 atp-bgcheck-ext-stage.apple.com
-atp-bgcheck-ext-stageq.apple.com
 atp-bgcheck-ext-stg.apple.com
 atp-bgcheck-ext-uat.apple.com
 atp-bgcheck-ext-uat2.apple.com
@@ -14214,6 +14201,7 @@ atsmaintenance-prod.apple.com
 atsmaintenance.apple.com
 attache-ext.euro.apple.com
 attache-pxy-amster-01.euro.apple.com
+attache-pxy-amster-01y.euro.apple.com
 attache-pxy-amster-02.euro.apple.com
 attache.apple.com
 attachedemo-ws1.apple.com
@@ -14227,7 +14215,6 @@ attachep-int-ws02.asia.apple.com
 attachepap01.asia.apple.com
 attachepap02.asia.apple.com
 attachepint-ws01.asia.apple.com
-attachepint-ws01m.asia.apple.com
 attachepint-ws02.asia.apple.com
 attachet-ext.apple.com
 attachet-int.corp.apple.com
@@ -14250,6 +14237,7 @@ atwaldo-stg.apple.com
 atwog.grupo-amb.ats-maintenance-mdn-8pm.apple.com
 au.apple.com
 audio-ssl.itunes.apple.com
+audio.apple.com
 audio.itunes.apple.com
 audiocontentdownload.apple.com
 audioitunes-parent.itunes.apple.com
@@ -14416,7 +14404,6 @@ aut75-3-82-227-119yd2-ve-vfe-005.ts.apple.com
 auth-assistant.apple.com
 auth-assistant.g.apple.com
 auth-it.astra.apple.com
-auth-ns.auth-ns.auth-ns.auth-ns.auth-ns.auth-ns.auth-ns.auth-ns.002.apple.com
 auth-sandbox.itunes.apple.com
 auth-uat.astra.apple.com
 auth-uat.astrax.apple.com
@@ -14607,7 +14594,6 @@ aws-assistedsales.apple.com
 aws-axm-idp-notification-prod-use1.apple.com
 aws-axm-idp-notification-prod-usw2.apple.com
 aws-axm-idp-notification-qa.apple.com
-aws-axm-idp-notification-qay.apple.com
 aws-brooklyn2-sales-use1-cx02.apple.com
 aws-brooklyn2-sales-usw2-cx01.apple.com
 aws-brooklyn2-scheduler-use1-cx02.apple.com
@@ -14650,7 +14636,6 @@ aws-onepulse-use1-test.apple.com
 aws-onepulse-usw2-prod.apple.com
 aws-onepulse-usw2-test.apple.com
 aws-onepulse.apple.com
-aws-rdmuat-mdb-us-west-bi.apple.com
 aws-rdmuat-mdb01-us-west-2a.apple.com
 aws-rdmuat-mdb02-us-west-2b.apple.com
 aws-rdmuat-mdb03-us-west-2c.apple.com
@@ -14818,7 +14803,6 @@ b-bizchat-ptr2.awuse1.mmap.apple.com
 b-bizchat-ptr2.awusw2.mmap.apple.com
 b.ns.apple.com
 b1.phobos.apple.com
-b1amp-api-uat.apple.com
 b1amp-api-uat.bswe.apple.com
 b1amp-api.bswe.apple.com
 b1amp-uat.bswe.apple.com
@@ -14961,7 +14945,6 @@ badger01705b.apple.com
 badger01706b.apple.com
 badger01707b.apple.com
 badger01708b.apple.com
-badger01708bc.apple.com
 badger01709b.apple.com
 badger02.apple.com
 badger02000b.apple.com
@@ -15053,6 +15036,7 @@ badger09007b.apple.com
 badger09008.apple.com
 badger09008b.apple.com
 badger09009b.apple.com
+badger09009bc.apple.com
 badger09b.apple.com
 badger10000.apple.com
 badger10000b.apple.com
@@ -15099,7 +15083,6 @@ baselinerd04.apple.com
 batchrevgeo-sz-perf.ls.apple.com
 bb2feed5f90a3d02.apple.com
 bbd-redirect.bswe.apple.com
-bbproxy-rnoa.apple.com
 bc-highlander.awuse2.sbz.apple.com
 bc-highlander.awusw2.sbz.apple.com
 bc1.euro.apple.com
@@ -15403,6 +15386,7 @@ bomgaruat2.apple.com
 bomonmat.vuomgaruat2.apple.com
 bonefish-old.apple.com
 bonefishold.apple.com
+bookkeeper.apple.com
 bookkeeper.itunes.apple.com
 books-analytics-events.apple.com
 books-edge.apple.com
@@ -15480,6 +15464,7 @@ brochure-uat.bswe.apple.com
 brsao4-3ps2s-vpn1.apple.com
 brsao4-3ps2s-vpn2.apple.com
 brsao4-corpclient-vpn.apple.com
+brsao4-corpclient-vpn1.02xszmca.apple.com
 brsao4-corpclient-vpn1.apple.com
 brsao4-corpclient-vpn11.apple.com
 brsao4-corpclient-vpn12.apple.com
@@ -15542,6 +15527,7 @@ button-qa.ls.apple.com
 button-usmsc04.ls.apple.com
 button-usprz06.ls.apple.com
 button-usspk05.ls.apple.com
+button-usspk05m.ls.apple.com
 button-usuqo07.ls.apple.com
 button.ls.apple.com
 buy-cn-applecare.itunes.apple.com
@@ -15828,6 +15814,7 @@ captcha-nc.apple.com
 captcha-nwk.apple.com
 captcha.apple.com
 captcha2.apple.com
+captcha2u.apple.com
 captchanc.apple.com
 captchanwk.apple.com
 captiva.apple.com
@@ -16005,7 +15992,6 @@ cay02.apple.com
 cb-carrier-ext-itms11.itunes.apple.com
 cb-carrier-ext-itms6.itunes.apple.com
 cb-carrier-itms6.itunes.apple.com
-cb-carrier-itms63.apple.com
 cb-carrier-prod-st-ext.itunes.apple.com
 cb-carrier.itunes.apple.com
 cb.apple.com
@@ -16222,7 +16208,6 @@ cdnpriv-store-034.blobstore.apple.com
 cdnpriv-store-035.blobstore.apple.com
 cdnpriv-store-036.blobstore.apple.com
 cdnpriv-store-037.blobstore.apple.com
-cdnpriv-store-037y.blobstore.apple.com
 cdnpriv-store-200.blobstore.apple.com
 cdog.apple.com
 cdp-osv-pbz.g.apple.com
@@ -16245,6 +16230,7 @@ cds-usw2.apple.com
 cds.apple.com
 cds.j6d8h4e2.hwcdn.netmdn-sh.apple.com
 cdsassets-it.apple.com
+cdsassets-itba.apple.com
 cdsassets-mdn-sh.apple.com
 cdsassets-mdn.apple.com
 cdsassets-nwk-sh.apple.com
@@ -16340,6 +16326,7 @@ ch-waldo-qa.apple.com
 ch-waldo-stg.apple.com
 ch-waldo-test.apple.com
 ch-waldo.apple.com
+ch-waldoe.apple.com
 ch.apple.com
 ch01p00sa.apple.com
 ch01sa-p02.apple.com
@@ -16397,7 +16384,6 @@ chat-bzp-mmap-xe02.apple.com
 chat-bzp-mmap-xe03.apple.com
 chat-bzp-mmap-xe04.apple.com
 chat-bzp-mmap-xe05.apple.com
-chat-ext-mmap-ce-rnoa.apple.com
 chat-ext-mmap-ce01-rno.apple.com
 chat-ext-mmap-ce01.apple.com
 chat-ext-mmap-ce02-rno.apple.com
@@ -16436,7 +16422,6 @@ chat-mmap-qa1.apple.com
 chat-mmap-qa2.apple.com
 chat-mmap-qa3.apple.com
 chat-mmap-qa4.apple.com
-chat-mmap-qas.apple.com
 chat-mmap-xe01.apple.com
 chat-mmap-xe02.apple.com
 chat-mmap-xe03.apple.com
@@ -16535,6 +16520,7 @@ checkrepair-pilot.apple.com
 checkrepair.apple.com
 cher.corp.apple.com
 chervil.asia.apple.com
+chi-ash-int-compaction-blobcontentmovers.g.apple.com
 chickadee-aapse1a.smoot.apple.com
 chickadee-aapse1b.smoot.apple.com
 chickadee-aeuw1a.smoot.apple.com
@@ -16548,6 +16534,7 @@ chickenhawk.apple.com
 childsafety.apple.com
 chimayo.apple.com
 china-ioss-services-qa.apple.com
+china-ioss-services-qa3.apple.com
 china-qa.ls.apple.com
 chinaioss-services-qa.apple.com
 chipmunk.apple.com
@@ -16953,6 +16940,7 @@ cn-pr-pod5-smp-dr.prz.apple.com
 cn-pr-pod5-smp-internal-services-dr.apple.com
 cn-pr-pod5-smp-internal-services-dr.corp.apple.com
 cn-pr-pod5-smp-internal-services-dr.prz.apple.com
+cn-pr-pod5-smp-internal-services-drw.apple.com
 cn-pr-pod5-smp-internal-services.apple.com
 cn-pr-pod5-smp-internal-services.corp.apple.com
 cn-pr-pod5-smp-internal-services.prz.apple.com
@@ -17084,6 +17072,7 @@ coa-uat-shcp.cp.sap.apple.com
 coa-uat.astra.apple.com
 coach-corp.apple.com
 coach.apple.com
+coalbert.apple.com
 coco.carnival.apple.com
 cocoa.apple.com
 codemanager-prod.apple.com
@@ -17092,7 +17081,6 @@ codescan-t.apple.com
 codescan.apple.com
 cogito-notifs-mdn.apple.com
 cogito-notifs-prz.apple.com
-cogito-notifs-prze.apple.com
 cogito-notifs-stage.apple.com
 cogito-notifs.apple.com
 coherent.apple.com
@@ -17134,6 +17122,7 @@ columbo-event.apple.com
 columbo-event.prz.apple.com
 columbo-sb.corp.apple.com
 com.apple.com
+comad.apple.com
 comentarios-dr.apple.com
 comentarios-prod.apple.com
 comentarios.apple.com
@@ -17281,6 +17270,7 @@ connppp3.apple.com
 conntest.apple.com
 console.0-courier.sandbox.push.apple.com
 console.0-courier2.push.apple.com
+console.apple.com
 console.marketingtools.apple.com
 console1.apple.com
 console2.apple.com
@@ -17320,6 +17310,7 @@ contentdelivery01.itunes.apple.com
 contentdelivery02.itunes.apple.com
 contentdelivery03.itunes-old.apple.com
 contentdelivery03.itunes.apple.com
+contentdelivery03m.itunes-old.apple.com
 contentdelivery04.itunes.apple.com
 contentdelivery05.itunes.apple.com
 contentdelivery06.itunes.apple.com
@@ -17381,7 +17372,6 @@ core-crl3-pbz-prz.apple.com
 core-crl3-pbz-prz.spbz.apple.com
 core-crl3.corp.apple.com
 core-pilot.corp.apple.com
-core.apple.com
 core.astra.apple.com
 core1.corp.apple.com
 core2.corp.apple.com
@@ -17506,6 +17496,7 @@ cpradiad4.apple.com
 cprfeed-iad4.apple.com
 cprfeediad4.apple.com
 cptest.siri.apple.com
+cqwqjfhyhqkhbm.apple.com
 cr-hls-mdn.corp.apple.com
 cr-hls-pilot.corp.apple.com
 cr-hls-proxy-pbz-mdn.apple.com
@@ -17555,6 +17546,7 @@ crk-rtsa-prod.apple.com
 crk-saci-vpn.euro.apple.com
 crk-security-prod.apple.com
 crk-test-cork-vip-prod.euro.apple.com
+crl-reno.apple.com
 crl-reno01.apple.com
 crl-reno02.apple.com
 crl.apple.com
@@ -17668,7 +17660,6 @@ cst-proxy-stage.apple.com
 cst-proxy.apple.com
 cst.apple.com
 cstat-origin.apple.com
-cstat-originq.apple.com
 cstat.apple.com
 cstat.g.apple.com
 cstpp-proxy-stage.apple.com
@@ -17693,6 +17684,7 @@ ctr2.itunes-bak.apple.com
 ctr2.itunes.apple.com
 ctr2pf-buy.itunes-bak.apple.com
 ctr2pf-buy.itunes.apple.com
+ctr2pf-buyg.itunes-bak.apple.com
 ctr2pf-init.itunes-bak.apple.com
 ctr2pf-init.itunes.apple.com
 ctr2pf-p10-buy.itunes-bak.apple.com
@@ -17794,7 +17786,6 @@ cybertech.apple.com
 cyclops-staging.prz.apple.com
 czprg1-swupd.euro.apple.com
 d.ns.apple.com
-d1lit.apple.com
 d200.object-storage.apple.com
 d200.object-storage.g.apple.com
 d425438857f7719a.apple.com
@@ -17825,7 +17816,6 @@ daiquiri-ext.itunes.apple.com
 daiquiri-nk.itunes.apple.com
 daiquiri-st.itunes.apple.com
 daiquiri-test-service-alt-itms8.itunes.apple.com
-daiquiri-test-service-alt-itms8o.itunes.apple.com
 daiquiri-test-service-itms8.itunes.apple.com
 daiquiri-tools-dev.itunes.apple.com
 daiquiri.itunes.apple.com
@@ -17838,6 +17828,7 @@ dami-facts-shield-mesa.apple.com
 dami-facts-shield-stage.apple.com
 dami-facts-shield.apple.com
 dana-dev.apple.com
+dana-devw.apple.com
 dana.apple.com
 danaweb-stage.apple.com
 danville.find.apple.com
@@ -17920,7 +17911,6 @@ data.km.support.apple.com
 data.liveradiobackup.music.apple.com
 databeacon.apple.com
 datacollection.apple.com
-datak.iad.apple.com
 datamart-nk11-readonly.apple.com
 datatransfer.apple.com
 daw-nc.apple.com
@@ -17935,7 +17925,6 @@ daw2nwk.apple.com
 dawnc.apple.com
 dawt.apple.com
 daypass-stg.siri.apple.com
-daypass.api-glb-hou.smoot.apple.com
 daypass.api-glb.smoot.apple.com
 daypass.siri.apple.com
 daypass.smoot.apple.com
@@ -18165,6 +18154,7 @@ deber5-edge-lx-010.ts.apple.com
 deber5-edge-lx-011.ts.apple.com
 deber5-edge-lx-012.ts.apple.com
 debian-mirror.uksouth.cloudappts.apple.com
+debian-mirroru.uksouth.cloudappts.apple.com
 debit.apple.com
 debtool.apple.com
 debug-itcmobile.apple.com
@@ -18188,6 +18178,7 @@ dedus1-edge-bx-003.ts.apple.com
 dedus1-edge-bx-004.ts.apple.com
 dedus1-edge-bx-005.ts.apple.com
 dedus1-edge-bx-006.ts.apple.com
+dedus1-edge-bx-006u.ts.apple.com
 dedus1-edge-bx-007.ts.apple.com
 dedus1-edge-bx-008.ts.apple.com
 dedus1-edge-bx-009.ts.apple.com
@@ -18199,7 +18190,6 @@ dedus1-edge-bx-014.ts.apple.com
 dedus1-edge-bx-015.ts.apple.com
 dedus1-edge-bx-016.ts.apple.com
 dedus1-edge-lx-001.ts.apple.com
-dedus1-edge-lx-001u.ts.apple.com
 dedus1-edge-lx-002.ts.apple.com
 dedus1-edge-lx-003.ts.apple.com
 dedus1-edge-lx-004.ts.apple.com
@@ -18270,7 +18260,6 @@ defra1-edge-bx-043.ts.apple.com
 defra1-edge-bx-044.ts.apple.com
 defra1-edge-bx-045.ts.apple.com
 defra1-edge-bx-046.ts.apple.com
-defra1-edge-bx-046u.ts.apple.com
 defra1-edge-bx-047.ts.apple.com
 defra1-edge-bx-048.ts.apple.com
 defra1-edge-lx-001.ts.apple.com
@@ -18299,6 +18288,7 @@ defra3-edge-bx-004.ts.apple.com
 defra3-edge-bx-005.ts.apple.com
 defra3-edge-bx-006.ts.apple.com
 defra3-edge-bx-007.ts.apple.com
+defra3-edge-bx-007u.ts.apple.com
 defra3-edge-bx-008.ts.apple.com
 defra3-edge-bx-009.ts.apple.com
 defra3-edge-bx-010.ts.apple.com
@@ -18489,7 +18479,6 @@ demo106.apple.com
 demo107.apple.com
 demo108.apple.com
 demo109.apple.com
-demo10u.ebc.apple.com
 demo11.apple.com
 demo11.ebc.apple.com
 demo110.apple.com
@@ -18719,6 +18708,7 @@ demo84.apple.com
 demo85.apple.com
 demo86.apple.com
 demo87.apple.com
+demo87c.apple.com
 demo88.apple.com
 demo89.apple.com
 demo90.apple.com
@@ -18735,6 +18725,7 @@ demodir.apple.com
 demoloop-api-stg.dcota.apple.com
 demoloop-api.dcota.apple.com
 demosystems-assets.apple.com
+demounit-api-awsw.apple.com
 demounit-api-mdn.apple.com
 demounit-api-nkw.apple.com
 demounit-api-prz.apple.com
@@ -18748,7 +18739,6 @@ demounit-corp.apple.com
 demounit-landing.apple.com
 demounit-old.apple.com
 demounit-older.apple.com
-demounit-oldw.apple.com
 demounit-shield.apple.com
 demounit-ui-mdn.apple.com
 demounit-ui-nwk.apple.com
@@ -18897,13 +18887,13 @@ dev.signet.smoot.apple.com
 dev.siri.apple.com
 dev1.0-courier.push.apple.com
 dev1.0-courier.sandbox.push.apple.com
-dev1.smoot.apple.com
 dev2.0-courier.push.apple.com
 devcon-oomnshuttleist-test.apple.com
 devcon-oomnshuttleist.apple.com
 devconmac.apple.com
 devcrawl-mdn.apple.com
 devcrawl.apple.com
+devcrypto-utq.corp.apple.com
 devel.wds.aws.g.apple.com
 develop.platoon.g.apple.com
 developer-mdn.apple.com
@@ -18934,13 +18924,13 @@ developerservices1-old.apple.com
 developerservices1-rno.apple.com
 developerservices1.apple.com
 developerservices1old.apple.com
+developerservices1ut-altw.apple.com
 developerservices2-mdn.apple.com
 developerservices2-nwk.apple.com
 developerservices2-old.apple.com
 developerservices2-rno.apple.com
 developerservices2.apple.com
 developerservices2old.apple.com
-developerservices2ut-altw.apple.com
 developerservices3-mdn.apple.com
 developerservices3-rno.apple.com
 developerservices3.apple.com
@@ -19020,6 +19010,7 @@ dfs2i.apple.com
 dgs2i.apple.com
 dhcp017104123165.corp.apple.com
 dhuver2.apple.com
+dhyrfvultnpos.apple.com
 diagassets.apple.com
 diagnostics-aws.awapse1.sbz.apple.com
 diagnostics-aws.aweuw1.sbz.apple.com
@@ -19087,6 +19078,7 @@ discuss08.info.apple.com
 discuss09.info.apple.com
 discuss10.info.apple.com
 discuss11.info.apple.com
+discussion.apple.com
 discussions-cn-prz.apple.com
 discussions-cn-staging.apple.com
 discussions-dr.apple.com
@@ -19116,7 +19108,6 @@ display-apps-ui-soak.iad.apple.com
 display-apps-ui.iad.apple.com
 dist.isu.apple.com
 disthost-ib.apple.com
-distributionw.apple.com
 dj.platoon.apple.com
 djmixes.apple.com
 dkblp1-edge-bx-001.ts.apple.com
@@ -19133,6 +19124,7 @@ dkblp1-edge-bx-011.ts.apple.com
 dkblp1-edge-bx-012.ts.apple.com
 dkblp1-edge-bx-013.ts.apple.com
 dkblp1-edge-bx-014.ts.apple.com
+dkblp1-edge-bx-014u.ts.apple.com
 dkblp1-edge-bx-015.ts.apple.com
 dkblp1-edge-bx-016.ts.apple.com
 dkblp1-edge-lx-001.ts.apple.com
@@ -19148,6 +19140,7 @@ dkblp1-edge-lx-010.ts.apple.com
 dkblp1-edge-lx-011.ts.apple.com
 dkblp1-edge-lx-012.ts.apple.com
 dkcph4-bbisp-gw1.corp.apple.com
+dkcph4-bbisp-gw1o.corp.apple.com
 dkcph4-bbisp-gw2.corp.apple.com
 dkcwdgonlp1-edge-bx-010.ts.apple.com
 dkdsairesacondicionados.clp1-edge-bx-013.ts.apple.com
@@ -19181,9 +19174,11 @@ dlp-ip.apple.com
 dlp-sm.apple.com
 dlpsm.apple.com
 dlwaldo-old.apple.com
+dlwaldo-olda.apple.com
 dlwaldo-qa.apple.com
 dlwaldo-stg.apple.com
 dm.apple.com
+dmarcg.mail-in100.apple.com
 dmc101.apple.com
 dmc102.apple.com
 dmc201.apple.com
@@ -19312,6 +19307,7 @@ dns002.sy02.siri.apple.com
 dns002.ty01.siri.apple.com
 dns002.usspk01.siri.apple.com
 dns002.usuqo06.siri.apple.com
+dns002k.st02.siri.apple.com
 dns003.fr02.siri.apple.com
 dns003.hk02.siri.apple.com
 dns003.ms08.siri.apple.com
@@ -19359,6 +19355,7 @@ dns004.st05.siri.apple.com
 dns004.sy02.siri.apple.com
 dns004.ty01.siri.apple.com
 dns0s003.st02.siri.apple.com
+dns0s003q.st02.siri.apple.com
 dns1.0-courier.push.apple.com
 dns1.0-courier2.sandbox.push.apple.com
 dns1.24-courier.push.apple.com
@@ -19544,7 +19541,6 @@ doors.corp.apple.com
 dootax-r608-sat.apple.com
 dora-madeira.apple.com
 dos2.apple.com
-dosdiags-reno.apple.com
 dot-pbz-prod.apple.com
 dot-pbz-prod.spbz.apple.com
 dot-prod.corp.apple.com
@@ -19769,7 +19765,6 @@ easypay-b.ext.pos.apple.com
 easypay-b.mdn.ext.pos.apple.com
 easypay-b.prz.ext.pos.apple.com
 eatp.apple.com
-eatpw.apple.com
 ebc-database.apple.com
 ebc.apple.com
 ebsflagsmith-api-stage.mdn.sbz.apple.com
@@ -19999,7 +19994,6 @@ eg-epp.apple.com
 eg-gsearch01.apple.com
 eg-gsearch02.apple.com
 eg-internal-ips.apple.com
-eg-internal-ips4.apple.com
 eg-iphonesys-static.apple.com
 eg-ipodrocks.apple.com
 eg-itunes-asia.apple.com
@@ -20023,6 +20017,7 @@ eg-netcache05-e5.apple.com
 eg-photoservices.apple.com
 eg-postino.apple.com
 eg-prohelp.apple.com
+eg-prohelpu.apple.com
 eg-reg1.apple.com
 eg-relay1.apple.com
 eg-relay2.apple.com
@@ -20085,7 +20080,6 @@ ehs-ext.apple.com
 ehs.apple.com
 ehwaz.apple.com
 eip-alicloud-test-uat.alcnb.shld.apple.com
-ekarr.apple.com
 elderberry.apple.com
 electra.apple.com
 elrosa.apple.com
@@ -20420,7 +20414,6 @@ esignint-stage.apple.com
 esignit.apple.com
 esignit1.apple.com
 esignit2.apple.com
-esignit2w.apple.com
 esignmaint.apple.com
 esignmt.apple.com
 esignold.apple.com
@@ -20465,9 +20458,7 @@ eu-live-events-b.apple.com
 eu-live-events-c.apple.com
 eu-live-events-d.apple.com
 eu-live-events.apple.com
-eu-north-sk-qrq.push.apple.com
 eu-tempo-api-prod.bswe.apple.com
-eu-tempo-api-proda.bswe.apple.com
 eu-tempo-api-stg.bswe.apple.com
 euc1-acivr-cds1-primary-pbz-prod.apple.com
 euc1-acivr-cds1-primary-pbz-prod.spbz.apple.com
@@ -20710,7 +20701,6 @@ euw3-wwfde-wave.apple.com
 ev-mdn.apple.com
 ev-nwk.apple.com
 ev-prn.apple.com
-ev-prnq.apple.com
 ev-prz.apple.com
 ev-rno.apple.com
 eval.sbox.trustinsights.services.apple.com
@@ -20832,6 +20822,7 @@ exchbh01.applex.apple.com
 exchcl05a.apple.com
 exchcl05b.apple.com
 exchht01.apple.com
+exchht01w.apple.com
 exchht03.apple.com
 exchms02.apple.com
 exchms03.apple.com
@@ -20849,7 +20840,6 @@ expe12.corp.apple.com
 expe13.corp.apple.com
 expe14.corp.apple.com
 expe15.corp.apple.com
-expe1502.apple.com
 expe16.corp.apple.com
 expe17.corp.apple.com
 expe18.corp.apple.com
@@ -20857,6 +20847,7 @@ expe21.euro.apple.com
 expe22.euro.apple.com
 expe23.euro.apple.com
 expe3101.asia.apple.com
+expe3106.apple.com
 expe3121.asia.apple.com
 expe3201.asia.apple.com
 expe3221.asia.apple.com
@@ -20864,7 +20855,6 @@ expe3241.apple.com
 expe3301.asia.apple.com
 expe3321.asia.apple.com
 expe3341.asia.apple.com
-expe3345.apple.com
 expe3401.asia.apple.com
 expe3421.asia.apple.com
 expee1.corp.apple.com
@@ -20874,7 +20864,6 @@ experience.apple.com
 experiments.0-courier.sandbox.push.apple.com
 experiments.apple.com
 expert-portal.apple.com
-expert-portalz.apple.com
 experts.apple.com
 expew1.apple.com
 expew1.corp.apple.com
@@ -20902,7 +20891,6 @@ explr.poc.cp.sap.apple.com
 expo.apple.com
 exportws.iwork.apple.com
 exposure-notification-qa.apple.com
-exposure-notification-qaw.apple.com
 exposure-notification.apple.com
 expp-ws01.apple.com
 expp-ws02.apple.com
@@ -20986,7 +20974,6 @@ extlor2m.apple.com
 extlorm.apple.com
 extragyumolcsfutar.comwww.apple.com
 extreme.corp.apple.com
-extxfr.apple.com
 eyak.apple.com
 eyore.apple.com
 f.apple.com
@@ -21080,7 +21067,6 @@ federation-partner.apple.com
 federation-partner1.apple.com
 federation-partner2.apple.com
 federation-partner3.apple.com
-federation-partner3w.apple.com
 federation-partner4.apple.com
 federation-partner5.apple.com
 federation.apple.com
@@ -21093,6 +21079,7 @@ feedback.push.apple.com
 feedback.qa1.push.apple.com
 feedback.qa2.push.apple.com
 feedback.sandbox.push.apple.com
+feedbackassistant-old.apple.com
 feedbackassistant.apple.com
 feeds.0-courier.push.apple.com
 feeds.itunes.apple.com
@@ -21455,7 +21442,6 @@ fod48.apple.com
 fod49.apple.com
 fod5.apple.com
 fod50.apple.com
-fod5e.apple.com
 fod6.apple.com
 fod7.apple.com
 fod8.apple.com
@@ -21493,6 +21479,7 @@ forgot.0-courier.push.apple.com
 forgot.0-courier.sandbox.push.apple.com
 forgot.0-courier2.sandbox.push.apple.com
 former-adecommunity.apple.com
+former7.apple.com
 forms.apple.com
 formswarm.corp.apple.com
 forte.bswe.apple.com
@@ -21604,7 +21591,6 @@ frcch1-edge-lx-009.ts.apple.com
 frcch1-edge-lx-010.ts.apple.com
 frcch1-edge-lx-011.ts.apple.com
 frcch1-edge-lx-012.ts.apple.com
-frcch1-edge-lx-012u.ts.apple.com
 frd042-028.friedmann.wmich.educch1-edge-bx-014.ts.apple.com
 fre-1486.easynet.c07.ts.apple.com
 fre-1932.easynet.co.uk1-edge-lx-012.ts.apple.com
@@ -21675,7 +21661,6 @@ ftcore-stage.mdn.sbz.apple.com
 ftcore.apple.com
 ftcore.prz.sbz.apple.com
 ftp-proxy.apple.com
-ftp-proxyw.apple.com
 ftp-uat.euro.apple.com
 ftp-vip.euro.apple.com
 ftp.0-courier2.sandbox.push.apple.com
@@ -21749,6 +21734,7 @@ fwsmgateway-vlan510.apple.com
 fwww.apple.com
 fxpmdp.apple.com
 fxpmdp.awusw2.sbz.apple.com
+fydoluffw.apple.com
 fyr.ls.apple.com
 g.apple.com
 g2-13.ie-isp-gw1.euro.apple.com
@@ -21923,6 +21909,7 @@ gbistandbynwk.corp.apple.com
 gbitableau-staging-pbz.msc.spbz.apple.com
 gbitableauexternal-corp-dr.apple.com
 gbitableauexternal-corp-prod.apple.com
+gbitableauexternal-corp-prodw.apple.com
 gbitableauexternal-dev.apple.com
 gbitableauexternal-dr.apple.com
 gbitableauexternal-prod.apple.com
@@ -22116,6 +22103,7 @@ gcx-use-t-s1.ccvoice.apple.com
 gcx-use-t-s2.ccvoice.apple.com
 gcx-use-t-s3.ccvoice.apple.com
 gcx-use-t-s4.ccvoice.apple.com
+gcx-use-t-s4q.ccvoice.apple.com
 gcx-usw-p-s1.ccvoice.apple.com
 gcx-usw-p-s2.ccvoice.apple.com
 gcx-usw-p-s3.ccvoice.apple.com
@@ -22421,6 +22409,7 @@ gitlab.sd.apple.com
 givingtree.gpusw1.sbz.apple.com
 gkq.apple.com
 globalcdsassets.apple.com
+globalcompliancedocs-drs.apple.com
 globalcompliancedocs.apple.com
 globalsecurity-pbz.awusw2.spbz.apple.com
 globalsecurity.apple.com
@@ -22602,6 +22591,7 @@ gr-api-apps-h-ausw2a.smoot.apple.com
 gr-api-apps-h-ausw2b.smoot.apple.com
 gr-api-apps-h-ci-ausw2a.smoot.apple.com
 gr-api-apps-h-ci.smoot.apple.com
+gr-api-apps-h-cik.smoot.apple.com
 gr-api-apps-h.smoot.apple.com
 gr-api-apps.smoot.apple.com
 gr-api-ci-ausw2a.smoot.apple.com
@@ -22945,7 +22935,6 @@ gr-api-siri-prod-ausw2b.smoot.apple.com
 gr-api-siri-prod.smoot.apple.com
 gr-api-siri.smoot.apple.com
 gr-api-sports-aape1a.smoot.apple.com
-gr-api-sports-aape1aa.smoot.apple.com
 gr-api-sports-aape1b.smoot.apple.com
 gr-api-sports-aapne1a.smoot.apple.com
 gr-api-sports-aapne1c.smoot.apple.com
@@ -23016,6 +23005,7 @@ gr-api-video-h-aapse2a.smoot.apple.com
 gr-api-video-h-aapse2b.smoot.apple.com
 gr-api-video-h-aeun1a.smoot.apple.com
 gr-api-video-h-aeun1b.smoot.apple.com
+gr-api-video-h-aeun1b5.smoot.apple.com
 gr-api-video-h-aeus1b.smoot.apple.com
 gr-api-video-h-aeus1c.smoot.apple.com
 gr-api-video-h-aeuw1a.smoot.apple.com
@@ -23102,7 +23092,6 @@ gr-carry-api-music-aapne1a.smoot.apple.com
 gr-carry-api-music-aapne1c.smoot.apple.com
 gr-carry-api-music-aapne2a.smoot.apple.com
 gr-carry-api-music-aapne2b.smoot.apple.com
-gr-carry-api-music-aapne2ba.smoot.apple.com
 gr-carry-api-music-aaps1a.smoot.apple.com
 gr-carry-api-music-aaps1b.smoot.apple.com
 gr-carry-api-music-aapse1a.smoot.apple.com
@@ -23251,7 +23240,6 @@ gr-g-carry-aaps1b.smoot.apple.com
 gr-g-carry-aapse1a.smoot.apple.com
 gr-g-carry-aapse1b.smoot.apple.com
 gr-g-carry-aapse2a.smoot.apple.com
-gr-g-carry-aapse2as.smoot.apple.com
 gr-g-carry-aapse2b.smoot.apple.com
 gr-g-carry-aeun1a.smoot.apple.com
 gr-g-carry-aeun1b.smoot.apple.com
@@ -23359,6 +23347,7 @@ grapevine-dev.geo.apple.com
 grapevine-kr.ls.apple.com
 grapevine-mr11.geo.apple.com
 grapevine-qa1.geo.apple.com
+grapevine-qa1e.geo.apple.com
 grapevine-qa2.geo.apple.com
 grapevine-qa3.geo.apple.com
 grapevine-st14.geo.apple.com
@@ -23420,7 +23409,6 @@ gs-loc-offlinetile.ls.apple.com
 gs-loc-old.apple.com
 gs-loc-pv41d02-dev.ls.apple.com
 gs-loc-qa.ls.apple.com
-gs-loc-qa7.ls.apple.com
 gs-loc-secure-staging.g.apple.com
 gs-loc-secure.g.apple.com
 gs-loc-st1.apple.com
@@ -23641,6 +23629,7 @@ gsp-ssl-euw1m01-ash.ls.apple.com
 gsp-ssl-fs24-ash.ls.apple.com
 gsp-ssl-fs25m01-ash.ls.apple.com
 gsp-ssl-hk02.ls.apple.com
+gsp-ssl-kr.apple.com
 gsp-ssl-kr.ls.apple.com
 gsp-ssl-mr37.ls.apple.com
 gsp-ssl-ms11.ls.apple.com
@@ -23726,7 +23715,6 @@ gsp102-ssl-e1226-gs01.ls.apple.com
 gsp102-ssl-e1234-gs01.ls.apple.com
 gsp102-ssl-e1248.ls.apple.com
 gsp102-ssl-e1276.ls.apple.com
-gsp102-ssl-e1276e.ls.apple.com
 gsp102-ssl-e1277.ls.apple.com
 gsp102-ssl-e1300.ls.apple.com
 gsp102-ssl-e1356.ls.apple.com
@@ -23749,7 +23737,6 @@ gsp102-ssl-e529.ls.apple.com
 gsp102-ssl-e542.ls.apple.com
 gsp102-ssl-e552.ls.apple.com
 gsp102-ssl-e574.ls.apple.com
-gsp102-ssl-e574m.ls.apple.com
 gsp102-ssl-e628.ls.apple.com
 gsp102-ssl-e706.ls.apple.com
 gsp102-ssl-e709.ls.apple.com
@@ -23826,6 +23813,7 @@ gsp12-e574.ls.apple.com
 gsp12-e706.ls.apple.com
 gsp12-kh-am31-dlb-1.ls.apple.com
 gsp12-kh-am31-dlb.ls.apple.com
+gsp12-kh-am31-dlbw.ls.apple.com
 gsp12-kh-am31.ls.apple.com
 gsp12-kh-ms12-1.ls.apple.com
 gsp12-kh-ms12-dlb-1.ls.apple.com
@@ -23875,6 +23863,7 @@ gsp12-ssl-e1118.ls.apple.com
 gsp12-ssl-e1148.ls.apple.com
 gsp12-ssl-e1248.ls.apple.com
 gsp12-ssl-e1491.ls.apple.com
+gsp12-ssl-e14919.ls.apple.com
 gsp12-ssl-e1502.ls.apple.com
 gsp12-ssl-e1511.ls.apple.com
 gsp12-ssl-e1512.ls.apple.com
@@ -23896,6 +23885,7 @@ gsp12-ssl-e709.ls.apple.com
 gsp12-ssl-internal.ls.apple.com
 gsp12-ssl-sy02.ls.apple.com
 gsp12-ssl-tk09.ls.apple.com
+gsp12-ssl-tk09e.ls.apple.com
 gsp12-ssl.ls.apple.com
 gsp12-st14-dlb-1.ls.apple.com
 gsp12-st14-dlb-2.ls.apple.com
@@ -23968,6 +23958,7 @@ gsp17-4-ssl.apple.com
 gsp17-ls-nk11-ssl.apple.com
 gsp17-ssl.apple.com
 gsp172-ls-nk11-ssl.apple.com
+gsp172-ls-nk11-sslo.apple.com
 gsp173-ls-nk11-ssl.apple.com
 gsp174-ls-nk11-ssl.apple.com
 gsp174-ls-nk11.apple.com
@@ -24065,7 +24056,6 @@ gsp19-kh-am31-dlb.ls.apple.com
 gsp19-kh-am31.ls.apple.com
 gsp19-kh-hk02.ls.apple.com
 gsp19-kh-ms12-dlb-1.ls.apple.com
-gsp19-kh-ms12-dlb-1m.ls.apple.com
 gsp19-kh-ms12-dlb.ls.apple.com
 gsp19-kh-ms12.ls.apple.com
 gsp19-kh-st14-dlb-1.ls.apple.com
@@ -24423,7 +24413,6 @@ gsp32-ls-nwk.apple.com
 gsp32-ls-st1.apple.com
 gsp33-ls-nk11.apple.com
 gsp33-ls-nwk.apple.com
-gsp33-ls-nwky.apple.com
 gsp33-ls-st1.apple.com
 gsp34-ls-nk11.apple.com
 gsp34-ls-nwk.apple.com
@@ -24609,6 +24598,7 @@ gsp41-ssl-e1511.ls.apple.com
 gsp41-ssl-e1512.ls.apple.com
 gsp41-ssl-e1513.ls.apple.com
 gsp41-ssl-e529.ls.apple.com
+gsp41-ssl-e529w.ls.apple.com
 gsp41-ssl-e552.ls.apple.com
 gsp41-ssl-e574-dlb.ls.apple.com
 gsp41-ssl-e574.ls.apple.com
@@ -24795,6 +24785,7 @@ gsp48-kittyhawk-sy02-ssl.ls.apple.com
 gsp48-kittyhawk-sy02.ls.apple.com
 gsp48-kittyhawk-tk09-ssl.ls.apple.com
 gsp48-kittyhawk-tk09.ls.apple.com
+gsp48-kittyhawk-tk09y.ls.apple.com
 gsp48-kittyhawk-ty21-ssl.ls.apple.com
 gsp48-kittyhawk-ty21.ls.apple.com
 gsp48-kittyhawk-vb11-ssl.ls.apple.com
@@ -24888,7 +24879,6 @@ gsp49-ssl-e1513.ls.apple.com
 gsp49-ssl-e506.ls.apple.com
 gsp49-ssl-e507.ls.apple.com
 gsp49-ssl-e529-dlb.ls.apple.com
-gsp49-ssl-e529-dlby.ls.apple.com
 gsp49-ssl-e529.ls.apple.com
 gsp49-ssl-e542-dlb.ls.apple.com
 gsp49-ssl-e542.ls.apple.com
@@ -24943,6 +24933,7 @@ gsp51-sl81-ssl.ls.apple.com
 gsp51-ssl-ds.ls.apple.com
 gsp51-ssl-e1248.ls.apple.com
 gsp51-ssl-e1511.ls.apple.com
+gsp51-ssl-e1511s.ls.apple.com
 gsp51-ssl-e1512.ls.apple.com
 gsp51-ssl-e529-dlb-ext.ls.apple.com
 gsp51-ssl-e529.ls.apple.com
@@ -25060,7 +25051,6 @@ gsp57-siri-ssl-apj.ls.apple.com
 gsp57-siri-ssl-east.ls.apple.com
 gsp57-siri-ssl-emea.ls.apple.com
 gsp57-siri-ssl-in.ls.apple.com
-gsp57-siri-ssl-ing.ls.apple.com
 gsp57-siri-ssl-west.ls.apple.com
 gsp57-siri-ssl.ls.apple.com
 gsp57-siri.ls.apple.com
@@ -25116,6 +25106,7 @@ gsp57-ssl-e1592.ls.apple.com
 gsp57-ssl-e1621.ls.apple.com
 gsp57-ssl-e1624.ls.apple.com
 gsp57-ssl-e1626.ls.apple.com
+gsp57-ssl-e1626e.ls.apple.com
 gsp57-ssl-e1627.ls.apple.com
 gsp57-ssl-e1630.ls.apple.com
 gsp57-ssl-e1632-gs01.ls.apple.com
@@ -25224,6 +25215,7 @@ gsp58-ssl-e1630-s0.ls.apple.com
 gsp58-ssl-e1630-s1.ls.apple.com
 gsp58-ssl-e1630.ls.apple.com
 gsp58-ssl-e1633-s0.ls.apple.com
+gsp58-ssl-e1633-s0u.ls.apple.com
 gsp58-ssl-e1633-s1.ls.apple.com
 gsp58-ssl-e1633.ls.apple.com
 gsp58-ssl-e506.ls.apple.com
@@ -25334,7 +25326,6 @@ gsp63-e1277.ls.apple.com
 gsp63-e1300.ls.apple.com
 gsp63-e1491.ls.apple.com
 gsp63-e1497.ls.apple.com
-gsp63-e1498a.apple.com
 gsp63-e1502.ls.apple.com
 gsp63-e1512.ls.apple.com
 gsp63-e1624.ls.apple.com
@@ -25412,7 +25403,6 @@ gsp63-ssl-e1630.ls.apple.com
 gsp63-ssl-e1633.ls.apple.com
 gsp63-ssl-e506.ls.apple.com
 gsp63-ssl-e507.ls.apple.com
-gsp63-ssl-e5071.ls.apple.com
 gsp63-ssl-e529-dlb.ls.apple.com
 gsp63-ssl-e529.ls.apple.com
 gsp63-ssl-e542-dlb.ls.apple.com
@@ -25428,7 +25418,6 @@ gsp63-ssl-mr37.ls.apple.com
 gsp63-ssl-sy02.ls.apple.com
 gsp63-ssl-tk09.ls.apple.com
 gsp63-st14-1.ls.apple.com
-gsp63-st14-1s.apple.com
 gsp63-st14-2.ls.apple.com
 gsp63-st14-bd.ls.apple.com
 gsp63-st14-ssl-dlb01.ls.apple.com
@@ -25452,6 +25441,7 @@ gsp64-ms12a05-ssl.ls.apple.com
 gsp64-ms12a06-ssl.ls.apple.com
 gsp64-pv50-01-ssl.ls.apple.com
 gsp64-pv50-02-ssl.ls.apple.com
+gsp64-pv50-ssl.apple.com
 gsp64-pv50-ssl.ls.apple.com
 gsp64-pv50a01-ssl.ls.apple.com
 gsp64-pv51a01-ssl.ls.apple.com
@@ -25459,6 +25449,7 @@ gsp64-pv51a02-ssl.ls.apple.com
 gsp64-ssl.ls.apple.com
 gsp64-st14-01-ssl.ls.apple.com
 gsp64-st14-02-ssl.ls.apple.com
+gsp64-st14-02-sslg.ls.apple.com
 gsp64-st14-ssl-dlb.ls.apple.com
 gsp64-st14-ssl.ls.apple.com
 gsp64-st57a01-ssl.ls.apple.com
@@ -25765,7 +25756,6 @@ gsp81-ssl-e1657.ls.apple.com
 gsp81-ssl-e506.ls.apple.com
 gsp81-ssl-e507.ls.apple.com
 gsp81-ssl-e529.ls.apple.com
-gsp81-ssl-e529o.ls.apple.com
 gsp81-ssl-e542-dlb.ls.apple.com
 gsp81-ssl-e542.ls.apple.com
 gsp81-ssl-e552.ls.apple.com
@@ -25985,13 +25975,13 @@ gspa21-kr.ls.apple.com
 gspa21.ls.apple.com
 gspa35-kr-ssl.ls.apple.com
 gspa35-ssl.ls.apple.com
+gspe--ssl.apple.com
 gspe-nossl.ls.apple.com
 gspe-ssl.ls.apple.com
 gspe1-ssl.ls.apple.com
 gspe101-ssl.ls.apple.com
 gspe11-2-cn-ssl.ls.apple.com
 gspe11-2-cn.ls.apple.com
-gspe11-carry.apple.com
 gspe11-carry.ls.apple.com
 gspe11-e272.ls.apple.com
 gspe11-kr-ssl-staging.ls.apple.com
@@ -26001,6 +25991,7 @@ gspe11-rh-ssl.ls.apple.com
 gspe11-ssl-carry.ls.apple.com
 gspe11-ssl-e134.ls.apple.com
 gspe11-ssl-e169.ls.apple.com
+gspe11-ssl-e169g.ls.apple.com
 gspe11-ssl-e272.ls.apple.com
 gspe11-ssl-e40.ls.apple.com
 gspe11-ssl-vss.ls.apple.com
@@ -26107,9 +26098,7 @@ gspe79-kr-ssl.ls.apple.com
 gspe79-ssl-96.ls.apple.com
 gspe79-ssl.ls.apple.com
 gspe85-carry.ls.apple.com
-gspe85-cn-ssl.apple.com
 gspe85-cn-ssl.ls.apple.com
-gspe85-ssl.apple.com
 gspe85-ssl.ls.apple.com
 gspe92-ssl.ls.apple.com
 gspls-nk11-ssl.apple.com
@@ -26129,13 +26118,15 @@ gsps.apple.com
 gsps11-ls-nk11.apple.com
 gsps11ls-nk11.apple.com
 gsps12-ssl.ls.apple.com
+gsps12-st14-oz1-rr.apple.com
 gsps16-ssl.ls.apple.com
 gsps21-ssl.ls.apple.com
+gsps21.apple.com
 gsps23-ssl.ls.apple.com
 gsps24-ssl.ls.apple.com
 gsps3-ssl.ls.apple.com
-gsps3-st14-oz2-rrm.apple.com
 gsps5-ssl.ls.apple.com
+gsps5.apple.com
 gspsa21.ls.apple.com
 gspx-ssl-am31-acdn.ls.apple.com
 gspx-ssl-apne1-acdn.ls.apple.com
@@ -26233,6 +26224,7 @@ gsxapi2-new-tmp-prn.apple.com
 gsxapi2-new.apple.com
 gsxapi2it-new.apple.com
 gsxapi2ut-new.apple.com
+gsxapi2ut.apple.com
 gsxapidebug-dr.apple.com
 gsxapidebug-prz.apple.com
 gsxapidebug-tmp-mdn.apple.com
@@ -26535,6 +26527,7 @@ hie-nwk.apple.com
 hie-nwk.corp.apple.com
 hie.apple.com
 hie.corp.apple.com
+hiec.corp.apple.com
 higgs.apple.com
 highline-events.apple.com
 hive-cert1.apple.com
@@ -26547,6 +26540,7 @@ hk-waldo-qa.apple.com
 hk-waldo-stg.apple.com
 hk-waldo-test.apple.com
 hk-waldo.apple.com
+hk-waldoan.apple.com
 hk.apple.com
 hk02-area62-k8sapi.geo.apple.com
 hk02a01ls-testvip-external.ls.apple.com
@@ -26622,7 +26616,6 @@ hkhkg1-edge-bx-002.ts.apple.com
 hkhkg1-edge-bx-003.ts.apple.com
 hkhkg1-edge-bx-004.ts.apple.com
 hkhkg1-edge-bx-005.ts.apple.com
-hkhkg1-edge-bx-005u.ts.apple.com
 hkhkg1-edge-bx-006.ts.apple.com
 hkhkg1-edge-bx-007.ts.apple.com
 hkhkg1-edge-bx-008.ts.apple.com
@@ -26656,6 +26649,7 @@ hkhkg1-edge-lx-003.ts.apple.com
 hkhkg1-edge-lx-004.ts.apple.com
 hkhkg1-edge-lx-005.ts.apple.com
 hkhkg1-edge-lx-006.ts.apple.com
+hkhkg1-edge-lx-006u.ts.apple.com
 hkhkg1-edge-lx-007.ts.apple.com
 hkhkg1-edge-lx-008.ts.apple.com
 hkhkg1-edge-lx-009.ts.apple.com
@@ -26755,6 +26749,7 @@ hl.businessconnect.apple.com
 hls-amt-parent.itunes.apple.com
 hls-amt-seed.itunes.apple.com
 hls-amt-seedtest.itunes.apple.com
+hls-amt-seedtestg.apple.com
 hls-amt-ve.itunes.apple.com
 hls-amt.itunes.apple.com
 hls-live.itunes.apple.com
@@ -27151,10 +27146,8 @@ iad2s4-iadctest.iad.apple.com
 iad2s4-iadsdk.iad.apple.com
 iad2s4-iadsdktest.iad.apple.com
 iad2s4-newssdk.iad.apple.com
-iad2s4-newssdko.iad.apple.com
 iad2s4-oo.iad.apple.com
 iad2s4-pass.iad.apple.com
-iad2s4-workbench.apple.com
 iad2s4-workbench.iad.apple.com
 iad2s4.iad.apple.com
 iad2s4api.iad.apple.com
@@ -27264,7 +27257,6 @@ iad2v4-iadc.iad.apple.com
 iad2v4-iadctest.iad.apple.com
 iad2v4-iadsdk.iad.apple.com
 iad2v4-iadsdktest.iad.apple.com
-iad2v4-newssdk.apple.com
 iad2v4-newssdk.iad.apple.com
 iad2v4-oo.iad.apple.com
 iad2v4-pass.iad.apple.com
@@ -27470,7 +27462,6 @@ ideas.corp.apple.com
 identify.care.apple.com
 identify.corp.apple.com
 identity-carry.ess.apple.com
-identity-int.apple.com
 identity-int.ess.apple.com
 identity-nc-old.apple.com
 identity-nc.apple.com
@@ -27573,6 +27564,7 @@ idmsac-qa-stage.rno.bz.idms.apple.com
 idmsac-qa-stage.rno.sbz.apple.com
 idmsac-qa.apple.com
 idmsac-stage.apple.com
+idmsac-uat-ma.apple.com
 idmsac-uat-stage.mdn.bz.idms.apple.com
 idmsac-uat-stage.rno.bz.idms.apple.com
 idmsac-uat.apple.com
@@ -28708,7 +28700,6 @@ ir-expe2103.euro.apple.com
 ir-expe2104.euro.apple.com
 ir-expe2105.euro.apple.com
 ir-expe2106.euro.apple.com
-iranian---internet---online--unlimited.google---com.com.apple.com
 irecon-pbz-mdn.spbz.apple.com
 irecon-pbz-prz.spbz.apple.com
 irecon.corp.apple.com
@@ -29310,6 +29301,7 @@ jcm-old.apple.com
 jcm.apple.com
 jcmdev.apple.com
 jcmold.apple.com
+jeera.corp.apple.com
 jegger.apple.com
 jenkins-cn-spectrum.geo.apple.com
 jenkins.0-courier.push.apple.com
@@ -29807,7 +29799,6 @@ kbtesteg.info.apple.com
 kbwo.nlo.apple.com
 kencur.apple.com
 kent-ext-stage.apple.com
-kent-ext-stagew.apple.com
 kent-ext.apple.com
 kershaw.apple.com
 kestrel-aapse1a.smoot.apple.com
@@ -29829,6 +29820,7 @@ keynote.apple.com
 keystone-logger.apple.com
 keystone-logger.net.apple.com
 kfallsymca.orgwww.apple.com
+khms2.apple.com
 kicker.apple.com
 kickstart-stage.apple.com
 kickstart.apple.com
@@ -29901,6 +29893,7 @@ kiwi-fa-e3.apple.com
 kiwi-fa-e4.apple.com
 kiwi-fa-v1.apple.com
 kiwi-fa-v2.apple.com
+kiwi-fa-v2u.apple.com
 kiwi-fa-v3.apple.com
 kiwi-fa-v4.apple.com
 kiwi-fa-w1.apple.com
@@ -30180,6 +30173,7 @@ leopardvpn2ext.apple.com
 leopardvpnext.apple.com
 lep-dt-clusterag-usw2.sbz.apple.com
 lep-dt-clusterag.apple.com
+lep-usw2.aweuw1.sbz.apple.com
 lep-usw2.sbz.apple.com
 lep.apple.com
 lep.apple.com.g.apple.com
@@ -30488,6 +30482,7 @@ live.kt-prod.ess.apple.com
 live.logicpro-edge.apple.com
 livedataservice-ty21.ls.apple.com
 livepage.apple.com
+liveplay-api-uat.apple.com
 liveplay-api-uat.bswe.apple.com
 liveplay-api.bswe.apple.com
 liveradio.music.apple.com
@@ -30503,7 +30498,6 @@ lm-external.awusw2.sbz.apple.com
 lnarswc5ox6hzr-app.apple.com
 lnx-helpviewer.apple.com
 lo-expe2301.euro.apple.com
-lo-expe2301g.euro.apple.com
 lo-expe2302.euro.apple.com
 lo-expe2303.euro.apple.com
 lo-expe2304.euro.apple.com
@@ -30552,7 +30546,6 @@ locate-sse-mdn.apple.com
 locate-sse-prn.apple.com
 locate.apple.com
 locatemdn.apple.com
-locin-cn-dev.apple.com
 locin-cn-dev.ls.apple.com
 locin-cn-stage.ls.apple.com
 locin-cn-temp.ls.apple.com
@@ -30950,6 +30943,7 @@ ma-iphsubmp-lapp17.corp.apple.com
 ma-iphsubmp-lapp42.corp.apple.com
 ma-iphsubmp-lapp43.corp.apple.com
 ma-iphsubmp-lapp44.corp.apple.com
+ma-iphsubmp-lapp44y.corp.apple.com
 ma-iphsubmp-lapp45.corp.apple.com
 ma-iphsubmp-lapp46.corp.apple.com
 ma-iphsubmp-lapp47.corp.apple.com
@@ -31138,7 +31132,6 @@ ma-tablp-wapp09.corp.apple.com
 ma-tablp-wapp10.corp.apple.com
 ma-talent-prod.apple.com
 ma-talos-prod.apple.com
-ma-test-vip-bz-prod.apple.com
 ma-together-mdn-prod.apple.com
 ma-transporter-prod.apple.com
 ma-transporter-secure-stage.apple.com
@@ -31345,6 +31338,7 @@ magnet-trainee.apple.com
 mahlab.asia.apple.com
 maidenrenotest.apple.com
 mail-applepay-ireporter.apple.com
+mail-ie.apple.com
 mail-in-uat1-sc.apple.com
 mail-in-uat1.apple.com
 mail-in-vip.euro.apple.com
@@ -31723,6 +31717,7 @@ mailtools-stage.mdn.spbz.apple.com
 mailtools-stage.rno.spbz.apple.com
 mailtools.mdn.spbz.apple.com
 mailtools.rno.spbz.apple.com
+mailtools7.mdn.spbz.apple.com
 mailv.asia.apple.com
 main-getsupport-aapse1.apple.com
 main-getsupport-aeuw1.apple.com
@@ -32100,6 +32095,7 @@ mdn-epsmtap-mkt-lsndr16103.apple.com
 mdn-epsmtap-mkt-lsndr16103.ise.apple.com
 mdn-epsmtap-mkt-lsndr16104.apple.com
 mdn-epsmtap-mkt-lsndr16104.ise.apple.com
+mdn-epsmtap-mkt-lsndr16105.apple.com
 mdn-epsmtap-mkt-lsndr16105.ise.apple.com
 mdn-epsmtap-mkt-lsndr16106.apple.com
 mdn-epsmtap-mkt-lsndr16106.ise.apple.com
@@ -32129,7 +32125,6 @@ mdn-epsmtap-mkt-lsndr18104.apple.com
 mdn-epsmtap-mkt-lsndr18104.ise.apple.com
 mdn-epsmtap-mkt-lsndr18105.apple.com
 mdn-epsmtap-mkt-lsndr18105.ise.apple.com
-mdn-epsmtap-mkt-lsndr18105w.apple.com
 mdn-epsmtap-mkt-lsndr18106.apple.com
 mdn-epsmtap-mkt-lsndr18106.ise.apple.com
 mdn-epsmtap-mkt-lsndr18107.apple.com
@@ -32823,6 +32818,7 @@ mobileaccess.apple.com
 mobileapp-dev1.corp.apple.com
 mobileapp-dev2.corp.apple.com
 mobileapp-dev3.corp.apple.com
+mobileapp-dev3q.corp.apple.com
 mobileapp-qa1.corp.apple.com
 mobileapp-qa2.corp.apple.com
 mobileapp-qa3.corp.apple.com
@@ -34372,7 +34368,6 @@ mypaget-at.apple.com
 mypasslder.apple.com
 mypaybenefitsawards.apple.com
 mypba.apple.com
-mypipelinetest.apple.com
 myportal-ainet.mdn.sbz.apple.com
 myportal-ainet.rno.sbz.apple.com
 myportal-aws.apple.com
@@ -34585,6 +34580,7 @@ nc-pod10-smp-device-asset-ccs.apple.com
 nc-pod10-smp-device-asset.apple.com
 nc-pod10-smp-device-dr.apple.com
 nc-pod10-smp-device.apple.com
+nc-pod10-smp-device9.apple.com
 nc-pod11-smp-device-asset-ccs.apple.com
 nc-pod11-smp-device-asset.apple.com
 nc-pod11-smp-device-dr.apple.com
@@ -35191,6 +35187,7 @@ nlams2-edge-tx-003.ts.apple.com
 nlams2-edge-tx-004.ts.apple.com
 nlams2-extranet-gw-v666-hsrp.euro.apple.com
 nlams2-extranet-gw1-v666-hsrp.euro.apple.com
+nlams2-extranet-gw2-v666-hsrp.apple.com
 nlams2-extranet-gw2-v666-hsrp.euro.apple.com
 nlams2-goobclient-vpn1.apple.com
 nlams2-ns1.euro.apple.com
@@ -36374,7 +36371,6 @@ og23sa-x03.siri.apple.com
 og23sa.siri.apple.com
 ogcportal-ext-ns-mdn.apple.com
 ogcportal-ext-ns-rmr.apple.com
-ogcportal-ext-ns-rmr1.apple.com
 ogcportal-ext.apple.com
 oh11sa-p01.apple.com
 oh11sa-p01.siri.apple.com
@@ -36538,7 +36534,6 @@ orchard.apple.com
 order.0-courier.sandbox.push.apple.com
 orders.0-courier.push.apple.com
 oregon-makofde.apple.com
-orgb1-edge-bx-004.ts.apple.com
 origin-acbd-pod1-mdn.apple.com
 origin-acbd-pod1-prn.apple.com
 origin-acbd-pod2-mdn.apple.com
@@ -36615,6 +36610,7 @@ origin-discussions-jp-dr.apple.com
 origin-discussions-jp-old.apple.com
 origin-discussions-jp.apple.com
 origin-discussions-kr-dr.apple.com
+origin-discussions-kr-drw.apple.com
 origin-discussions-kr-old.apple.com
 origin-discussions-kr.apple.com
 origin-discussions-staging-mdn.apple.com
@@ -37452,7 +37448,6 @@ p43-ckdashboardws.icloud.apple.com
 p43-ckdatabasews-ds.icloud.apple.com
 p43-ckdatabasews.icloud.apple.com
 p43-exportws.iwork.apple.com
-p43-exportwso.iwork.apple.com
 p44-buy.itunes.apple.com
 p44-ckdashboardws.icloud.apple.com
 p44-ckdatabasews-ds.icloud.apple.com
@@ -37683,7 +37678,6 @@ partner-connect.prz.apple.com
 partner-customer-mdn.apple.com
 partner-customer-rn.apple.com
 partner-data-services.wpc.apple.com
-partner-external-itw.apple.com
 partner-gateway-cert.apple.com
 partner-gateway-dc-cert.apple.com
 partner-gateway-dc-stage.apple.com
@@ -37707,6 +37701,7 @@ partner-relay-pub-uat.apple.com
 partner-relay-uat-live.corp.apple.com
 partner-relay-uat-live.retail.cseng.ist.apple.com
 partner-relay-uat-tmp.apple.com
+partner-relay-uat-tmpw.apple.com
 partner-relay-uat.apple.com
 partner-relay.apple.com
 partner-resources-mdn.apple.com
@@ -37747,7 +37742,6 @@ partnerconnect-ext-rn.apple.com
 partnerconnect-gslb-corp.apple.com
 partnerconnect-mdn.apple.com
 partnerconnect-mdn.corp.apple.com
-partnerconnect-mdny.corp.apple.com
 partnerconnect-nwk.apple.com
 partnerconnect-nwk.corp.apple.com
 partnerconnect-old.apple.com
@@ -37758,6 +37752,8 @@ partnerconnect.corp.apple.com
 partnerconnectmdn.apple.com
 partnerconnectnwk.apple.com
 partnerconnectold.apple.com
+partnerhub-nextgen-cert.apple.com
+partnerhub-nextgen-cert.awusw2.sbz.apple.com
 partnerhub-nextgen-e2e.cs.ist.apple.com
 partnerhub-nextgen-qa.cs.ist.apple.com
 partnerhub-nextgen.apple.com
@@ -38222,15 +38218,19 @@ piglet.apple.com
 pignut.apple.com
 pigpen1.apple.com
 pilcrow.g.apple.com
+pilot-on-check.qtap.object-storage.apple.com
 pilot-ondevice-agreements.apple.com
 pilot-platform-dmchat-ace.corp.apple.com
 pilot-platform-dmchat-avengers.corp.apple.com
 pilot-platform-dmchat-retail.apple.com
 pilot-platform-dmchat-retail.corp.apple.com
+pilot-th-check.qtap.object-storage.apple.com
 pilot.dmplatform.cs.ist.apple.com
 pilot1-supportassistance.apple.com
 pilot2-supportassistance.apple.com
 pilot3-supportassistance.apple.com
+pilotcheck.qtap.object-storage.apple.com
+pilotchecktw.qtap.object-storage.apple.com
 pineboard.apple.com
 pinenut.apple.com
 ping.itunes.apple.com
@@ -38890,7 +38890,6 @@ preauth-cx05.apple.com
 preauth-offline.apple.com
 preauth-pvt.apple.com
 preauth.apple.com
-preference.apple.com
 presidio-dr.apple.com
 presidio-prod.apple.com
 presidio.apple.com
@@ -39018,7 +39017,6 @@ privconnect.apple.com
 privftp-mdn.apple.com
 privftp-new.apple.com
 privftp-nwk.apple.com
-privftp-nwkc.apple.com
 privftp-old.apple.com
 privftp-prod.apple.com
 privftp-tmp.apple.com
@@ -39239,7 +39237,6 @@ prod.0-courier.push.apple.com
 prod.0-courier.sandbox.push.apple.com
 prod.0-courier2.push.apple.com
 prod.0-courier2.sandbox.push.apple.com
-prod.0.apple.com
 prod.10-courier.push.apple.com
 prod.13-courier.push.apple.com
 prod.2-courier.sandbox.push.apple.com
@@ -39364,7 +39361,6 @@ profile.ess.apple.com
 profile.gc.apple.com
 profile.venice-qa1.apple.com
 profile.venice-qa2.apple.com
-profilea.ess.apple.com
 profileadmin-staging-new.apple.com
 profileadmin-staging.apple.com
 profileadmin.apple.com
@@ -39469,7 +39465,6 @@ promo.0-courier.sandbox.push.apple.com
 promo.euro.apple.com
 promo1r.euro.apple.com
 promo4r.euro.apple.com
-promotions.apple.com
 promotions.itunes.apple.com
 prospectorweb.apple.com
 prosupport01.info.apple.com
@@ -40709,7 +40704,6 @@ quicktimepro.apple.com
 quicktimevr.apple.com
 quota.apple.com
 r094.lut.retail.places.apple.com
-r1.iad.apple.com
 r136-rtr2.apple.com
 r199-001.object-storage.g.apple.com
 r199-004.object-storage.g.apple.com
@@ -40787,7 +40781,6 @@ radar-external.apple.com
 radar-m.apple.com
 radar-mdn.apple.com
 radar-portal-service.apple.com
-radar-portal-service9.apple.com
 radar-portal-svc-ext-mdn.apple.com
 radar-portal-svc-ext-rno.apple.com
 radar-portal-svc-ext-use1.apple.com
@@ -41512,6 +41505,7 @@ reserves-tr-shadow.apple.com
 reserves-tr.apple.com
 reserves-us-shadow.apple.com
 reserves-us.apple.com
+reserves-usa.apple.com
 reservesprime.apple.com
 reservestatic-origin-mdn.apple.com
 reservestatic-origin-old.apple.com
@@ -41890,6 +41884,7 @@ rn-mfi-beta.apple.com
 rn-mfi2-prod.apple.com
 rn-mfi2admin-prod.apple.com
 rn-mfi2admin-prod.sbz.apple.com
+rn-mma-shield-test-stage.apple.com
 rn-mns-stage.apple.com
 rn-myaccess-vip-partner.apple.com
 rn-mycontribution-prod.apple.com
@@ -42402,7 +42397,6 @@ rn2txn-msbadger08105.apple.com
 rn2txn-msbadger08106.apple.com
 rn2txn-msbadger08107.apple.com
 rn3-deviceservices-external.apple.com
-rn3-idmsip-pod1-lapp08.rno.apple.com
 rn3-sq-carrier-portal.apple.com
 rn3-sq-carrier.apple.com
 rn3-sq-device.apple.com
@@ -42575,6 +42569,7 @@ rrsadmt.apple.com
 rrst.apple.com
 rsa-asa-rs.apple.com
 rsa-concierge-cmacore.apple.com
+rsa-concierge-customerqeauto.corp.apple.com
 rsa-concierge-gatewayext.apple.com
 rsa-fsi-bnp-partner.apple.com
 rsa-fsi-bnppartneruat.apple.com
@@ -42599,7 +42594,6 @@ rsgr1.apple.com
 rsgr2.apple.com
 rsis.apple.com
 rsn-tool.awusw2.spbz.apple.com
-rss-admin-qeauto.corp.apple.com
 rss-cma-pod1.apple.com
 rss-cma-pod2.apple.com
 rss-cma-pod3.apple.com
@@ -43209,7 +43203,6 @@ sa.awuse2.sbz.apple.com
 sa.developer.apple.com
 sa01sa-p02.apple.com
 sa01sa.apple.com
-sa15p01nt-hepic001.asia.apple.com
 sa3-edge-bx-014.ts.apple.com
 sa3.asia.apple.com
 sabre.aiv.vpg.apple.com
@@ -43257,6 +43250,7 @@ safeview-nx.corp.apple.com
 safeview-old-mdn.apple.com
 safeview-sh-mdn.apple.com
 safeview-sh-mdn.sbz.apple.com
+safeview-sh-nwk.apple.com
 safeview-sh-prn.apple.com
 safeview-sh-prn.sbz.apple.com
 safeview.apple.com
@@ -43883,6 +43877,7 @@ secure10.storeint.apple.com
 secure11.epp.apple.com
 secure11.store.apple.com
 secure11.storeint.apple.com
+secure1k.mobileapp.apple.com
 secure1origin.storedev1.apple.com
 secure1origin.storeqa1.apple.com
 secure1origin.storeqa2.apple.com
@@ -43980,7 +43975,6 @@ seed-chickadee.smoot.apple.com
 seed-condor-aapse1a.smoot.apple.com
 seed-condor-aapse1b.smoot.apple.com
 seed-condor-aeuw1a.smoot.apple.com
-seed-condor-aeuw1ac.smoot.apple.com
 seed-condor-aeuw1b.smoot.apple.com
 seed-condor-ausw2a.smoot.apple.com
 seed-condor-ausw2b.smoot.apple.com
@@ -44382,7 +44376,6 @@ sgs-expe3303.apple.com
 sgs-expe3304-int.asia.apple.com
 sgs-expe3304.apple.com
 sgs-expe3305-int.asia.apple.com
-sgs-expe3305-intc.asia.apple.com
 sgs-expe3305.apple.com
 sgs-expe3306-int.asia.apple.com
 sgs-expe3306.apple.com
@@ -44529,7 +44522,6 @@ sh-nwk-nemo.apple.com
 sh-nwk-new-downloads-stage-origin.apple.com
 sh-nwk-new-downloads-stage.apple.com
 sh-nwk-secure-downloads.apple.com
-sh-nwk-secure.downloads-stage.apple.com
 sh-nwk-secure.epp.apple.com
 sh-nwk-secure.store.apple.com
 sh-nwk-secure.storesupp-epp.apple.com
@@ -45663,6 +45655,7 @@ ssews-pilot-mdn-pod1.apple.com
 ssews-pilot-mdn-pod2.apple.com
 ssh.0-courier.sandbox.push.apple.com
 ssh.0-courier2.push.apple.com
+ssh.0spf.apple.com
 ssi.shazam.apple.com
 ssical-ext.apple.com
 ssical-int.rno.apple.com
@@ -45713,6 +45706,7 @@ st-apple-com1.apple.com
 st-cb-carrier.itunes.apple.com
 st-cktelemetryws.icloud.apple.com
 st-cm-ireporter.apple.com
+st-cm-ireporterw.apple.com
 st-data-appattest-prod.apple.com
 st-data-development-appattest-prod.apple.com
 st-dbalvis-collector.apple.com
@@ -45765,6 +45759,7 @@ st1-dcvpnclient-vpn1.apple.com
 st1-dcvpnclient-vpn2.apple.com
 st1-dcvpnclient-vpn3.apple.com
 st1-dcvpnclient-vpn4.apple.com
+st1-dcvpnclient-vpn4s.apple.com
 st1-dcvpnclient-vpn5.apple.com
 st1-dcvpnclient-vpn6.apple.com
 st1-dcvpnclient-vpn7.apple.com
@@ -45965,7 +45960,6 @@ st11p01wwshake.apple.com
 st11p01wwspeech.apple.com
 st11p01wwsupgsa.apple.com
 st11p01wwwgsa.apple.com
-st11p10ad-splunk.iad.apple.com
 st11q11su-imsgdevauth.isu.apple.com
 st11z00ce-sgr401.apple.com
 st11z00ce-sgr402.apple.com
@@ -45991,7 +45985,6 @@ st14a01ls-hpgeoib12290201.st.ls.apple.com
 st14p00ls-jana-mpr-st14.ls.apple.com
 st14p00ls-locin-ssl-2001.ls.apple.com
 st14p00ls-locin-ssl-2002.ls.apple.com
-st14p00ls-mwpc2-st14-ssl.apple.com
 st14p00ls-mwpc2-st14-ssl.ls.apple.com
 st14p01nt-gbi4lapp001.ise.apple.com
 st14p01nt-gbi4lapp002.ise.apple.com
@@ -46048,7 +46041,6 @@ st14p05sa.apple.com
 st14p05si-kickstart002.siri.apple.com
 st14p06sa.apple.com
 st14p07sa.apple.com
-st14p09ls.apple.com
 st1dcvpnclient-vpn1.apple.com
 st1dcvpnclient-vpn2.apple.com
 st1dcvpnclient-vpn3.apple.com
@@ -46064,6 +46056,7 @@ st2.isoproxy.apple.com
 st21p01ms-dnsexternal.mps.apple.com
 st28sa-p01.apple.com
 st28sa-p01.siri.apple.com
+st28sa-p017.apple.com
 st28sa-p02.apple.com
 st28sa-x01.apple.com
 st28sa-x01.siri.apple.com
@@ -46736,7 +46729,6 @@ store-011-qs.blobstore.apple.com
 store-011-rgn.blobstore.apple.com
 store-011.blobstore.apple.com
 store-012-ci.blobstore.apple.com
-store-012-qs.apple.com
 store-012-qs.blobstore.apple.com
 store-012-rgn.blobstore.apple.com
 store-012.blobstore.apple.com
@@ -46755,6 +46747,7 @@ store-015-rgn.blobstore.apple.com
 store-015.blobstore.apple.com
 store-016-ci.blobstore.apple.com
 store-016-qs.blobstore.apple.com
+store-016-qsq.blobstore.apple.com
 store-016-rgn.blobstore.apple.com
 store-016.blobstore.apple.com
 store-017-ci.blobstore.apple.com
@@ -46769,6 +46762,7 @@ store-019-ci.blobstore.apple.com
 store-019-qs.blobstore.apple.com
 store-019-rgn.blobstore.apple.com
 store-019.blobstore.apple.com
+store-019s.blobstore.apple.com
 store-020-ci.blobstore.apple.com
 store-020-qs.blobstore.apple.com
 store-020-rgn.blobstore.apple.com
@@ -47104,7 +47098,6 @@ suppliercare-mdn.apple.com
 suppliercare-mdn.corp.apple.com
 suppliercare-nwk.corp.apple.com
 suppliercare-rno.apple.com
-suppliercare-rnoc.apple.com
 suppliercare.apple.com
 suppliercare.corp.apple.com
 suppliercare.prz.apple.com
@@ -47311,7 +47304,6 @@ sv05p00ad-ext-cloud.iad.apple.com
 sv05p00ad-ext-infcloud.iad.apple.com
 sv06p01ad-ext-cloud.iad.apple.com
 sv06p01ad-ext-infcloud.iad.apple.com
-sv06p01ad.apple.com
 sv06p01adext-cloud.iad.apple.com
 svc-partner-portal-at-qa-aws.g.apple.com
 svc-partner-portal-auto-qa.g.apple.com
@@ -48119,7 +48111,6 @@ tools.store.apple.com
 tools.storesupp.apple.com
 toolsupdater.apple.com
 toolsupdater.rno.sbz.apple.com
-toolsupdatero.apple.com
 topfritz.apple.com
 tornado.apple.com
 tortur.corp.apple.com
@@ -48349,6 +48340,7 @@ tuvix.apple.com
 tv.apple.com
 tvconnect.apple.com
 tvpartners.apple.com
+tvpartners.g.apple.com
 tvplus-airtablehub-dev-stage.gpusw1.sbz.apple.com
 tvplus-airtablehub-uat-stage.gpusw1.sbz.apple.com
 tvplus-airtablehub.gpusw1.sbz.apple.com
@@ -49032,7 +49024,6 @@ usauspl4-corpclient-vpn3.apple.com
 usauspl4-dhcp-001.dns.apple.com
 usauspl4-labclient-vpn1.apple.com
 usauspl4-labclient-vpn3.apple.com
-usauspl4-labclient-vpn38.apple.com
 usauspl4-labclient-vpn6.apple.com
 usauspl4-labclient-vpni1.corp.apple.com
 usauspl4-labclient-vpni5.apple.com
@@ -49673,7 +49664,6 @@ usersupportapi-stg-old.apple.com
 usersupportapi-stg-rno-old.apple.com
 usersupportapi-stg-rno.apple.com
 usersupportapi-stg.apple.com
-usersupportapi-stgg.apple.com
 usersupportapi-uat.apple.com
 usersupportapi.apple.com
 usersupportapistg.apple.com
@@ -50332,6 +50322,7 @@ uss-expe1101.apple.com
 uss-expe1102-int.corp.apple.com
 uss-expe1102.apple.com
 uss-expe1103-int.corp.apple.com
+uss-expe1103-intc.corp.apple.com
 uss-expe1103.apple.com
 uss-expe1104-int.corp.apple.com
 uss-expe1104.apple.com
@@ -50358,6 +50349,7 @@ uss-expe1302.apple.com
 uss-expe1303-int.corp.apple.com
 uss-expe1303.apple.com
 uss-expe1304-int.corp.apple.com
+uss-expe1304-intc.corp.apple.com
 uss-expe1304.apple.com
 uss-expe1305-int.corp.apple.com
 uss-expe1305.apple.com
@@ -50520,6 +50512,7 @@ ussjc1-client-vpn15.apple.com
 ussjc1-client-vpn16.apple.com
 ussjc1-dcvpnclient-vpn.apple.com
 ussjc1-dcvpnclient-vpn1.apple.com
+ussjc1-dcvpnclient-vpn1w.apple.com
 ussjc1-dcvpnclient-vpn2.apple.com
 ussjc1-dcvpnclient-vpn3.apple.com
 ussjc1-dcvpnclient-vpn4.apple.com
@@ -50755,6 +50748,7 @@ usw2-acivr-enterprise3-primary-pbz-stage.apple.com
 usw2-acivr-enterprise3-primary-pbz-stage.spbz.apple.com
 usw2-acivr-enterprise3-secondary-pbz-stage.apple.com
 usw2-acivr-enterprise3-secondary-pbz-stage.spbz.apple.com
+usw2-acivr-enterprise3-secondary-pbz-stagew.apple.com
 usw2-acivr-enterprise4-primary-pbz-stage.apple.com
 usw2-acivr-enterprise4-primary-pbz-stage.spbz.apple.com
 usw2-acivr-enterprise4-secondary-pbz-stage.apple.com
@@ -51144,7 +51138,6 @@ utahedge-bx-026.ts.apple.com
 utajc2-vp-vst-019.ts.apple.com
 utd-uat.apple.com
 uts-api-siri.itunes.apple.com
-uts-api-siria.itunes.apple.com
 uts-api-staging.itunes.trbo.apple.com
 uts-api-web-marketing.itunes.apple.com
 uts-api.itunes.apple.com
@@ -51402,6 +51395,7 @@ validation.apple.com
 validation.isu.apple.com
 validation.studies.apple.com
 validation3.isu.apple.com
+validationk.apple.com
 validationnwk.apple.com
 vantage-dashboard-osv.awuse2.spbz.apple.com
 vantage-dashboard-osv.awusw2.spbz.apple.com
@@ -51678,7 +51672,6 @@ vod-aoc.tv.apple.com
 vod-ap-amt.tv.apple.com
 vod-ap-aoc.tv.apple.com
 vod-ap-im.tv.apple.com
-vod-ap-ime.tv.apple.com
 vod-ap-svod.tv.apple.com
 vod-ap1-amt.tv.apple.com
 vod-ap1-aoc-aec.tv.g.apple.com
@@ -51705,7 +51698,6 @@ volume-support.isu.apple.com
 volume.apple.com
 volume.buy.itunes.apple.com
 volume.itunes.apple.com
-volume7.apple.com
 volumeitunesprogram-a-old.apple.com
 volumeitunesprogram-a.apple.com
 volumeitunesprogram-b-old.apple.com
@@ -52159,7 +52151,6 @@ webgdvat02.apple.com
 webgdvitws-old.apple.com
 webgdvitws.apple.com
 webgdvitwsold.apple.com
-webgdvitwst.apple.com
 webgdvm.apple.com
 webgdvtws.apple.com
 webgmacc-mdn.apple.com
@@ -52268,7 +52259,6 @@ welcomeforward-prn.apple.com
 welcomeforward.apple.com
 wellness-bz.apple.com
 wellness-content-prod.apple.com
-wellness-content-prodw.apple.com
 wellness-mdm.apple.com
 wellness-old.apple.com
 wellness-origin.apple.com
@@ -52406,6 +52396,8 @@ workshops-admin-uat.corp.apple.com
 workshops-uat.apple.com
 workshops.apple.com
 workspace.corp.apple.com
+workspace.customer.apple.com
+workspace.uat.customer.apple.com
 workswithiphone.apple.com
 wpc-ae-ingestion-external-stage.apple.com
 wpc-content.apple.com
