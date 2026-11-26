@@ -1,17 +1,14 @@
-0.144.bing.com
 0.r.bat.bing.com
 029b378e760e0486752615900c22882averify.bing.com
 03c430e58ce18459e1f2c813948a6053verify.bing.com
 05cf63e817edbe81c70bc2f7e32c2c4f.verify.bing.com
 082b5ed2b0484bdc88404af196b78953.verify.bing.com
 089317e1c9205c555f86d2faaab2c337verify.bing.com
-0amt.bing.com
 0bat.bing.com
 0c5f7ca0ec0752119c0e727cf7ee723dandvalueverify.bing.com
 0esoq.bing.com
 0f8a0fe0603ead942304a2ee4a44de8cverify.bing.com
 0jli4.bing.com
-1000278a.r.bat.bing.com
 1000377.r.bat.bing.com
 1001-110.bing.com
 1001-173.bing.com
@@ -46,14 +43,12 @@
 1023252.r.bat.bing.com
 1023565.r.bat.bing.com
 1027187.r.bat.bing.com
-1027327c.r.bat.bing.com
 1027417.r.bat.bing.com
 1027567.r.bat.bing.com
 1030628.r.bat.bing.com
 1030685.r.bat.bing.com
 1030854.r.bat.bing.com
 1032453.r.bat.bing.com
-1033131g.r.bat.bing.com
 1034102.r.bat.bing.com
 1034301.r.bat.bing.com
 1034704.r.bat.bing.com
@@ -108,7 +103,6 @@
 1090462.r.bat.bing.com
 1091450.r.bat.bing.com
 1092931.r.bat.bing.com
-1092933i.r.bat.bing.com
 1095.r.bat.bing.com
 1097468.r.bat.bing.com
 1097579.r.bat.bing.com
@@ -132,14 +126,12 @@
 111321.r.bat.bing.com
 1115703.r.bat.bing.com
 111634.r.bat.bing.com
-111634g.r.bat.bing.com
 1118253.r.bat.bing.com
 1119710.r.bat.bing.com
 112.bing.com
 1120284.r.bat.bing.com
 1120636.r.bat.bing.com
 1120930.r.bat.bing.com
-1120939w.r.bat.bing.com
 1121906.r.bat.bing.com
 1122012.r.bat.bing.com
 1122061.r.bat.bing.com
@@ -217,12 +209,10 @@
 1195546.r.bat.bing.com
 119626.r.bat.bing.com
 1198629.r.bat.bing.com
-12.bing.com
 120.bing.com
 1205658.r.bat.bing.com
 1208771.r.bat.bing.com
 1209226.r.bat.bing.com
-1211470g.r.bat.bing.com
 1212143.r.bat.bing.com
 1212423.r.bat.bing.com
 1212497.r.bat.bing.com
@@ -239,7 +229,6 @@
 1236953.r.bat.bing.com
 1237649.r.bat.bing.com
 1240.r.bat.bing.com
-12401.r.bat.bing.com
 1247113.r.bat.bing.com
 1247354.r.bat.bing.com
 12520.r.bat.bing.com
@@ -247,7 +236,6 @@
 125447.r.bat.bing.com
 1255199.r.bat.bing.com
 1259917.r.bat.bing.com
-1259917g.r.bat.bing.com
 1268379.r.bat.bing.com
 1268692.r.bat.bing.com
 1270143.r.bat.bing.com
@@ -260,7 +248,6 @@
 1286448.r.bat.bing.com
 12874.r.bat.bing.com
 1292321.r.bat.bing.com
-1292694o.r.bat.bing.com
 1296010.r.bat.bing.com
 1297840.r.bat.bing.com
 1299080.r.bat.bing.com
@@ -281,7 +268,6 @@
 1317499.r.bat.bing.com
 132.bing.com
 1322652.r.bat.bing.com
-1325992a.r.bat.bing.com
 1326027.r.bat.bing.com
 1329906.r.bat.bing.com
 133.bing.com
@@ -393,7 +379,6 @@
 1353008.r.bat.bing.com
 1355943.r.bat.bing.com
 135794.r.bat.bing.com
-1359058g.r.bat.bing.com
 136000171.r.bat.bing.com
 136000951.r.bat.bing.com
 136001178.r.bat.bing.com
@@ -626,7 +611,6 @@
 140025956.r.bat.bing.com
 140026117.r.bat.bing.com
 140026376.r.bat.bing.com
-140028007.r.bat.bing.com
 140028688.r.bat.bing.com
 140028732.r.bat.bing.com
 140028743.r.bat.bing.com
@@ -664,7 +648,6 @@
 140074463.r.bat.bing.com
 140075744.r.bat.bing.com
 140077039.r.bat.bing.com
-140078034.r.bat.bing.com
 140078161.r.bat.bing.com
 140079762.r.bat.bing.com
 140080998.r.bat.bing.com
@@ -850,7 +833,6 @@
 141132566.r.bat.bing.com
 141135979.r.bat.bing.com
 141136664.r.bat.bing.com
-141139252.r.bat.bing.com
 141139590.r.bat.bing.com
 141139618.r.bat.bing.com
 141140529.r.bat.bing.com
@@ -980,7 +962,6 @@
 1440956.r.bat.bing.com
 14424.r.bat.bing.com
 1442753.r.bat.bing.com
-1445537q.r.bat.bing.com
 145000222.r.bat.bing.com
 145000237.r.bat.bing.com
 145000246.r.bat.bing.com
@@ -1009,7 +990,6 @@
 1453990.r.bat.bing.com
 1454275.r.bat.bing.com
 1455086.r.bat.bing.com
-1455455g.r.bat.bing.com
 1455465.r.bat.bing.com
 146000068.r.bat.bing.com
 146000132.r.bat.bing.com
@@ -1102,7 +1082,6 @@
 1490789.r.bat.bing.com
 149116169.r.bat.bing.com
 149117032.r.bat.bing.com
-1493909o.r.bat.bing.com
 1494233.r.bat.bing.com
 14m2u-220.bing.com
 14m2u-235.bing.com
@@ -1297,7 +1276,6 @@
 1573072.r.bat.bing.com
 1573197.r.bat.bing.com
 1579734.r.bat.bing.com
-1579913c.r.bat.bing.com
 158.247.222.188.cn.bing.com
 1580537.r.bat.bing.com
 158306.r.bat.bing.com
@@ -1320,7 +1298,6 @@
 159001921.r.bat.bing.com
 159002496.r.bat.bing.com
 159002512.r.bat.bing.com
-1590860k.r.bat.bing.com
 1595569.r.bat.bing.com
 1598452.r.bat.bing.com
 1598454.r.bat.bing.com
@@ -1346,7 +1323,6 @@
 160426.r.bat.bing.com
 1606694.r.bat.bing.com
 1606903.r.bat.bing.com
-1608308.r.bat.bing.com
 1610.r.bat.bing.com
 1614159.r.bat.bing.com
 1614334.r.bat.bing.com
@@ -1408,7 +1384,6 @@
 163125171.r.bat.bing.com
 163133141.r.bat.bing.com
 1631593.r.bat.bing.com
-1633451.r.bat.bing.com
 16345.r.bat.bing.com
 1639392.r.bat.bing.com
 1639463.r.bat.bing.com
@@ -1466,7 +1441,6 @@
 1661404.r.bat.bing.com
 16628.r.bat.bing.com
 1663629.r.bat.bing.com
-1664836g.r.bat.bing.com
 166624.r.bat.bing.com
 1667373.r.bat.bing.com
 16682.r.bat.bing.com
@@ -1649,7 +1623,6 @@
 174126925.r.bat.bing.com
 174133862.r.bat.bing.com
 1742250.r.bat.bing.com
-1742250o.r.bat.bing.com
 1743302.r.bat.bing.com
 1744665.r.bat.bing.com
 1744996.r.bat.bing.com
@@ -1661,7 +1634,6 @@
 1753575.r.bat.bing.com
 1753909.r.bat.bing.com
 1757565.r.bat.bing.com
-1758551.r.bat.bing.com
 1759956.r.bat.bing.com
 176000012.r.bat.bing.com
 176000013.r.bat.bing.com
@@ -1679,7 +1651,6 @@
 176000201.r.bat.bing.com
 176000225.r.bat.bing.com
 176000228.r.bat.bing.com
-1760251a.r.bat.bing.com
 1762450.r.bat.bing.com
 1762492.r.bat.bing.com
 1763801.r.bat.bing.com
@@ -1696,14 +1667,12 @@
 1771382.r.bat.bing.com
 1771383.r.bat.bing.com
 1772978.r.bat.bing.com
-1774648g.r.bat.bing.com
 177495.r.bat.bing.com
 1776440.r.bat.bing.com
 178000096.r.bat.bing.com
 1781065.r.bat.bing.com
 1781362.r.bat.bing.com
 1782998.r.bat.bing.com
-1782998a.r.bat.bing.com
 178322.r.bat.bing.com
 1784653.r.bat.bing.com
 179000002.r.bat.bing.com
@@ -1736,7 +1705,6 @@
 1813977.r.bat.bing.com
 1814747.r.bat.bing.com
 1815884.r.bat.bing.com
-1816072i.r.bat.bing.com
 182000305.r.bat.bing.com
 182000462.r.bat.bing.com
 182000504.r.bat.bing.com
@@ -1821,7 +1789,6 @@
 1878316.r.bat.bing.com
 1879090.r.bat.bing.com
 18797.r.bat.bing.com
-18809.r.bat.bing.com
 1882966.r.bat.bing.com
 1885015.r.bat.bing.com
 18861.r.bat.bing.com
@@ -1900,7 +1867,6 @@
 2001150.r.bat.bing.com
 2001151.r.bat.bing.com
 2001152.r.bat.bing.com
-2001152i.r.bat.bing.com
 2001155.r.bat.bing.com
 2001165.r.bat.bing.com
 2001167.r.bat.bing.com
@@ -1935,7 +1901,6 @@
 2020970.r.bat.bing.com
 2024135.r.bat.bing.com
 2026864.r.bat.bing.com
-2027178q.r.bat.bing.com
 2027287.r.bat.bing.com
 2027519.r.bat.bing.com
 2030026.r.bat.bing.com
@@ -1989,7 +1954,6 @@
 2179993.r.bat.bing.com
 2191672.r.bat.bing.com
 2196686.r.bat.bing.com
-2199596y.r.bat.bing.com
 2204506.r.bat.bing.com
 22046.r.bat.bing.com
 2208372.r.bat.bing.com
@@ -2043,16 +2007,13 @@
 2317083.r.bat.bing.com
 2318659.r.bat.bing.com
 2324019.r.bat.bing.com
-2324019e.r.bat.bing.com
 232615.r.bat.bing.com
 232d8cf60f50388c49be51a500f7f116.verify.bing.com
 2335582.r.bat.bing.com
-2337218a.r.bat.bing.com
 2340057.r.bat.bing.com
 2341574.r.bat.bing.com
 23419.r.bat.bing.com
 2342292.r.bat.bing.com
-2345653s.r.bat.bing.com
 234579.r.bat.bing.com
 2348071.r.bat.bing.com
 2350061.r.bat.bing.com
@@ -2073,10 +2034,8 @@
 2368788.r.bat.bing.com
 2368978.r.bat.bing.com
 23727.r.bat.bing.com
-237275.r.bat.bing.com
 2377214.r.bat.bing.com
 2378893.r.bat.bing.com
-2380669g.r.bat.bing.com
 2380962.r.bat.bing.com
 238187.r.bat.bing.com
 2382853.r.bat.bing.com
@@ -2084,7 +2043,6 @@
 2384278.r.bat.bing.com
 2385798.r.bat.bing.com
 2388180.r.bat.bing.com
-2395342.r.bat.bing.com
 2400083.r.bat.bing.com
 2400084.r.bat.bing.com
 2402051.r.bat.bing.com
@@ -2099,7 +2057,6 @@
 241128.r.bat.bing.com
 2412600.r.bat.bing.com
 2413441.r.bat.bing.com
-2413567g.r.bat.bing.com
 2413677.r.bat.bing.com
 2413678.r.bat.bing.com
 2413680.r.bat.bing.com
@@ -2111,14 +2068,11 @@
 2423512.r.bat.bing.com
 2423564.r.bat.bing.com
 2426285.r.bat.bing.com
-2428580m.r.bat.bing.com
 242998.r.bat.bing.com
 2430789.r.bat.bing.com
 2432145.r.bat.bing.com
-2433308.r.bat.bing.com
 2437735.r.bat.bing.com
 2438298.r.bat.bing.com
-2441592k.r.bat.bing.com
 2441882.r.bat.bing.com
 2445885.r.bat.bing.com
 2446743.r.bat.bing.com
@@ -2127,7 +2081,6 @@
 2447964.r.bat.bing.com
 2449904.r.bat.bing.com
 2450.r.bat.bing.com
-24503.r.bat.bing.com
 2456959.r.bat.bing.com
 2461657.r.bat.bing.com
 2462672.r.bat.bing.com
@@ -2169,7 +2122,6 @@
 25061.r.bat.bing.com
 2509132.r.bat.bing.com
 2509482.r.bat.bing.com
-2510850.r.bat.bing.com
 2512693.r.bat.bing.com
 2512865.r.bat.bing.com
 2513817.r.bat.bing.com
@@ -2177,7 +2129,6 @@
 2514355.r.bat.bing.com
 2515036.r.bat.bing.com
 25231.r.bat.bing.com
-25252525252525252fwww.bing.com
 2529647.r.bat.bing.com
 252fcn.bing.com
 252fwww.bing.com
@@ -2208,7 +2159,6 @@
 2549111.r.bat.bing.com
 2549112.r.bat.bing.com
 254955.r.bat.bing.com
-2550696.r.bat.bing.com
 2550981.r.bat.bing.com
 2552732.r.bat.bing.com
 2553086.r.bat.bing.com
@@ -2218,7 +2168,6 @@
 2555429.r.bat.bing.com
 2557212.r.bat.bing.com
 2558171.r.bat.bing.com
-255strict.bing.com
 2560448.r.bat.bing.com
 25637.r.bat.bing.com
 2569677.r.bat.bing.com
@@ -2266,7 +2215,6 @@
 2622992.r.bat.bing.com
 2623126.r.bat.bing.com
 2623530.r.bat.bing.com
-2623530e.r.bat.bing.com
 2623549.r.bat.bing.com
 2623606.r.bat.bing.com
 2625082.r.bat.bing.com
@@ -2281,7 +2229,6 @@
 2641016.r.bat.bing.com
 2642198.r.bat.bing.com
 2642202.r.bat.bing.com
-2642202a.r.bat.bing.com
 2644482.r.bat.bing.com
 2644637.r.bat.bing.com
 2645594.r.bat.bing.com
@@ -2305,7 +2252,6 @@
 2652979.r.bat.bing.com
 2652987.r.bat.bing.com
 2652990.r.bat.bing.com
-2652990s.r.bat.bing.com
 2652995.r.bat.bing.com
 2656463.r.bat.bing.com
 2658669.r.bat.bing.com
@@ -2330,10 +2276,8 @@
 26797.r.bat.bing.com
 2680506.r.bat.bing.com
 2680509.r.bat.bing.com
-2682583g.r.bat.bing.com
 2686323.r.bat.bing.com
 2689132.r.bat.bing.com
-2689661q.r.bat.bing.com
 2690852.r.bat.bing.com
 2690979.r.bat.bing.com
 2691778.r.bat.bing.com
@@ -2341,12 +2285,10 @@
 2703313.r.bat.bing.com
 2704434.r.bat.bing.com
 2704996.r.bat.bing.com
-2708456c.r.bat.bing.com
 2709429.r.bat.bing.com
 2711444.r.bat.bing.com
 27129ff5af6201627cd99818150c6648andvalueverify.bing.com
 2714498.r.bat.bing.com
-2714498a.r.bat.bing.com
 271612.r.bat.bing.com
 2719693.r.bat.bing.com
 2722820.r.bat.bing.com
@@ -2369,9 +2311,7 @@
 2763727.r.bat.bing.com
 2768335.r.bat.bing.com
 2768821.r.bat.bing.com
-2768821c.r.bat.bing.com
 2769185.r.bat.bing.com
-2773822a.r.bat.bing.com
 2774778.r.bat.bing.com
 2776076.r.bat.bing.com
 2777162.r.bat.bing.com
@@ -2388,7 +2328,6 @@
 2799060.r.bat.bing.com
 2801785.r.bat.bing.com
 2802046.r.bat.bing.com
-2802936e.r.bat.bing.com
 2803542.r.bat.bing.com
 2807138.r.bat.bing.com
 2807149.r.bat.bing.com
@@ -2407,12 +2346,10 @@
 2809635.r.bat.bing.com
 2809886.r.bat.bing.com
 2811244.r.bat.bing.com
-281311.r.bat.bing.com
 2821119.r.bat.bing.com
 282113.r.bat.bing.com
 2821417.r.bat.bing.com
 2823302.r.bat.bing.com
-2823302c.r.bat.bing.com
 2825107.r.bat.bing.com
 2826016.r.bat.bing.com
 2827500.r.bat.bing.com
@@ -2438,12 +2375,9 @@
 2856397.r.bat.bing.com
 2860162.r.bat.bing.com
 2860805.r.bat.bing.com
-2862670.r.bat.bing.com
-2863222e.r.bat.bing.com
 2869331.r.bat.bing.com
 2869854.r.bat.bing.com
 2871800.r.bat.bing.com
-28718007.r.bat.bing.com
 2874767.r.bat.bing.com
 2878606.r.bat.bing.com
 2879766.r.bat.bing.com
@@ -2479,7 +2413,6 @@
 2946024.r.bat.bing.com
 2947333.r.bat.bing.com
 2950391.r.bat.bing.com
-2953944i.r.bat.bing.com
 2959732.r.bat.bing.com
 2960008.r.bat.bing.com
 2962662.r.bat.bing.com
@@ -2539,7 +2472,6 @@
 3043079.r.bat.bing.com
 3043679.r.bat.bing.com
 30439.r.bat.bing.com
-3044165m.r.bat.bing.com
 3045659.r.bat.bing.com
 3049280.r.bat.bing.com
 3049879.r.bat.bing.com
@@ -2623,7 +2555,6 @@
 311632.r.bat.bing.com
 3117345.r.bat.bing.com
 3120437.r.bat.bing.com
-3128884c.r.bat.bing.com
 3130540.r.bat.bing.com
 3139.r.bat.bing.com
 3141847.r.bat.bing.com
@@ -2661,7 +2592,6 @@
 318844.r.bat.bing.com
 3188528.r.bat.bing.com
 3189292.r.bat.bing.com
-3189515.r.bat.bing.com
 3194948.r.bat.bing.com
 3194958.r.bat.bing.com
 3195800.r.bat.bing.com
@@ -2705,7 +2635,6 @@
 32003314.r.bat.bing.com
 3201442.r.bat.bing.com
 3202592.r.bat.bing.com
-3212826w.r.bat.bing.com
 3213852.r.bat.bing.com
 3214704.r.bat.bing.com
 3215187.r.bat.bing.com
@@ -2737,14 +2666,12 @@
 3267422.r.bat.bing.com
 3268295.r.bat.bing.com
 3271270.r.bat.bing.com
-3271298.r.bat.bing.com
 3272625.r.bat.bing.com
 3272637.r.bat.bing.com
 3276364.r.bat.bing.com
 3277691.r.bat.bing.com
 3279042.r.bat.bing.com
 3279243.r.bat.bing.com
-3279498.r.bat.bing.com
 3279678.r.bat.bing.com
 3282017.r.bat.bing.com
 328218.r.bat.bing.com
@@ -2758,13 +2685,11 @@
 3294317.r.bat.bing.com
 329495.r.bat.bing.com
 3296135.r.bat.bing.com
-3296135c.r.bat.bing.com
 3296169.r.bat.bing.com
 3297.r.bat.bing.com
 33000006.r.bat.bing.com
 33000064.r.bat.bing.com
 33000099.r.bat.bing.com
-33000448.r.bat.bing.com
 33000700.r.bat.bing.com
 33001150.r.bat.bing.com
 33001400.r.bat.bing.com
@@ -2798,11 +2723,9 @@
 3313245.r.bat.bing.com
 331746.r.bat.bing.com
 333284a53b1639ce9388460d85e3f6a0verify.bing.com
-334181q.r.bat.bing.com
 33487.r.bat.bing.com
 335049.r.bat.bing.com
 335421.r.bat.bing.com
-336230a.r.bat.bing.com
 33699.r.bat.bing.com
 337285.r.bat.bing.com
 337519.r.bat.bing.com
@@ -2948,7 +2871,6 @@
 36183.r.bat.bing.com
 3647.r.bat.bing.com
 36792.r.bat.bing.com
-367925.r.bat.bing.com
 368ffa9a8aede834d684875b4a9bd8e7verify.bing.com
 369213.r.bat.bing.com
 37000236.r.bat.bing.com
@@ -3019,7 +2941,6 @@
 38002913.r.bat.bing.com
 38003031.r.bat.bing.com
 38003074.r.bat.bing.com
-38333a.r.bat.bing.com
 383402.r.bat.bing.com
 386959.r.bat.bing.com
 387805.r.bat.bing.com
@@ -3061,7 +2982,6 @@
 40044256.r.bat.bing.com
 40044263.r.bat.bing.com
 40044266.r.bat.bing.com
-40044274.r.bat.bing.com
 40044703.r.bat.bing.com
 40049274.r.bat.bing.com
 40051272.r.bat.bing.com
@@ -3127,7 +3047,6 @@
 411128.r.bat.bing.com
 411162.r.bat.bing.com
 414920.r.bat.bing.com
-414920a.r.bat.bing.com
 415379.r.bat.bing.com
 41550.r.bat.bing.com
 41664.r.bat.bing.com
@@ -3139,7 +3058,6 @@
 42014255.r.bat.bing.com
 42015791.r.bat.bing.com
 42021093.r.bat.bing.com
-42026344.r.bat.bing.com
 42028049.r.bat.bing.com
 42029060.r.bat.bing.com
 42032771.r.bat.bing.com
@@ -3190,11 +3108,9 @@
 42071997.r.bat.bing.com
 4213.r.bat.bing.com
 421377.r.bat.bing.com
-421694g.r.bat.bing.com
 421715.r.bat.bing.com
 42237.r.bat.bing.com
 4224.r.bat.bing.com
-42245.r.bat.bing.com
 424359.r.bat.bing.com
 42c126ddb6c702be66eaba91342f8d14verify.bing.com
 43002417.r.bat.bing.com
@@ -3279,7 +3195,6 @@
 44105487.r.bat.bing.com
 44107297.r.bat.bing.com
 44112776.r.bat.bing.com
-44114584.r.bat.bing.com
 44115258.r.bat.bing.com
 44118929.r.bat.bing.com
 44125249.r.bat.bing.com
@@ -3380,7 +3295,6 @@
 46090558.r.bat.bing.com
 46093514.r.bat.bing.com
 46094523.r.bat.bing.com
-46096364.r.bat.bing.com
 46099178.r.bat.bing.com
 46102100.r.bat.bing.com
 46104391.r.bat.bing.com
@@ -3409,7 +3323,6 @@
 47021976.r.bat.bing.com
 47024619.r.bat.bing.com
 47025942.r.bat.bing.com
-47031613.r.bat.bing.com
 47037739.r.bat.bing.com
 47037790.r.bat.bing.com
 47039924.r.bat.bing.com
@@ -3483,12 +3396,10 @@
 48068229.r.bat.bing.com
 48068777.r.bat.bing.com
 48073901.r.bat.bing.com
-48074395.r.bat.bing.com
 48081686.r.bat.bing.com
 48082855.r.bat.bing.com
 48085379.r.bat.bing.com
 48088944.r.bat.bing.com
-48089841.r.bat.bing.com
 48090158.r.bat.bing.com
 48092880.r.bat.bing.com
 48093953.r.bat.bing.com
@@ -3501,7 +3412,6 @@
 48102723.r.bat.bing.com
 48103477.r.bat.bing.com
 48103494.r.bat.bing.com
-48107408.r.bat.bing.com
 48108181.r.bat.bing.com
 48113.r.bat.bing.com
 48113360.r.bat.bing.com
@@ -3530,7 +3440,6 @@
 493271.r.bat.bing.com
 4939.r.bat.bing.com
 494160.r.bat.bing.com
-49499.r.bat.bing.com
 4lab.cowww.bing.com
 4thdimensionindia.inwww.bing.com
 50009691.r.bat.bing.com
@@ -3554,7 +3463,6 @@
 51000060.r.bat.bing.com
 51000104.r.bat.bing.com
 5103.r.bat.bing.com
-51903.r.bat.bing.com
 52.5c.85ae.static.theplanet.comwww.bing.com
 52000005.r.bat.bing.com
 52000048.r.bat.bing.com
@@ -3866,7 +3774,6 @@
 54078742.r.bat.bing.com
 54079211.r.bat.bing.com
 54090030.r.bat.bing.com
-54090593.r.bat.bing.com
 54101002.r.bat.bing.com
 54103904.r.bat.bing.com
 54109107.r.bat.bing.com
@@ -3903,11 +3810,9 @@
 569806.r.bat.bing.com
 573093.r.bat.bing.com
 575249.r.bat.bing.com
-575793.r.bat.bing.com
 577405.r.bat.bing.com
 578790.r.bat.bing.com
 57947.r.bat.bing.com
-57947a.r.bat.bing.com
 58000019.r.bat.bing.com
 584178.r.bat.bing.com
 584657.r.bat.bing.com
@@ -3918,7 +3823,6 @@
 590431.r.bat.bing.com
 591035.r.bat.bing.com
 591242.r.bat.bing.com
-592364s.r.bat.bing.com
 592504.r.bat.bing.com
 592841.r.bat.bing.com
 593999.r.bat.bing.com
@@ -4156,7 +4060,6 @@
 71079286.r.bat.bing.com
 71082390.r.bat.bing.com
 71086610.r.bat.bing.com
-71090207.r.bat.bing.com
 71090228.r.bat.bing.com
 71090254.r.bat.bing.com
 71092441.r.bat.bing.com
@@ -4176,13 +4079,11 @@
 72864.r.bat.bing.com
 735669.r.bat.bing.com
 7360.r.bat.bing.com
-736389m.r.bat.bing.com
 736856.r.bat.bing.com
 746785.r.bat.bing.com
 74e9f8e8fc3d64ab08cccbb4fdafc419verify.bing.com
 75294.r.bat.bing.com
 753299.r.bat.bing.com
-754940.r.bat.bing.com
 755744.r.bat.bing.com
 756081.r.bat.bing.com
 756861.r.bat.bing.com
@@ -4191,9 +4092,7 @@
 762566.r.bat.bing.com
 763382.r.bat.bing.com
 7635.r.bat.bing.com
-765062o.r.bat.bing.com
 769693.r.bat.bing.com
-769693m.r.bat.bing.com
 774263.r.bat.bing.com
 775985.r.bat.bing.com
 775987.r.bat.bing.com
@@ -4222,7 +4121,6 @@
 79013175.r.bat.bing.com
 79015113.r.bat.bing.com
 79024169.r.bat.bing.com
-79024478.r.bat.bing.com
 79028855.r.bat.bing.com
 79029772.r.bat.bing.com
 79029826.r.bat.bing.com
@@ -4293,7 +4191,6 @@
 7a4fbda7bcd850667eefd7a915c79e86verify.bing.com
 7acfefe637827d6bd92b84f89a208116.verify.bing.com
 7b5f9806edb31cb5f32c83252a17144fverify.bing.com
-7c.bing.com
 7emesens.tnwww.bing.com
 7f127f63964eea801802b65fd4a78576andvalueverify.bing.com
 7ricoplumbing.com.verify.bing.com
@@ -4307,18 +4204,15 @@
 808855.r.bat.bing.com
 808874.r.bat.bing.com
 8093.r.bat.bing.com
-812772.r.bat.bing.com
 815024.r.bat.bing.com
 815458.r.bat.bing.com
 815996.r.bat.bing.com
-81616q.r.bat.bing.com
 816891.r.bat.bing.com
 8183.r.bat.bing.com
 818457.r.bat.bing.com
 820501.r.bat.bing.com
 820508.r.bat.bing.com
 821125.r.bat.bing.com
-823704.r.bat.bing.com
 8245191054b17f5bdcffbab9fd2395d5verify.bing.com
 824935.r.bat.bing.com
 827298.r.bat.bing.com
@@ -4344,8 +4238,6 @@
 883101.r.bat.bing.com
 884314.r.bat.bing.com
 889900.r.bat.bing.com
-889w.r.bat.bing.com
-891733.r.bat.bing.com
 892635.r.bat.bing.com
 893563.r.bat.bing.com
 894351.r.bat.bing.com
@@ -4353,9 +4245,7 @@
 894818.r.bat.bing.com
 894887.r.bat.bing.com
 89658.r.bat.bing.com
-897094m.r.bat.bing.com
 89b96653dfaea2eab7d07036bcd0cdfa.verify.bing.com
-89www.bing.com
 8aeb6d545189452c801b54dfca8fda8fandvalueverify.bing.com
 8b9334d2f7b9364cc9547871bc490a22.verify.bing.com
 8e65f2a9d557f5725c8931d72d62a5efverify.bing.com
@@ -4377,12 +4267,10 @@
 928230.r.bat.bing.com
 928299.r.bat.bing.com
 93021.r.bat.bing.com
-930653a.r.bat.bing.com
 9310.r.bat.bing.com
 932457.r.bat.bing.com
 933700.r.bat.bing.com
 934075.r.bat.bing.com
-934742m.r.bat.bing.com
 934937.r.bat.bing.com
 934986.r.bat.bing.com
 934992.r.bat.bing.com
@@ -4392,7 +4280,6 @@
 943183.r.bat.bing.com
 943689.r.bat.bing.com
 945075.r.bat.bing.com
-945217m.r.bat.bing.com
 948.r.bat.bing.com
 948704.r.bat.bing.com
 948927.r.bat.bing.com
@@ -4410,7 +4297,6 @@
 954452.r.bat.bing.com
 954488.r.bat.bing.com
 955374.r.bat.bing.com
-955585o.r.bat.bing.com
 955647.r.bat.bing.com
 955681.r.bat.bing.com
 95571.r.bat.bing.com
@@ -4436,7 +4322,6 @@
 985930.r.bat.bing.com
 985937.r.bat.bing.com
 98750.r.bat.bing.com
-98750i.r.bat.bing.com
 9884.r.bat.bing.com
 98e2dc514806f3e0817f0b88a1acc707.verify.bing.com
 99000.r.bat.bing.com
@@ -4450,6 +4335,7 @@
 9e392f0f2813898cdd6bcef08abed868.3d-wallpanels.co.uktoverify.bing.com
 _cisco-uds._tcp.bing.com
 _cisco-uds.bing.com
+_cn.bing.com
 _collab-edge._tls.bing.com
 _collab-edge.bing.com
 _cuplogin._tcp.bing.com
@@ -4662,7 +4548,6 @@ aky.bing.com
 alb.bing.com
 alc.bing.com
 alf.bing.com
-algolia-search-app.bing.com
 alinajian.comwww.bing.com
 allinonelandscaping.cawww.bing.com
 alm.bing.com
@@ -5010,7 +4895,6 @@ bcy.bing.com
 bcz.bing.com
 bda.bing.com
 bdad1e37477b004799571292d8802cbf.verify.bing.com
-bdad1e37477b004799571292d8802cbf1.verify.bing.com
 bdb.bing.com
 bdc.bing.com
 bdd.bing.com
@@ -5068,7 +4952,6 @@ bft.bing.com
 bfu.bing.com
 bfx.bing.com
 bfy.bing.com
-bfyhhkwjkz.bing.com
 bfz.bing.com
 bgc.bing.com
 bgd.bing.com
@@ -5110,12 +4993,10 @@ big.bing.com
 bii.bing.com
 bik.bing.com
 bill.gates.bing.com
-bill.gates.is.your.master.so.use.bing.com
 bim.bing.com
 bing-realtime-news-int.bing.com
 bing-realtime-news-prod.bing.com
 bing.bing.bing.goes.the.internet.bing.bing.bing.goes.the.internet.bing.com
-bing.comc.bing.com
 bingcom.golen2.comcn.bing.com
 bingoffers.stci.bing.com
 bip.bing.com
@@ -5125,7 +5006,6 @@ bir.bing.com
 bitei-gs.comwww.bing.com
 bix.bing.com
 biy.bing.com
-bizhi.bing.com
 bizima.jpwww.bing.com
 bj1.api.bing.com
 bja.bing.com
@@ -5558,7 +5438,6 @@ cgy.bing.com
 ch.bing.com
 ch1.m.bing.com
 ch1.wp.m.bing.com
-ch1d.bing.com
 cha.bing.com
 chandler.bing.com
 chat.bat.bing.com
@@ -5647,7 +5526,6 @@ cku.bing.com
 ckz.bing.com
 cl.bing.com
 classroom.bing.com
-claude.bing.com
 clc.bing.com
 cld.bing.com
 cle.bing.com
@@ -5673,7 +5551,6 @@ clu.bing.com
 clw.bing.com
 cly.bing.com
 cma.bing.com
-cmanish.bing.com
 cmb.bing.com
 cmc.bing.com
 cmd.bing.com
@@ -5721,7 +5598,6 @@ col.bing.com
 collab.bing.com
 collegiumtalentum.comwww.bing.com
 colonialmarines.co.ukwww.bing.com
-com4.bing.com
 commerce.bing.com
 compujal.comwww.bing.com
 condosycasasvacacionales.comwww.bing.com
@@ -5787,14 +5663,12 @@ covid19.web.bing.com
 covid19.www1.bing.com
 covid191017.bing.com
 covid192018.bing.com
-covid19a.host.bing.com
 covid19bbs.bing.com
 covid19blog.bing.com
 covid19dns1.bing.com
 covid19forum.bing.com
 covid19ftp.bing.com
 covid19host.bing.com
-covid19hosta.bing.com
 covid19mail2.bing.com
 covid19mx7.bing.com
 covid19ns2.bing.com
@@ -5964,7 +5838,6 @@ czr.bing.com
 czt.bing.com
 czx.bing.com
 czy.bing.com
-d00d0231bcfacdd375d78ce06ea40c4dandvalueverify.bing.com
 d420f18d92ec45ec9569baf3595fe721.verify.bing.com
 daa.bing.com
 dab.bing.com
@@ -6132,7 +6005,6 @@ dic.bing.com
 dict.bing.com
 digitalpromoindia.comwww.bing.com
 digitscript.inwww.bing.com
-dih.bing.com
 dik.bing.com
 dio.bing.com
 dip.bing.com
@@ -6320,7 +6192,6 @@ dsf.bing.com
 dsh.bing.com
 dsj.bing.com
 dsk.bing.com
-dsl.bing.com
 dsm.bing.com
 dsp.bing.com
 dsr.bing.com
@@ -6408,7 +6279,6 @@ dyj.bing.com
 dyk.bing.com
 dym.bing.com
 dyn.bing.com
-dyny.bing.com
 dyo.bing.com
 dyq.bing.com
 dyr.bing.com
@@ -6469,7 +6339,6 @@ ebw.bing.com
 ebx.bing.com
 ecc.bing.com
 ecd.bing.com
-ecently.bing.com
 ecg.bing.com
 eci.bing.com
 eck.bing.com
@@ -6491,14 +6360,12 @@ edd.bing.com
 ede.bing.com
 edf.bing.com
 edg.bing.com
-edge-tts.bing.com
 edge.4.bing.com
 edge.bat.bing.com
 edge.bing.com
 edgeservices.bing.com
 edi.bing.com
 edilcast.itwww.bing.com
-edison-aox.bing.com
 edj.bing.com
 edk.bing.com
 edl.bing.com
@@ -6885,7 +6752,6 @@ fastenertradeshow.bizwww.bing.com
 faw.bing.com
 faz.bing.com
 fazalabbas.comwww.bing.com
-fb05c7d8065a6d70b9612efdf19770d5verify.bing.com
 fbb.bing.com
 fbd.bing.com
 fbf.bing.com
@@ -6894,7 +6760,6 @@ fbh.bing.com
 fbj.bing.com
 fbk.bing.com
 fbl.bing.com
-fbmt.bing.com
 fbn.bing.com
 fbp.bing.com
 fbq.bing.com
@@ -7012,7 +6877,6 @@ finance.services.appex.cn.bing.com
 financeeas01.blob.appex.bing.com
 financequotes.services.appex.bing.com
 financewus01.blob.appex.bing.com
-financewus01a.blob.appex.bing.com
 findukproperty.co.ukwww.bing.com
 fip.bing.com
 fiq.bing.com
@@ -7123,7 +6987,6 @@ fortunel.jpwww.bing.com
 forum.bing.com
 forum.g.bing.com
 forums.bing.com
-foto.bing.com
 foundationhouseministries.orgwww.bing.com
 fov.bing.com
 fox.bing.com
@@ -7167,7 +7030,6 @@ francafm.comwww.bing.com
 frankkphotography.comwww.bing.com
 frb.bing.com
 frd.bing.com
-free.bing.com
 freedomconventionservices.cawww.bing.com
 freefastcashvideo.comwww.bing.com
 frf.bing.com
@@ -7273,7 +7135,6 @@ fxf.bing.com
 fxh.bing.com
 fxj.bing.com
 fxl.bing.com
-fxmt.bing.com
 fxn.bing.com
 fxo.bing.com
 fxp.bing.com
@@ -7505,7 +7366,6 @@ glm.bing.com
 glo.bing.com
 global.bing.com
 global2.m.bing.com
-globals.bing.com
 globalvisionaryaward.comwww.bing.com
 glr.bing.com
 glt.bing.com
@@ -7655,7 +7515,6 @@ gua.bing.com
 guc.bing.com
 gud.bing.com
 gue.bing.com
-gui.bing.com
 guiafacilararaquara.comwww.bing.com
 guj.bing.com
 guk.bing.com
@@ -7874,7 +7733,6 @@ hhx.bing.com
 hhy.bing.com
 hhz.bing.com
 hid.bing.com
-hiddencrushwid.bing.com
 hifigroup.ruwww.bing.com
 hig.bing.com
 hik.bing.com
@@ -8601,7 +8459,6 @@ iyw.bing.com
 iyx.bing.com
 iyy.bing.com
 iyz.bing.com
-iz8ofv.altervistawq.bing.com
 iza.bing.com
 izb.bing.com
 izh.bing.com
@@ -9200,8 +9057,6 @@ kjt.bing.com
 kjv.bing.com
 kjw.bing.com
 kjy.bing.com
-kk01.bing.com
-kk23.bing.com
 kka.bing.com
 kkc.bing.com
 kkcbed.orgwww.bing.com
@@ -9620,7 +9475,6 @@ lim.bing.com
 lin.bing.com
 lisasilvermanphotography.comcn.bing.com
 lists.bing.com
-lite4.bing.com
 live.4.bing.com
 live.api.health.appex.bing.com
 live.cn.bing.com
@@ -10111,7 +9965,6 @@ metodosilviatrad.com.brwww.bing.com
 metrics.bing.com
 meu.bing.com
 mev.bing.com
-mew.bing.com
 mey.bing.com
 mfe.bing.com
 mfg.bing.com
@@ -10183,7 +10036,6 @@ miu.bing.com
 miv.bing.com
 miw.bing.com
 mix.bing.com
-mixsearch.bing.com
 miy.bing.com
 miyazaki-joseikin.comwww.bing.com
 miz.bing.com
@@ -10241,7 +10093,6 @@ mmt.bing.com
 mmu.bing.com
 mmw.bing.com
 mmy.bing.com
-mn.bing.com
 mnb.bing.com
 mng.bing.com
 mnh.bing.com
@@ -10493,7 +10344,6 @@ nau.bing.com
 naveenassociates.comwww.bing.com
 naz.bing.com
 nba.bing.com
-nbat.bing.com
 nbb.bing.com
 nbd.bing.com
 nbe.bing.com
@@ -11153,7 +11003,6 @@ oow.bing.com
 ooy.bing.com
 ooz.bing.com
 opb.bing.com
-open.bing.com
 openmaps.bing.com
 opewear.comwww.bing.com
 opf.bing.com
@@ -11270,7 +11119,6 @@ ovb.bing.com
 ovbul.bing.com
 ove.bing.com
 overheat.comwww.bing.com
-ovi.bing.com
 ovl.bing.com
 ovm.bing.com
 ovo.bing.com
@@ -11350,7 +11198,6 @@ pacificcarbide.comwww.bing.com
 pad.bing.com
 pae.bing.com
 pag.bing.com
-page-2.bing.com
 pages.email3.bing.com
 pai.bing.com
 paj.bing.com
@@ -11652,7 +11499,6 @@ prd.bing.com
 pre-prod.bing.com
 pre.bing.com
 precious-h.comwww.bing.com
-prefeitura.sp.gov.bing.com
 prettynailslilburn.comwww.bing.com
 preview.4.bing.com
 preview.bing.com
@@ -12498,7 +12344,6 @@ rsh.bing.com
 rsm.bing.com
 rsr.bing.com
 rsv.bing.com
-rsv2.bing.com
 rsw.bing.com
 rsy.bing.com
 rsz.bing.com
@@ -12680,7 +12525,6 @@ sdu.bing.com
 sdw.bing.com
 se.bing.com
 search.bing.com
-searchcn.bing.com
 searchhighlights.bing.com
 searchportal-dev.bing.com
 searchportal-qa.bing.com
@@ -12902,20 +12746,16 @@ sophossearch.comwww.bing.com
 soq.bing.com
 sos.bing.com
 sou.bing.com
-source.bing.com
 southern-storage.co.ukwww.bing.com
 souzoku-tokyo.jpwww.bing.com
 sov.bing.com
 sow.bing.com
 soy.bing.com
 sparkemirates.aewww.bing.com
-spbajgi7fux2uqbbfpimcsdqehy.bing.com
 spc.bing.com
 spd.bing.com
-spectrum.bing.com
 speech-bn.bing.com
 speech-ch.bing.com
-speech-chw.bing.com
 speech-co.bing.com
 speech-db.bing.com
 speech-hk.bing.com
@@ -12983,7 +12823,6 @@ srn.bing.com
 sru.bing.com
 srw.bing.com
 sry.bing.com
-ss04.bing.com
 ssa.bing.com
 ssc.bing.com
 ssd.bing.com
@@ -13003,7 +12842,6 @@ ssl.travel.services.appex.bing.com
 ssl.travel.services.bing.com
 sslvpn.bing.com
 ssm.bing.com
-ssmartdaui123smartdaui123smartdaui123martdaui123www.bing.com
 ssn.bing.com
 sso.bing.com
 ssq.bing.com
@@ -13031,7 +12869,6 @@ status.bing.com
 status.edgeservices.bing.com
 status.g.bing.com
 stb.bing.com
-stci.bing.com
 std.bing.com
 stereoimage.com.sgwww.bing.com
 stf.bing.com
@@ -13235,7 +13072,6 @@ test.wpr.multimedia.bing.com
 testfamilysafety.bing.com
 tex.bing.com
 textkart.comwww.bing.com
-textonly.bing.com
 tfb.bing.com
 tfc.bing.com
 tfd.bing.com
@@ -13457,7 +13293,6 @@ tqv.bing.com
 tqw.bing.com
 tqz.bing.com
 tr.bing.com
-tra.bing.com
 track.api.bing.com
 track.api.choice.bing.com
 track.api.health.appex.bing.com
@@ -13526,7 +13361,6 @@ tum.bing.com
 tunagarute.comwww.bing.com
 tuo.bing.com
 tup.bing.com
-turb0translation.bing.com
 tuw.bing.com
 tuy.bing.com
 tvb.bing.com
@@ -14064,7 +13898,6 @@ vcs.bing.com
 vcu.bing.com
 vcy.bing.com
 vcz.bing.com
-vd2.bing.com
 vdb.bing.com
 vdd.bing.com
 vdf.bing.com
@@ -14312,7 +14145,6 @@ vrc.bing.com
 vrd.bing.com
 vrf.bing.com
 vrh.bing.com
-vri.bing.com
 vrj.bing.com
 vrk.bing.com
 vrl.bing.com
@@ -14513,7 +14345,6 @@ wea.bing.com
 weather.tile.appex.bing.com
 weather.tile.appex.cn.bing.com
 weatherscus01.blob.appex.bing.com
-web-api.bing.com
 web.bing.com
 web.edge.bing.com
 web.health.appex.bing.com
@@ -14855,7 +14686,6 @@ wwq.bing.com
 wws.bing.com
 wwv.bing.com
 www-uat.microsoftcasualgames.bing.com
-www.2fcn.bing.com
 www.any.edge.bing.com
 www.api.bing.com
 www.api.choice.bing.com
@@ -14867,7 +14697,6 @@ www.br.bing.com
 www.c.bing.com
 www.cashbackaccount.bing.com
 www.cn.bing.com
-www.collab-edge.tls.bing.com
 www.de.bing.com
 www.dict.bing.com
 www.fr.bing.com
@@ -15139,7 +14968,6 @@ xn--80aacfjpcw3bav4a9jub.xn--p1acfwww.bing.com
 xn--dcks9c2ay6i4c.jpwww.bing.com
 xn--news-f96g315g.bing.com
 xn--sptsies-6wa.atwww.bing.com
-xn--www-3do.bing.com
 xn--www-uq0fu98noja.bing.com
 xnb.bing.com
 xnc.bing.com
@@ -15733,7 +15561,6 @@ yzu.bing.com
 yzv.bing.com
 yzw.bing.com
 yzz.bing.com
-z.bing.com
 zab.bing.com
 zac.bing.com
 zad.bing.com

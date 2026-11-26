@@ -1,10 +1,53 @@
+0-125.channel.facebook.com
 0-131.channel.facebook.com
+0-137.channel.facebook.com
+0-143.channel.facebook.com
+0-149.channel.facebook.com
+0-155.channel.facebook.com
+0-161.channel.facebook.com
+0-167.channel.facebook.com
+0-174.channel.facebook.com
+0-181.channel.facebook.com
+0-188.channel.facebook.com
+0-195.channel.facebook.com
+0-202.channel.facebook.com
+0-257.channel.facebook.com
+0-264.channel.facebook.com
+0-271.channel.facebook.com
+0-278.channel.facebook.com
+0-285.channel.facebook.com
+0-292.channel.facebook.com
+0-299.channel.facebook.com
+0-306.channel.facebook.com
+0-310.channel.facebook.com
+0-317.channel.facebook.com
+0-327.channel.facebook.com
+0-333.channel.facebook.com
+0-act.channel.facebook.com
 0-channel-proxy-06-ash2.facebook.com
 0-ect.channel.facebook.com
 0-edge-chat-latest.facebook.com
 0-edge-chat-p3.facebook.com
 0-edge-chat.facebook.com
+0-id-w.channel.facebook.com
+0-ie-w.channel.facebook.com
 0-if-w.channel.facebook.com
+0-ig-w.channel.facebook.com
+0-ih-w.channel.facebook.com
+0-jf-w.channel.facebook.com
+0-jg-w.channel.facebook.com
+0-jh-w.channel.facebook.com
+0-ji-w.channel.facebook.com
+0-jj-w.channel.facebook.com
+0-jk-w.channel.facebook.com
+0-jl-w.channel.facebook.com
+0-jv-w.channel.facebook.com
+0-jw-w.channel.facebook.com
+0-jx-w.channel.facebook.com
+0-op-w.channel.facebook.com
+0-pct.channel.facebook.com
+0-staging.channel.facebook.com
+0-testing.channel.facebook.com
 0.100.channel.facebook.com
 0.102.channel.facebook.com
 0.105.channel.facebook.com
@@ -285,11 +328,56 @@
 0xuy.channel10.facebook.com
 0y7l.channel13.facebook.com
 0zzy.channel21.facebook.com
+1-125.channel.facebook.com
+1-131.channel.facebook.com
+1-137.channel.facebook.com
+1-143.channel.facebook.com
+1-149.channel.facebook.com
+1-155.channel.facebook.com
+1-161.channel.facebook.com
+1-167.channel.facebook.com
+1-174.channel.facebook.com
+1-181.channel.facebook.com
+1-188.channel.facebook.com
+1-195.channel.facebook.com
+1-202.channel.facebook.com
+1-257.channel.facebook.com
+1-264.channel.facebook.com
+1-271.channel.facebook.com
+1-278.channel.facebook.com
+1-285.channel.facebook.com
+1-292.channel.facebook.com
+1-299.channel.facebook.com
+1-306.channel.facebook.com
+1-310.channel.facebook.com
+1-317.channel.facebook.com
+1-327.channel.facebook.com
+1-333.channel.facebook.com
 1-act.channel.facebook.com
 1-channel-proxy-07-ash2.facebook.com
+1-ect.channel.facebook.com
 1-edge-chat-latest.facebook.com
 1-edge-chat.facebook.com
+1-id-w.channel.facebook.com
+1-ie-w.channel.facebook.com
+1-if-w.channel.facebook.com
+1-ig-w.channel.facebook.com
+1-ih-w.channel.facebook.com
+1-jf-w.channel.facebook.com
+1-jg-w.channel.facebook.com
+1-jh-w.channel.facebook.com
+1-ji-w.channel.facebook.com
+1-jj-w.channel.facebook.com
+1-jk-w.channel.facebook.com
+1-jl-w.channel.facebook.com
+1-jv-w.channel.facebook.com
+1-jw-w.channel.facebook.com
+1-jx-w.channel.facebook.com
+1-op-w.channel.facebook.com
 1-p-06-frc1.channel.facebook.com
+1-pct.channel.facebook.com
+1-staging.channel.facebook.com
+1-testing.channel.facebook.com
 1.102.channel.facebook.com
 1.105.channel.facebook.com
 1.106.channel.facebook.com
@@ -522,7 +610,6 @@
 102.channel.facebook.com
 102.channel07.facebook.com
 102.channel15.facebook.com
-103.236.facebook.com
 103.channel10.facebook.com
 103.channel23.facebook.com
 103.channel26.facebook.com
@@ -661,12 +748,11 @@
 124.channel10.facebook.com
 124.channel23.facebook.com
 124.channel26.facebook.com
+125.channel.facebook.com
 125.channel26.facebook.com
 126.channel23.facebook.com
 126.channel26.facebook.com
 126.facebook.com
-126k.channel26.facebook.com
-126k.facebook.com
 127.channel07.facebook.com
 127.channel08.facebook.com
 127.channel10.facebook.com
@@ -722,6 +808,7 @@
 131.147.35.cache.facebook.com
 131.147.42.cache.facebook.com
 131.147.43.cache.facebook.com
+131.channel.facebook.com
 131.channel08.facebook.com
 131.channel26.facebook.com
 131.channel32.facebook.com
@@ -740,11 +827,11 @@
 135.ctest.facebook.com
 136.channel26.facebook.com
 136.channel32.facebook.com
+137.channel.facebook.com
 137.channel08.facebook.com
 137.channel26.facebook.com
 138.channel23.facebook.com
 138.channel26.facebook.com
-1385.222.facebook.com
 139.channel08.facebook.com
 139.channel10.facebook.com
 139.channel23.facebook.com
@@ -785,6 +872,7 @@
 142.channel08.facebook.com
 142.channel26.facebook.com
 142.channel32.facebook.com
+143.channel.facebook.com
 143.channel08.facebook.com
 143.channel10.facebook.com
 143.channel32.facebook.com
@@ -794,6 +882,7 @@
 147.channel08.facebook.com
 147.channel23.facebook.com
 148.channel26.facebook.com
+149.channel.facebook.com
 149.channel10.facebook.com
 149.channel23.facebook.com
 149.channel26.facebook.com
@@ -834,6 +923,7 @@
 154.46.205.13.mail-mail.facebook.com
 154.channel23.facebook.com
 154.channel32.facebook.com
+155.channel.facebook.com
 155.channel26.facebook.com
 156.channel26.facebook.com
 157.101.53.157.ptr.anycast.nevestream-edgetee-upload-shv-02-sin6.facebook.com
@@ -874,6 +964,7 @@
 160.channel23.facebook.com
 160.channel26.facebook.com
 160.channel32.facebook.com
+161.channel.facebook.com
 161.channel26.facebook.com
 1610.facebook.com
 162.channel32.facebook.com
@@ -884,6 +975,7 @@
 165.channel23.facebook.com
 165.channel32.facebook.com
 166.channel26.facebook.com
+167.channel.facebook.com
 167.channel23.facebook.com
 168.channel10.facebook.com
 168.channel23.facebook.com
@@ -938,6 +1030,7 @@
 173.channel10.facebook.com
 173.channel23.facebook.com
 173.channel26.facebook.com
+174.channel.facebook.com
 174.channel10.facebook.com
 174.channel23.facebook.com
 175.channel23.facebook.com
@@ -987,6 +1080,7 @@
 18.channel38.facebook.com
 180.channel24.facebook.com
 180.channel26.facebook.com
+181.channel.facebook.com
 183.mail-mail.facebook.com
 184.channel23.facebook.com
 184.channel26.facebook.com
@@ -995,6 +1089,7 @@
 186.channel26.facebook.com
 187.channel10.facebook.com
 187.channel26.facebook.com
+188.channel.facebook.com
 188.channel23.facebook.com
 188.channel26.facebook.com
 189.channel24.facebook.com
@@ -1039,6 +1134,7 @@
 193.channel26.facebook.com
 194.channel23.facebook.com
 194.channel24.facebook.com
+195.channel.facebook.com
 195.channel26.facebook.com
 196.channel23.facebook.com
 196b.channel16.facebook.com
@@ -1100,8 +1196,54 @@
 1zh8.channel27.facebook.com
 1zoxyr9j.dns.facebook.com
 1zwe.channel16.facebook.com
+2-125.channel.facebook.com
+2-131.channel.facebook.com
+2-137.channel.facebook.com
+2-143.channel.facebook.com
+2-149.channel.facebook.com
+2-155.channel.facebook.com
+2-161.channel.facebook.com
+2-167.channel.facebook.com
+2-174.channel.facebook.com
+2-181.channel.facebook.com
+2-188.channel.facebook.com
+2-195.channel.facebook.com
+2-202.channel.facebook.com
+2-257.channel.facebook.com
+2-264.channel.facebook.com
+2-271.channel.facebook.com
+2-278.channel.facebook.com
+2-285.channel.facebook.com
+2-292.channel.facebook.com
+2-299.channel.facebook.com
+2-306.channel.facebook.com
+2-310.channel.facebook.com
+2-317.channel.facebook.com
+2-327.channel.facebook.com
+2-333.channel.facebook.com
+2-act.channel.facebook.com
+2-ect.channel.facebook.com
 2-edge-chat-latest.facebook.com
 2-edge-chat.facebook.com
+2-id-w.channel.facebook.com
+2-ie-w.channel.facebook.com
+2-if-w.channel.facebook.com
+2-ig-w.channel.facebook.com
+2-ih-w.channel.facebook.com
+2-jf-w.channel.facebook.com
+2-jg-w.channel.facebook.com
+2-jh-w.channel.facebook.com
+2-ji-w.channel.facebook.com
+2-jj-w.channel.facebook.com
+2-jk-w.channel.facebook.com
+2-jl-w.channel.facebook.com
+2-jv-w.channel.facebook.com
+2-jw-w.channel.facebook.com
+2-jx-w.channel.facebook.com
+2-op-w.channel.facebook.com
+2-pct.channel.facebook.com
+2-staging.channel.facebook.com
+2-testing.channel.facebook.com
 2.102.channel.facebook.com
 2.105.channel.facebook.com
 2.106.channel.facebook.com
@@ -1355,9 +1497,9 @@
 202.184.23.mail-mail.facebook.com
 202.184.25.mail-mail.facebook.com
 202.184.41.mail-mail.facebook.com
+202.channel.facebook.com
 202.channel10.facebook.com
 202.channel26.facebook.com
-202y.184.18.mail-mail.facebook.com
 203.channel23.facebook.com
 204.channel10.facebook.com
 204x.channel19.facebook.com
@@ -1486,7 +1628,6 @@
 2311rfo7.dns.facebook.com
 2316441j.dns.facebook.com
 231s.channel30.facebook.com
-2327.facebook.com
 233.channel10.facebook.com
 234.channel10.facebook.com
 234.channel26.facebook.com
@@ -1526,7 +1667,6 @@
 24.channel35.facebook.com
 241.channel26.facebook.com
 246.channel26.facebook.com
-246u.facebook.com
 24u0.channel16.facebook.com
 25.102.channel.facebook.com
 25.122.channel.facebook.com
@@ -1554,6 +1694,7 @@
 250.channel26.facebook.com
 252.channel26.facebook.com
 255.channel26.facebook.com
+257.channel.facebook.com
 258.channel26.facebook.com
 26.102.channel.facebook.com
 26.45.channel.facebook.com
@@ -1580,6 +1721,7 @@
 26.channel35.facebook.com
 26.channel38.facebook.com
 263.channel26.facebook.com
+264.channel.facebook.com
 264.channel26.facebook.com
 269.channel26.facebook.com
 26gu.channel27.facebook.com
@@ -1599,10 +1741,12 @@
 27.channel34.facebook.com
 27.channel37.facebook.com
 270.channel26.facebook.com
+271.channel.facebook.com
 271.channel26.facebook.com
 273.channel26.facebook.com
 275.channel26.facebook.com
 277.channel26.facebook.com
+278.channel.facebook.com
 278.channel26.facebook.com
 27bs.channel37.facebook.com
 27ih.channel30.facebook.com
@@ -1629,6 +1773,7 @@
 28.channel33.facebook.com
 28.channel35.facebook.com
 28.channel38.facebook.com
+285.channel.facebook.com
 285.channel26.facebook.com
 287.channel26.facebook.com
 288.channel26.facebook.com
@@ -1650,9 +1795,11 @@
 29.channel33.facebook.com
 29.channel34.facebook.com
 291.channel26.facebook.com
+292.channel.facebook.com
 295.channel26.facebook.com
 296.channel26.facebook.com
 297.channel26.facebook.com
+299.channel.facebook.com
 299.channel26.facebook.com
 29uo.channel10.facebook.com
 2a4r.channel01.facebook.com
@@ -1690,8 +1837,54 @@
 2yeu.channel08.facebook.com
 2z60.channel23.facebook.com
 2zz5278a.dns.facebook.com
+3-125.channel.facebook.com
+3-131.channel.facebook.com
+3-137.channel.facebook.com
+3-143.channel.facebook.com
+3-149.channel.facebook.com
+3-155.channel.facebook.com
+3-161.channel.facebook.com
+3-167.channel.facebook.com
+3-174.channel.facebook.com
+3-181.channel.facebook.com
+3-188.channel.facebook.com
+3-195.channel.facebook.com
+3-202.channel.facebook.com
+3-257.channel.facebook.com
+3-264.channel.facebook.com
+3-271.channel.facebook.com
+3-278.channel.facebook.com
+3-285.channel.facebook.com
+3-292.channel.facebook.com
+3-299.channel.facebook.com
+3-306.channel.facebook.com
+3-310.channel.facebook.com
+3-317.channel.facebook.com
+3-327.channel.facebook.com
+3-333.channel.facebook.com
+3-act.channel.facebook.com
+3-ect.channel.facebook.com
 3-edge-chat-latest.facebook.com
 3-edge-chat.facebook.com
+3-id-w.channel.facebook.com
+3-ie-w.channel.facebook.com
+3-if-w.channel.facebook.com
+3-ig-w.channel.facebook.com
+3-ih-w.channel.facebook.com
+3-jf-w.channel.facebook.com
+3-jg-w.channel.facebook.com
+3-jh-w.channel.facebook.com
+3-ji-w.channel.facebook.com
+3-jj-w.channel.facebook.com
+3-jk-w.channel.facebook.com
+3-jl-w.channel.facebook.com
+3-jv-w.channel.facebook.com
+3-jw-w.channel.facebook.com
+3-jx-w.channel.facebook.com
+3-op-w.channel.facebook.com
+3-pct.channel.facebook.com
+3-staging.channel.facebook.com
+3-testing.channel.facebook.com
 3.102.channel.facebook.com
 3.105.channel.facebook.com
 3.106.channel.facebook.com
@@ -1857,6 +2050,7 @@
 302.channel26.facebook.com
 303.channel26.facebook.com
 305.channel26.facebook.com
+306.channel.facebook.com
 307.channel26.facebook.com
 30gh.channel30.facebook.com
 31-128-17om1.facebook.com
@@ -1875,9 +2069,11 @@
 31.channel29.facebook.com
 31.channel32.facebook.com
 31.channel35.facebook.com
+310.channel.facebook.com
 310.channel26.facebook.com
 312.channel26.facebook.com
 316.channel26.facebook.com
+317.channel.facebook.com
 31ss.channel30.facebook.com
 32.channel.facebook.com
 32.channel16.facebook.com
@@ -1893,6 +2089,7 @@
 324.channel26.facebook.com
 325.channel26.facebook.com
 326.channel26.facebook.com
+327.channel.facebook.com
 328.channel26.facebook.com
 32ej.channel17.facebook.com
 33.channel.facebook.com
@@ -1911,6 +2108,7 @@
 331.channel26.facebook.com
 3317.channel09.facebook.com
 332.channel26.facebook.com
+333.channel.facebook.com
 337.channel26.facebook.com
 338.channel26.facebook.com
 339.channel26.facebook.com
@@ -2032,6 +2230,7 @@
 3q1l.channel27.facebook.com
 3r50.channel08.facebook.com
 3rhg.channel24.facebook.com
+3rj3dm4g.dns.facebook.com
 3ucciwkf.dns.facebook.com
 3vov.channel11.facebook.com
 3vpb.channel17.facebook.com
@@ -2040,8 +2239,54 @@
 3xj5.channel17.facebook.com
 3xvk.channel29.facebook.com
 3zg7.channel07.facebook.com
+4-125.channel.facebook.com
+4-131.channel.facebook.com
+4-137.channel.facebook.com
+4-143.channel.facebook.com
+4-149.channel.facebook.com
+4-155.channel.facebook.com
+4-161.channel.facebook.com
+4-167.channel.facebook.com
+4-174.channel.facebook.com
+4-181.channel.facebook.com
+4-188.channel.facebook.com
+4-195.channel.facebook.com
+4-202.channel.facebook.com
+4-257.channel.facebook.com
+4-264.channel.facebook.com
+4-271.channel.facebook.com
+4-278.channel.facebook.com
+4-285.channel.facebook.com
+4-292.channel.facebook.com
+4-299.channel.facebook.com
+4-306.channel.facebook.com
+4-310.channel.facebook.com
+4-317.channel.facebook.com
+4-327.channel.facebook.com
+4-333.channel.facebook.com
+4-act.channel.facebook.com
+4-ect.channel.facebook.com
 4-edge-chat-latest.facebook.com
 4-edge-chat.facebook.com
+4-id-w.channel.facebook.com
+4-ie-w.channel.facebook.com
+4-if-w.channel.facebook.com
+4-ig-w.channel.facebook.com
+4-ih-w.channel.facebook.com
+4-jf-w.channel.facebook.com
+4-jg-w.channel.facebook.com
+4-jh-w.channel.facebook.com
+4-ji-w.channel.facebook.com
+4-jj-w.channel.facebook.com
+4-jk-w.channel.facebook.com
+4-jl-w.channel.facebook.com
+4-jv-w.channel.facebook.com
+4-jw-w.channel.facebook.com
+4-jx-w.channel.facebook.com
+4-op-w.channel.facebook.com
+4-pct.channel.facebook.com
+4-staging.channel.facebook.com
+4-testing.channel.facebook.com
 4.102.channel.facebook.com
 4.106.channel.facebook.com
 4.107.channel.facebook.com
@@ -2164,7 +2409,6 @@
 4.channel36.facebook.com
 4.channel37.facebook.com
 4.channel38.facebook.com
-4.ntp.vip.facebook.com
 40.channel01.facebook.com
 40.channel10.facebook.com
 40.channel17.facebook.com
@@ -2324,7 +2568,9 @@
 4ygv.channel36.facebook.com
 4yhb.channel27.facebook.com
 4zzu.channel30.facebook.com
-5-143k.channel.facebook.com
+5-125.channel.facebook.com
+5-131.channel.facebook.com
+5-137.channel.facebook.com
 5-act.channel.facebook.com
 5-edge-chat-latest.facebook.com
 5-edge-chat.facebook.com
@@ -2560,7 +2806,6 @@
 5xtw.channel09.facebook.com
 5ytt.channel17.facebook.com
 5zg6.channel23.facebook.com
-6-257k.channel.facebook.com
 6-act.channel.facebook.com
 6-edge-chat-latest.facebook.com
 6-edge-chat.facebook.com
@@ -3177,7 +3422,6 @@
 66220-144-171.outappmail.facebook.com
 66220-144-172.outappmail.facebook.com
 66220-144-173.outappmail.facebook.com
-66220-144-173a.outappmail.facebook.com
 66220-144-174.outappmail.facebook.com
 66220-144-175.outappmail.facebook.com
 66220-155-128.outmail.facebook.com
@@ -3987,7 +4231,6 @@
 69171-244-75.outmail.facebook.com
 69171-244-76.outmail.facebook.com
 69171-244-77.outmail.facebook.com
-69171-244-77y.outmail.facebook.com
 69171-244-78.outmail.facebook.com
 69171-244-79.outmail.facebook.com
 69171-244-80.outmail.facebook.com
@@ -4113,7 +4356,6 @@
 69172-232-96.outmail.facebook.com
 69172-232-97.outmail.facebook.com
 69172-232-98.outmail.facebook.com
-69172-232-98y.outmail.facebook.com
 69172-232-99.outmail.facebook.com
 69172-244-40.outfwdmail.facebook.com
 69172-244-41.outfwdmail.facebook.com
@@ -4232,7 +4474,6 @@
 71.channel22.facebook.com
 71.channel23.facebook.com
 711ph.facebook.com
-7173.facebook.com
 71asfo8n.dns.facebook.com
 72.channel23.facebook.com
 72.channel26.facebook.com
@@ -4503,7 +4744,6 @@
 8o00.channel23.facebook.com
 8odu.channel35.facebook.com
 8oua.channel07.facebook.com
-8ouai.channel07.facebook.com
 8oy5.channel20.facebook.com
 8q5x.channel04.facebook.com
 8qfk.channel16.facebook.com
@@ -4593,7 +4833,6 @@
 95.channel23.facebook.com
 95.channel32.facebook.com
 95w1.channel37.facebook.com
-96.2.facebook.com
 96.channel.facebook.com
 96.channel01.facebook.com
 96.channel10.facebook.com
@@ -4919,7 +5158,6 @@ alpha.intern.facebook.com
 alpha.lookaside.facebook.com
 alpha.t.facebook.com
 alpha.vvv.facebook.com
-alphonse.facebook.com
 altavia.facebook.com
 altersforumzimmerberg.facebook.com
 altran.facebook.com
@@ -5227,7 +5465,6 @@ anycast-control-ext3-shv-01-man2.facebook.com
 anycast-control-ext3-shv-01-mba1.facebook.com
 anycast-control-ext3-shv-01-mct1.facebook.com
 anycast-control-ext3-shv-01-mia3.facebook.com
-anycast-control-ext3-shv-01-mia3q.facebook.com
 anycast-control-ext3-shv-01-mnl1.facebook.com
 anycast-control-ext3-shv-01-mrs2.facebook.com
 anycast-control-ext3-shv-01-msp1.facebook.com
@@ -5236,7 +5473,6 @@ anycast-control-ext3-shv-01-muc2.facebook.com
 anycast-control-ext3-shv-01-mxp1.facebook.com
 anycast-control-ext3-shv-01-mxp2.facebook.com
 anycast-control-ext3-shv-01-nrt1.facebook.com
-anycast-control-ext3-shv-01-nrt1q.facebook.com
 anycast-control-ext3-shv-01-ord5.facebook.com
 anycast-control-ext3-shv-01-ort2.facebook.com
 anycast-control-ext3-shv-01-otp1.facebook.com
@@ -5280,7 +5516,6 @@ anycast-control-ext3-shv-02-del2.facebook.com
 anycast-control-ext3-shv-02-dfw5.facebook.com
 anycast-control-ext3-shv-02-fra3.facebook.com
 anycast-control-ext3-shv-02-fra5.facebook.com
-anycast-control-ext3-shv-02-fra5q.facebook.com
 anycast-control-ext3-shv-02-frt3.facebook.com
 anycast-control-ext3-shv-02-frx5.facebook.com
 anycast-control-ext3-shv-02-gig4.facebook.com
@@ -5425,7 +5660,6 @@ anycast-control-mini-shv-01-sju1.facebook.com
 anycast-control-mini-shv-01-sof1.facebook.com
 anycast-control-mini-shv-01-ssn1.facebook.com
 anycast-control-mini-shv-01-syd2.facebook.com
-anycast-control-mini-shv-01-syd2q.facebook.com
 anycast-control-mini-shv-01-tir2.facebook.com
 anycast-control-mini-shv-01-tir3.facebook.com
 anycast-control-mini-shv-01-tpe1.facebook.com
@@ -5492,12 +5726,10 @@ anycast-control-mini-shv-03-cdg4.facebook.com
 anycast-control-mini-shv-03-sin6.facebook.com
 anycast-control-mini-shv-03-xsp1.facebook.com
 anycast-control-mini-shv-04-sin6.facebook.com
-anycast.nevestream-edgetee-upload-shv-02-sin6.facebook.com
 anymore.www.facebook.com
 ao75.channel29.facebook.com
 aoimanga.facebook.com
 aolantivirus.m.prod.facebook.com
-aolantivirusa.m.prod.facebook.com
 ap38.channel13.facebook.com
 apache.mirror.facebook.com
 apb9.channel27.facebook.com
@@ -5667,7 +5899,6 @@ ar-ar.ra.ra.lite.facebook.com
 ar-ar.register.lite.facebook.com
 ar-ar.rennipuri.facebook.com
 ar-ar.ro-ro.fbjs.facebook.com
-ar-ar.ro-ro.hr-hr.fbjs.facebook.com
 ar-ar.ro-ro.prod.facebook.com
 ar-ar.ro.fbjs.facebook.com
 ar-ar.ror-ro.fbjs.facebook.com
@@ -5703,7 +5934,6 @@ ar-ar.zh-hk.fbjs.facebook.com
 ar-ar.zh-tw.connect.facebook.com
 ar-ar.zh-tw.fbjs.facebook.com
 ar-ar.zh-tw.tr-tr.fbjs.facebook.com
-ar-arw.it-it.es-es.prod.facebook.com
 ar.ar.lite.facebook.com
 aramex.facebook.com
 aramex.m.facebook.com
@@ -5841,7 +6071,6 @@ atlaspp-shv-01-kut2.facebook.com
 atlaspp-shv-01-nrt1.facebook.com
 atlaspp-shv-01-sin6.facebook.com
 atlaspp-shv-01-sit4.facebook.com
-atlaspp-shv-01-sit4w.facebook.com
 atlaspp-shv-02-hkg3.facebook.com
 atlaspp-shv-02-sin6.facebook.com
 attachments.facebook.com
@@ -6136,7 +6365,6 @@ bidder-shv-10-frc1.facebook.com
 bidder-shv-16-frc1.facebook.com
 big.facebook.com
 bigcatrescueorg.facebook.com
-bigfisho.facebook.com
 bigzipfiles.facebook.com
 bilisimhareketi.facebook.com
 binary2quantum.facebook.com
@@ -6182,7 +6410,6 @@ blog.prod.facebook.com
 blog.stellamae.facebook.com
 blog.tr.facebook.com
 blog.www.facebook.com
-bloghumans.facebook.com
 blogs.dns.facebook.com
 blogs.fbjs.facebook.com
 bloom.facebook.com
@@ -6214,7 +6441,6 @@ booking.facebook.com
 bookmyshow.facebook.com
 boomer.facebook.com
 bostonconservatory.facebook.com
-bostonmarketi.m.facebook.com
 bostonpublicschools.facebook.com
 bot.facebook.com
 bote.channel07.facebook.com
@@ -6252,7 +6478,6 @@ brighttalk.facebook.com
 bristol.facebook.com
 britishedu.facebook.com
 britishhorseracing.facebook.com
-brn30055cf898c5.facebook.com
 brockport.facebook.com
 brocku.facebook.com
 broken.facebook.com
@@ -6332,7 +6557,6 @@ bvu.facebook.com
 bw.facebook.com
 bw7h.channel29.facebook.com
 bwg.m.facebook.com
-bwgroup.facebook.com
 bxj2.channel30.facebook.com
 by13.channel01.facebook.com
 bytn.channel05.facebook.com
@@ -6352,7 +6576,6 @@ c1xt.channel36.facebook.com
 c2or.channel13.facebook.com
 c2zh.channel35.facebook.com
 c4nl.channel01.facebook.com
-c5qltjwf.dns.facebook.com
 c6kt.channel20.facebook.com
 c7rr.channel08.facebook.com
 c8ks.channel20.facebook.com
@@ -6453,13 +6676,11 @@ cae.facebook.com
 cafd.channel16.facebook.com
 cag.facebook.com
 cai.facebook.com
-cai7.facebook.com
 caissedesdepots.facebook.com
 calbaptist.facebook.com
 caleb542.facebook.com
 california.facebook.com
 callagen.lab.x2p.vvv.facebook.com
-callsigne.facebook.com
 calpoly.facebook.com
 calstatela.facebook.com
 caltech.facebook.com
@@ -6511,7 +6732,6 @@ catch22.facebook.com
 cau.facebook.com
 cazb.channel30.facebook.com
 cb-iq.facebook.com
-cb-iqc.facebook.com
 cbc.facebook.com
 cbcag.facebook.com
 cbr.facebook.com
@@ -6529,7 +6749,6 @@ cchl.channel16.facebook.com
 ccm.facebook.com
 ccn.facebook.com
 ccny.facebook.com
-ccps.facebook.com
 ccri.facebook.com
 ccrms.facebook.com
 ccschools.facebook.com
@@ -6565,7 +6784,6 @@ cekvirus.staging.scgraph.facebook.com
 cellepensinodeidiomassa.facebook.com
 centenary.facebook.com
 centenarycollege.facebook.com
-centracare.facebook.com
 central.facebook.com
 centrality.facebook.com
 centralpenn.facebook.com
@@ -6742,7 +6960,6 @@ circulab.facebook.com
 cisco-imc.iad3.facebook.com
 cisco.facebook.com
 citizensadvice.facebook.com
-citizensadvicemanchesterm.facebook.com
 citrix.dns.facebook.com
 citrix.facebook.com
 citrix.fbjs.facebook.com
@@ -6930,7 +7147,6 @@ cloud-x2p-edge-http-shv-01-syd2.facebook.com
 cloud-x2p-edge-http-shv-01-tir2.facebook.com
 cloud-x2p-edge-http-shv-01-tir3.facebook.com
 cloud-x2p-edge-http-shv-01-tpe1.facebook.com
-cloud-x2p-edge-http-shv-01-tpe1o.facebook.com
 cloud-x2p-edge-http-shv-01-vie1.facebook.com
 cloud-x2p-edge-http-shv-01-waw1.facebook.com
 cloud-x2p-edge-http-shv-01-waw2.facebook.com
@@ -7009,7 +7225,6 @@ cloud.ja-jp.facebook.com
 cloud.limited.facebook.com
 clubmed.m.facebook.com
 clunet.facebook.com
-clusteru.connect.facebook.com
 cm2q.channel24.facebook.com
 cmhttp.0.facebook.com
 cmich.facebook.com
@@ -7032,7 +7247,6 @@ cmon-checkout-edge-shv-01-cgk1.facebook.com
 cmon-checkout-edge-shv-01-cgk2.facebook.com
 cmon-checkout-edge-shv-01-cph2.facebook.com
 cmon-checkout-edge-shv-01-cpt1.facebook.com
-cmon-checkout-edge-shv-01-cpt1s.facebook.com
 cmon-checkout-edge-shv-01-del1.facebook.com
 cmon-checkout-edge-shv-01-del2.facebook.com
 cmon-checkout-edge-shv-01-den2.facebook.com
@@ -7220,7 +7434,6 @@ comodo.facebook.com
 company-name.facebook.com
 compass-tech.facebook.com
 compass.facebook.com
-coms.tr.0.facebook.com
 comwww.ro-ro.fbjs.facebook.com
 comwww.ro-ro.fbjs.facebook.comwww.ro-ro.fbjs.facebook.com
 comwww.ro-ro.fbjswww.ro-ro.fbjs.facebook.com
@@ -7230,14 +7443,9 @@ concordia.facebook.com
 conestagac.facebook.com
 conncoll.facebook.com
 connect.beta.facebook.com
-connect.bugs.facebook.com
 connect.connect.facebook.com
-connect.exchange.facebook.com
 connect.facebook.com
 connect.facebook.netwww.facebook.com
-connectionpointi.m.facebook.com
-connectq.apollo.facebook.com
-connectq.heroku.facebook.com
 connor.facebook.com
 constructorabolivar.m.facebook.com
 consul.dns.facebook.com
@@ -7264,9 +7472,7 @@ cornell.facebook.com
 cornellcollege.facebook.com
 cornerstone.facebook.com
 cornish.facebook.com
-corp-dmg.facebook.com
 corp.facebook.com
-corporatestays.facebook.com
 cortland.facebook.com
 cortland.new.facebook.com
 cosg.channel08.facebook.com
@@ -7279,7 +7485,6 @@ coventry.facebook.com
 covid-19.extern.facebook.com
 cp.dns.facebook.com
 cp.fbjs.facebook.com
-cpall.facebook.com
 cpan.mirror.facebook.com
 cpanel.dns.facebook.com
 cpanel.fbjs.facebook.com
@@ -7350,7 +7555,6 @@ cromwelledge-bgp-02-arn2.facebook.com
 cromwelledge-bgp-02-bom1.facebook.com
 cromwelledge-bgp-02-dfw5.facebook.com
 cromwelledge-bgp-02-frt3.facebook.com
-cromwelledge-bgp-02-frt3a.facebook.com
 cromwelledge-bgp-02-gru2.facebook.com
 cromwelledge-bgp-02-hkg3.facebook.com
 cromwelledge-bgp-02-kut2.facebook.com
@@ -7415,7 +7619,6 @@ crs.facebook.com
 cru.facebook.com
 cruise.facebook.com
 crx7.channel35.facebook.com
-crysberry.facebook.com
 cs-cz.af-za.fbjs.facebook.com
 cs-cz.az-az.connect.facebook.com
 cs-cz.bg-bg.fbjs.facebook.com
@@ -7440,7 +7643,6 @@ cs-cz.touch.lite.facebook.com
 cs-cz.www.c.facebook.com
 cs-cz.www.facebook.com
 cs.facebook.com
-cs6217273.ns.vvv.facebook.com
 csbsju.facebook.com
 csc.facebook.com
 cscc.facebook.com
@@ -7488,7 +7690,6 @@ cx-ph.facebook.com
 cx5y.channel37.facebook.com
 cxa6.channel20.facebook.com
 cxff.channel27.facebook.com
-cxoforum.facebook.com
 cxyt.channel34.facebook.com
 cxz4.channel08.facebook.com
 cy-gb.c.facebook.com
@@ -7550,7 +7751,6 @@ da-dk.watchhousemdepisodesonline.comwww.ro-ro.fbjs.facebook.comwww.ro-ro.fbjs.fa
 da-dk.youghaluniteda.f.c.facebook.com
 da-dk.zh-tw.fbjs.facebook.com
 da.facebook.com
-daa.ash2.facebook.com
 dadeschools.facebook.com
 dafiti.m.facebook.com
 dal.facebook.com
@@ -7723,7 +7923,6 @@ de.dns.facebook.com
 de.facebook.com
 de.fbjs.facebook.com
 de.new.facebook.com
-debug.facebook.com
 dede.facebook.com
 delaware.facebook.com
 deliveroo.facebook.com
@@ -7731,7 +7930,6 @@ dellfoundation.facebook.com
 deloitte.facebook.com
 delta.facebook.com
 deltaairlines.facebook.com
-delwpg.facebook.com
 demo.69-171-232-140.mail-mail.facebook.com
 demo.69-171-232-141.mail-mail.facebook.com
 demo.b-graph.facebook.com
@@ -7750,7 +7948,6 @@ depauw.facebook.com
 deped.facebook.com
 deped.m.facebook.com
 dept.facebook.com
-deputy.facebook.com
 design.facebook.com
 design.intern.facebook.com
 designs.facebook.com
@@ -7880,7 +8077,6 @@ dgw-p4.c10r.facebook.com
 dgw.c10r.facebook.com
 dgw.fallback.c10r.facebook.com
 dgyk.channel01.facebook.com
-dial.facebook.com
 dickinson.facebook.com
 didactica.facebook.com
 digicelgroup.facebook.com
@@ -8035,7 +8231,6 @@ dohproxy-fna-shv-01-kut2.facebook.com
 dohproxy-fna-shv-01-lax3.facebook.com
 dohproxy-fna-shv-01-lcy1.facebook.com
 dohproxy-fna-shv-01-lga3.facebook.com
-dohproxy-fna-shv-01-lga3a.facebook.com
 dohproxy-fna-shv-01-lhr8.facebook.com
 dohproxy-fna-shv-01-lim1.facebook.com
 dohproxy-fna-shv-01-lis1.facebook.com
@@ -9341,7 +9536,6 @@ edge-c2p-shv-01-tir2.facebook.com
 edge-c2p-shv-01-tir3.facebook.com
 edge-c2p-shv-01-tpe1.facebook.com
 edge-c2p-shv-01-vie1.facebook.com
-edge-c2p-shv-01-vie1y.facebook.com
 edge-c2p-shv-01-waw1.facebook.com
 edge-c2p-shv-01-waw2.facebook.com
 edge-c2p-shv-01-xsp1.facebook.com
@@ -9539,7 +9733,6 @@ edge-dgw-mini-shv-01-any2.facebook.com
 edge-dgw-mini-shv-01-arn2.facebook.com
 edge-dgw-mini-shv-01-atl3.facebook.com
 edge-dgw-mini-shv-01-bcn1.facebook.com
-edge-dgw-mini-shv-01-bcn1c.facebook.com
 edge-dgw-mini-shv-01-ber1.facebook.com
 edge-dgw-mini-shv-01-bkk1.facebook.com
 edge-dgw-mini-shv-01-bog1.facebook.com
@@ -9669,7 +9862,6 @@ edge-dgw-mini-shv-02-frt3.facebook.com
 edge-dgw-mini-shv-02-frx5.facebook.com
 edge-dgw-mini-shv-02-gig4.facebook.com
 edge-dgw-mini-shv-02-gru1.facebook.com
-edge-dgw-mini-shv-02-gru1c.facebook.com
 edge-dgw-mini-shv-02-gru2.facebook.com
 edge-dgw-mini-shv-02-hbe1.facebook.com
 edge-dgw-mini-shv-02-hkg1.facebook.com
@@ -9829,7 +10021,6 @@ edge-dgw-p4-shv-02-bkk1.facebook.com
 edge-dgw-p4-shv-02-bog2.facebook.com
 edge-dgw-p4-shv-02-bom1.facebook.com
 edge-dgw-p4-shv-02-bom2.facebook.com
-edge-dgw-p4-shv-02-bom2s.facebook.com
 edge-dgw-p4-shv-02-ccu1.facebook.com
 edge-dgw-p4-shv-02-cdg4.facebook.com
 edge-dgw-p4-shv-02-cgk1.facebook.com
@@ -10127,7 +10318,6 @@ edge-experimental-2-shv-01-hkg3.facebook.com
 edge-experimental-2-shv-01-iad3.facebook.com
 edge-experimental-2-shv-01-icn1.facebook.com
 edge-experimental-2-shv-01-kul1.facebook.com
-edge-experimental-2-shv-01-kul1o.facebook.com
 edge-experimental-2-shv-01-lax3.facebook.com
 edge-experimental-2-shv-01-lga3.facebook.com
 edge-experimental-2-shv-01-lhr3.facebook.com
@@ -10219,7 +10409,6 @@ edge-extern-shv-01-fml1.facebook.com
 edge-extern-shv-01-fml2.facebook.com
 edge-extern-shv-01-fml20.facebook.com
 edge-extern-shv-01-fmx1.facebook.com
-edge-extern-shv-01-fmx1y.facebook.com
 edge-extern-shv-01-for1.facebook.com
 edge-extern-shv-01-fra3.facebook.com
 edge-extern-shv-01-fra5.facebook.com
@@ -10458,7 +10647,6 @@ edge-fblite-tcp-mini-shv-01-ecv1.facebook.com
 edge-fblite-tcp-mini-shv-01-eze1.facebook.com
 edge-fblite-tcp-mini-shv-01-fco1.facebook.com
 edge-fblite-tcp-mini-shv-01-fco2.facebook.com
-edge-fblite-tcp-mini-shv-01-fco2q.facebook.com
 edge-fblite-tcp-mini-shv-01-fml1.facebook.com
 edge-fblite-tcp-mini-shv-01-fml2.facebook.com
 edge-fblite-tcp-mini-shv-01-fml20.facebook.com
@@ -10834,7 +11022,6 @@ edge-fblite-ws-p1-shv-01-mct1.facebook.com
 edge-fblite-ws-p1-shv-01-mia3.facebook.com
 edge-fblite-ws-p1-shv-01-mrs2.facebook.com
 edge-fblite-ws-p1-shv-01-msp1.facebook.com
-edge-fblite-ws-p1-shv-01-msp1k.facebook.com
 edge-fblite-ws-p1-shv-01-muc2.facebook.com
 edge-fblite-ws-p1-shv-01-mxp1.facebook.com
 edge-fblite-ws-p1-shv-01-mxp2.facebook.com
@@ -12394,7 +12581,6 @@ edge-iglite-p42-shv-03-cdg4.facebook.com
 edge-iglite-p42-shv-03-sin6.facebook.com
 edge-iglite-p42-shv-03-xsp1.facebook.com
 edge-iglite-p42-shv-04-sin6.facebook.com
-edge-internalfb-shv-01-bcn1.facebook.com
 edge-kaios-http-ws-p2-shv-01-jnb1.facebook.com
 edge-kaios-http-ws-p2-shv-01-sea1.facebook.com
 edge-latest-shv-01-akl1.facebook.com
@@ -12520,7 +12706,6 @@ edge-latest-shv-01-tpe1.facebook.com
 edge-latest-shv-01-vie1.facebook.com
 edge-latest-shv-01-waw1.facebook.com
 edge-latest-shv-01-waw2.facebook.com
-edge-latest-shv-01-waw2s.facebook.com
 edge-latest-shv-01-xsp1.facebook.com
 edge-latest-shv-01-xsp2.facebook.com
 edge-latest-shv-01-xxb1.facebook.com
@@ -12629,7 +12814,6 @@ edge-liverail-shv-01-iad3.facebook.com
 edge-liverail-shv-01-icn1.facebook.com
 edge-liverail-shv-01-kul1.facebook.com
 edge-liverail-shv-01-lax1.facebook.com
-edge-liverail-shv-01-lax1c.facebook.com
 edge-liverail-shv-01-lax3.facebook.com
 edge-liverail-shv-01-lga1.facebook.com
 edge-liverail-shv-01-lga3.facebook.com
@@ -12698,7 +12882,6 @@ edge-liverail-shv-03-ord1.facebook.com
 edge-liverail-shv-03-prn2.facebook.com
 edge-liverail-shv-03-sea1.facebook.com
 edge-liverail-shv-03-sgp1.facebook.com
-edge-liverail-shv-03-sgp1c.facebook.com
 edge-liverail-shv-03-sin1.facebook.com
 edge-liverail-shv-03-sjc1.facebook.com
 edge-liverail-shv-03-vie1.facebook.com
@@ -12810,7 +12993,6 @@ edge-liverail-shv-10-lhr3.facebook.com
 edge-liverail-shv-10-lla2.facebook.com
 edge-liverail-shv-10-mia1.facebook.com
 edge-liverail-shv-10-mxp1.facebook.com
-edge-liverail-shv-10-mxp1c.facebook.com
 edge-liverail-shv-10-ord1.facebook.com
 edge-liverail-shv-11-ams2.facebook.com
 edge-liverail-shv-11-ams3.facebook.com
@@ -13102,7 +13284,6 @@ edge-mlite-tcp-p1-shv-01-arn2.facebook.com
 edge-mlite-tcp-p1-shv-01-atl3.facebook.com
 edge-mlite-tcp-p1-shv-01-bru2.facebook.com
 edge-mlite-tcp-p1-shv-01-cai1.facebook.com
-edge-mlite-tcp-p1-shv-01-cai1k.facebook.com
 edge-mlite-tcp-p1-shv-01-cdg2.facebook.com
 edge-mlite-tcp-p1-shv-01-dfw1.facebook.com
 edge-mlite-tcp-p1-shv-01-fra3.facebook.com
@@ -13138,7 +13319,6 @@ edge-mlite-tcp-p1-shv-03-lla1.facebook.com
 edge-mlite-tcp-p1-shv-03-prn2.facebook.com
 edge-mlite-tcp-p1-shv-03-sgp1.facebook.com
 edge-mlite-tcp-p1-shv-03-xdc1.facebook.com
-edge-mlite-tcp-p1-shv-03-xdc1k.facebook.com
 edge-mlite-tcp-p1-shv-04-prn2.facebook.com
 edge-mlite-tcp-p1-shv-06-atn1.facebook.com
 edge-mlite-tcp-p1-shv-06-lla1.facebook.com
@@ -13809,7 +13989,6 @@ edge-mqtt-p4-shv-02-mrs2.facebook.com
 edge-mqtt-p4-shv-02-mxp1.facebook.com
 edge-mqtt-p4-shv-02-nrt1.facebook.com
 edge-mqtt-p4-shv-02-ord5.facebook.com
-edge-mqtt-p4-shv-02-ord5a.facebook.com
 edge-mqtt-p4-shv-02-ort2.facebook.com
 edge-mqtt-p4-shv-02-pnq1.facebook.com
 edge-mqtt-p4-shv-02-qro1.facebook.com
@@ -15793,7 +15972,6 @@ edge-rtp-relay-40000-shv-02-gru1.facebook.com
 edge-rtp-relay-40000-shv-02-gru2.facebook.com
 edge-rtp-relay-40000-shv-02-hbe1.facebook.com
 edge-rtp-relay-40000-shv-02-hkg4.facebook.com
-edge-rtp-relay-40000-shv-02-hkg4q.facebook.com
 edge-rtp-relay-40000-shv-02-hkt1.facebook.com
 edge-rtp-relay-40000-shv-02-iad3.facebook.com
 edge-rtp-relay-40000-shv-02-ist1.facebook.com
@@ -16080,10 +16258,8 @@ edge-services-fbonly-shv-01-amt2.facebook.com
 edge-services-fbonly-shv-01-any2.facebook.com
 edge-services-fbonly-shv-01-arn2.facebook.com
 edge-services-fbonly-shv-01-atl3.facebook.com
-edge-services-fbonly-shv-01-atl3q.facebook.com
 edge-services-fbonly-shv-01-bcn1.facebook.com
 edge-services-fbonly-shv-01-ber1.facebook.com
-edge-services-fbonly-shv-01-ber1q.facebook.com
 edge-services-fbonly-shv-01-bkk1.facebook.com
 edge-services-fbonly-shv-01-bog1.facebook.com
 edge-services-fbonly-shv-01-bog2.facebook.com
@@ -16228,7 +16404,6 @@ edge-services-fbonly-shv-02-lax3.facebook.com
 edge-services-fbonly-shv-02-lcy1.facebook.com
 edge-services-fbonly-shv-02-lga3.facebook.com
 edge-services-fbonly-shv-02-lhr6.facebook.com
-edge-services-fbonly-shv-02-lhr6e.facebook.com
 edge-services-fbonly-shv-02-lhr8.facebook.com
 edge-services-fbonly-shv-02-maa2.facebook.com
 edge-services-fbonly-shv-02-mia3.facebook.com
@@ -16240,7 +16415,6 @@ edge-services-fbonly-shv-02-ord5.facebook.com
 edge-services-fbonly-shv-02-ort2.facebook.com
 edge-services-fbonly-shv-02-pnq1.facebook.com
 edge-services-fbonly-shv-02-qro1.facebook.com
-edge-services-fbonly-shv-02-qro1q.facebook.com
 edge-services-fbonly-shv-02-sin6.facebook.com
 edge-services-fbonly-shv-02-sof1.facebook.com
 edge-services-fbonly-shv-02-tir2.facebook.com
@@ -16571,8 +16745,6 @@ edge-shortwave-shv-03-cdg4.facebook.com
 edge-shortwave-shv-03-sin6.facebook.com
 edge-shortwave-shv-03-xsp1.facebook.com
 edge-shortwave-shv-04-sin6.facebook.com
-edge-shortwave-ws-shv-01-lax3k.facebook.com
-edge-shortwave-ws-shv-01-yyz1.facebook.com
 edge-shortwave6-shv-01-atl3.facebook.com
 edge-shortwave6-shv-01-dfw5.facebook.com
 edge-shortwave6-shv-01-iad3.facebook.com
@@ -16658,7 +16830,6 @@ edge-snaptu-http-mini-shv-02-arn2.facebook.com
 edge-snaptu-http-mini-shv-02-bom1.facebook.com
 edge-snaptu-http-mini-shv-02-cai1.facebook.com
 edge-snaptu-http-mini-shv-02-dft4.facebook.com
-edge-snaptu-http-mini-shv-02-dft4s.facebook.com
 edge-snaptu-http-mini-shv-02-dfw5.facebook.com
 edge-snaptu-http-mini-shv-02-frt3.facebook.com
 edge-snaptu-http-mini-shv-02-gru2.facebook.com
@@ -17020,7 +17191,6 @@ edge-snaptu-tunnel-shv-03-lla1.facebook.com
 edge-snaptu-tunnel-shv-03-prn2.facebook.com
 edge-snaptu-tunnel-shv-03-xdc1.facebook.com
 edge-snaptu-tunnel-shv-04-hkg1.facebook.com
-edge-snaptu-tunnel-shv-04-hkg1m.facebook.com
 edge-snaptu-tunnel-shv-04-prn2.facebook.com
 edge-snaptu-tunnel-shv-06-atn1.facebook.com
 edge-snaptu-tunnel-shv-06-lla1.facebook.com
@@ -17864,7 +18034,6 @@ edge-star6-shv-02-lga3.facebook.com
 edge-star6-shv-02-mia3.facebook.com
 edge-star6-shv-02-mrs2.facebook.com
 edge-star6-shv-02-ord5.facebook.com
-edge-star6-shv-02-ort2.facebook.com
 edge-star6-shv-02-qro1.facebook.com
 edge-star6-shv-03-mrs2.facebook.com
 edge-stun-shv-01-akl1.facebook.com
@@ -18000,7 +18169,6 @@ edge-stun-shv-02-arn2.facebook.com
 edge-stun-shv-02-atl3.facebook.com
 edge-stun-shv-02-bkk1.facebook.com
 edge-stun-shv-02-bog2.facebook.com
-edge-stun-shv-02-bog2s.facebook.com
 edge-stun-shv-02-bom1.facebook.com
 edge-stun-shv-02-bom2.facebook.com
 edge-stun-shv-02-ccu1.facebook.com
@@ -18081,7 +18249,6 @@ edge-synthetic-e2e-shv-01-dub4.facebook.com
 edge-synthetic-e2e-shv-01-dus1.facebook.com
 edge-synthetic-e2e-shv-01-ecv1.facebook.com
 edge-synthetic-e2e-shv-01-eze1.facebook.com
-edge-synthetic-e2e-shv-01-eze1m.facebook.com
 edge-synthetic-e2e-shv-01-fco2.facebook.com
 edge-synthetic-e2e-shv-01-fml1.facebook.com
 edge-synthetic-e2e-shv-01-fml2.facebook.com
@@ -18136,7 +18303,6 @@ edge-synthetic-e2e-shv-01-sin6.facebook.com
 edge-synthetic-e2e-shv-01-sjc3.facebook.com
 edge-synthetic-e2e-shv-01-sju1.facebook.com
 edge-synthetic-e2e-shv-01-sof1.facebook.com
-edge-synthetic-e2e-shv-01-sof1m.facebook.com
 edge-synthetic-e2e-shv-01-ssn1.facebook.com
 edge-synthetic-e2e-shv-01-syd2.facebook.com
 edge-synthetic-e2e-shv-01-tir2.facebook.com
@@ -18347,7 +18513,6 @@ edge-tcp-tunnel-fbonly-shv-01-gig4.facebook.com
 edge-tcp-tunnel-fbonly-shv-01-gmp1.facebook.com
 edge-tcp-tunnel-fbonly-shv-01-gru1.facebook.com
 edge-tcp-tunnel-fbonly-shv-01-gru2.facebook.com
-edge-tcp-tunnel-fbonly-shv-01-gru2u.facebook.com
 edge-tcp-tunnel-fbonly-shv-01-gua1.facebook.com
 edge-tcp-tunnel-fbonly-shv-01-ham3.facebook.com
 edge-tcp-tunnel-fbonly-shv-01-hbe1.facebook.com
@@ -18466,7 +18631,6 @@ edge-tcp-tunnel-fbonly-shv-02-sin6.facebook.com
 edge-tcp-tunnel-fbonly-shv-02-sof1.facebook.com
 edge-tcp-tunnel-fbonly-shv-02-tir2.facebook.com
 edge-tcp-tunnel-fbonly-shv-02-tir3.facebook.com
-edge-tcp-tunnel-fbonly-shv-02-tir3q.facebook.com
 edge-tcp-tunnel-fbonly-shv-02-waw2.facebook.com
 edge-tcp-tunnel-fbonly-shv-02-xsp1.facebook.com
 edge-tcp-tunnel-fbonly-shv-03-bom2.facebook.com
@@ -18880,7 +19044,6 @@ edge-x2p-shv-01-lga3.facebook.com
 edge-x2p-shv-01-lhr6.facebook.com
 edge-x2p-shv-01-lhr8.facebook.com
 edge-x2p-shv-01-lim1.facebook.com
-edge-x2p-shv-01-lim1s.facebook.com
 edge-x2p-shv-01-lis1.facebook.com
 edge-x2p-shv-01-los2.facebook.com
 edge-x2p-shv-01-maa2.facebook.com
@@ -19028,7 +19191,6 @@ edge-xwf-p3-shv-01-iev1.facebook.com
 edge-xwf-p3-shv-01-ist1.facebook.com
 edge-xwf-p3-shv-01-itm1.facebook.com
 edge-xwf-p3-shv-01-jnb1.facebook.com
-edge-xwf-p3-shv-01-kul3.facebook.com
 edge-xwf-p3-shv-01-kut2.facebook.com
 edge-xwf-p3-shv-01-lax3.facebook.com
 edge-xwf-p3-shv-01-lcy1.facebook.com
@@ -19402,7 +19564,6 @@ edge-z-1-shv-08-ams2.facebook.com
 edge-z-1-shv-08-ams3.facebook.com
 edge-z-1-shv-08-cdg2.facebook.com
 edge-z-1-shv-08-dfw1.facebook.com
-edge-z-1-shv-08-dfw1y.facebook.com
 edge-z-1-shv-08-fra2.facebook.com
 edge-z-1-shv-08-fra3.facebook.com
 edge-z-1-shv-08-gru1.facebook.com
@@ -19756,7 +19917,6 @@ edge-z-m-shv-01-fra3.facebook.com
 edge-z-m-shv-01-frt3.facebook.com
 edge-z-m-shv-01-gru1.facebook.com
 edge-z-m-shv-01-gru2.facebook.com
-edge-z-m-shv-01-gru2y.facebook.com
 edge-z-m-shv-01-hkg1.facebook.com
 edge-z-m-shv-01-hkg2.facebook.com
 edge-z-m-shv-01-hkg3.facebook.com
@@ -19957,7 +20117,6 @@ edge-z-m-shv-09-ams2.facebook.com
 edge-z-m-shv-09-ams3.facebook.com
 edge-z-m-shv-09-cdg2.facebook.com
 edge-z-m-shv-09-dfw1.facebook.com
-edge-z-m-shv-09-dfw1y.facebook.com
 edge-z-m-shv-09-fra2.facebook.com
 edge-z-m-shv-09-fra3.facebook.com
 edge-z-m-shv-09-frc1.facebook.com
@@ -20800,7 +20959,6 @@ edge-z-p4-shv-02-hkg4.facebook.com
 edge-z-p4-shv-02-hkt1.facebook.com
 edge-z-p4-shv-02-iad3.facebook.com
 edge-z-p4-shv-02-ist1.facebook.com
-edge-z-p4-shv-02-ist1e.facebook.com
 edge-z-p4-shv-02-kul2.facebook.com
 edge-z-p4-shv-02-kut2.facebook.com
 edge-z-p4-shv-02-lax3.facebook.com
@@ -21055,7 +21213,6 @@ edge-z-shv-07-vie1.facebook.com
 edge-z-shv-08-ams2.facebook.com
 edge-z-shv-08-ams3.facebook.com
 edge-z-shv-08-ash6.facebook.com
-edge-z-shv-08-ash6u.facebook.com
 edge-z-shv-08-cdg2.facebook.com
 edge-z-shv-08-dfw1.facebook.com
 edge-z-shv-08-fra2.facebook.com
@@ -21101,7 +21258,6 @@ edge-z-shv-10-ord1.facebook.com
 edge-z-shv-10-sin1.facebook.com
 edge-z-shv-11-ams2.facebook.com
 edge-z-shv-11-ams3.facebook.com
-edge-z-shv-11-ams3u.facebook.com
 edge-z-shv-11-ash2.facebook.com
 edge-z-shv-11-cdg2.facebook.com
 edge-z-shv-11-dfw1.facebook.com
@@ -21610,7 +21766,6 @@ edgemqtt-mini-shv-01-mrs1.facebook.com
 edgemqtt-mini-shv-01-mxp1.facebook.com
 edgemqtt-mini-shv-01-nrt1.facebook.com
 edgemqtt-mini-shv-01-ort2.facebook.com
-edgemqtt-mini-shv-01-ort2c.facebook.com
 edgemqtt-mini-shv-01-scl1.facebook.com
 edgemqtt-mini-shv-01-sea1.facebook.com
 edgemqtt-mini-shv-01-sin6.facebook.com
@@ -21706,7 +21861,6 @@ edgemqtt-shv-01-lht6.facebook.com
 edgemqtt-shv-01-mad1.facebook.com
 edgemqtt-shv-01-mia3.facebook.com
 edgemqtt-shv-01-mrs1.facebook.com
-edgemqtt-shv-01-mrs1y.facebook.com
 edgemqtt-shv-01-mxp1.facebook.com
 edgemqtt-shv-01-nrt1.facebook.com
 edgemqtt-shv-01-ort2.facebook.com
@@ -21832,7 +21986,6 @@ edgeray-avalanche-shv-01-xxd1.facebook.com
 edgeray-avalanche-shv-01-yyz1.facebook.com
 edgeray-avalanche-shv-01-zrh1.facebook.com
 edgeray-avalanche-shv-02-atl3.facebook.com
-edgeray-avalanche-shv-02-atl3k.facebook.com
 edgeray-avalanche-shv-02-bkk1.facebook.com
 edgeray-avalanche-shv-02-bog2.facebook.com
 edgeray-avalanche-shv-02-bom1.facebook.com
@@ -22152,7 +22305,6 @@ edgeray-cloudgaming-shv-03-cdg4.facebook.com
 edgeray-cloudgaming-shv-03-sin6.facebook.com
 edgeray-cloudgaming-shv-03-xsp1.facebook.com
 edgeray-cloudgaming-shv-04-sin6.facebook.com
-edgeray-fna-msgr-shv-01-fgla1.facebook.com
 edgeray-fna-shv-01-fagc1.facebook.com
 edgeray-fna-shv-01-fapa1.facebook.com
 edgeray-fna-shv-01-fatl1.facebook.com
@@ -22922,7 +23074,6 @@ edgeray-turn-msgr-shv-01-ccu1.facebook.com
 edgeray-turn-msgr-shv-01-cdg2.facebook.com
 edgeray-turn-msgr-shv-01-cdg4.facebook.com
 edgeray-turn-msgr-shv-01-cdt1.facebook.com
-edgeray-turn-msgr-shv-01-cdt1k.facebook.com
 edgeray-turn-msgr-shv-01-cgk1.facebook.com
 edgeray-turn-msgr-shv-01-cgk2.facebook.com
 edgeray-turn-msgr-shv-01-cph2.facebook.com
@@ -22945,7 +23096,6 @@ edgeray-turn-msgr-shv-01-fmx1.facebook.com
 edgeray-turn-msgr-shv-01-for1.facebook.com
 edgeray-turn-msgr-shv-01-fra3.facebook.com
 edgeray-turn-msgr-shv-01-fra5.facebook.com
-edgeray-turn-msgr-shv-01-fra5e.facebook.com
 edgeray-turn-msgr-shv-01-frt3.facebook.com
 edgeray-turn-msgr-shv-01-frx5.facebook.com
 edgeray-turn-msgr-shv-01-gig2.facebook.com
@@ -23103,7 +23253,6 @@ edgeray-verts-shv-01-hel3.facebook.com
 edgeray-verts-shv-01-hkg4.facebook.com
 edgeray-verts-shv-01-hou1.facebook.com
 edgeray-verts-shv-01-hyd1.facebook.com
-edgeray-verts-shv-01-hyd1m.facebook.com
 edgeray-verts-shv-01-iad3.facebook.com
 edgeray-verts-shv-01-ist1.facebook.com
 edgeray-verts-shv-01-itm1.facebook.com
@@ -23143,10 +23292,8 @@ edgeray-verts-shv-01-xsp1.facebook.com
 edgeray-verts-shv-01-xsp2.facebook.com
 edgeray-verts-shv-01-xxe1.facebook.com
 edgeray-verts-shv-01-yyz1.facebook.com
-edgeray-verts-shv-01-yyz1i.facebook.com
 edgeray-verts-shv-01-zrh1.facebook.com
 edgeray-verts-shv-02-atl3.facebook.com
-edgeray-verts-shv-02-atl3o.facebook.com
 edgeray-verts-shv-02-bkk1.facebook.com
 edgeray-verts-shv-02-bog2.facebook.com
 edgeray-verts-shv-02-bom1.facebook.com
@@ -24469,7 +24616,6 @@ edunet-stati2-arn2.facebook.com
 edvices-shv-01-ort2.facebook.com
 ef.facebook.com
 ef4z.channel37.facebook.com
-ef4z5.channel37.facebook.com
 efcdcccd.facebook.com
 eg41.channel20.facebook.com
 eg4j.channel17.facebook.com
@@ -24662,7 +24808,6 @@ eqix-ema-sv.facebook.com
 eqix-ny9.facebook.com
 eqix-se3.facebook.com
 eqix.ch1.facebook.com
-equineconnection.facebook.com
 erau.facebook.com
 eravn.facebook.com
 erhq.channel35.facebook.com
@@ -24912,7 +25057,6 @@ es-la.zh-tw.fbjs.facebook.com
 es-la.zh-tw.ha.lite.facebook.com
 es-la.zh-tw.ro-ro.fbjs.facebook.com
 es-la.zh-tw.tr-tr.fbjs.facebook.com
-es-lai.lite.lite.facebook.com
 es-lalogo.www.facebook.com
 es-mx.facebook.com
 es-mx.prod.facebook.com
@@ -25095,7 +25239,6 @@ fau.facebook.com
 faulkner.facebook.com
 favy.facebook.com
 faytechcc.facebook.com
-fb-fi-fallback.facebook.com
 fb-lt.beta.facebook.com
 fb-lt.c.facebook.com
 fb-lt.es-la.fbjs.facebook.com
@@ -25283,7 +25426,6 @@ fblite-mini.c10r.facebook.com
 fblite-p1.c10r.facebook.com
 fblite-p1.fallback.c10r.facebook.com
 fblite-ws-p1.c10r.facebook.com
-fbme9.m.facebook.com
 fbonly-test-bgp-01-akl1.facebook.com
 fbonly-test-bgp-01-ams4.facebook.com
 fbonly-test-bgp-01-amt2.facebook.com
@@ -25481,7 +25623,6 @@ fkpj.channel23.facebook.com
 flagler.facebook.com
 flanc.facebook.com
 flindersedu.facebook.com
-fln5.o.facebook.com
 floridacollege.facebook.com
 flsouthern.facebook.com
 fly.facebook.com
@@ -25504,7 +25645,6 @@ fna-internal-services-shv-01-fbom19.facebook.com
 fna-internal-services-shv-01-fbom26.facebook.com
 fna-internal-services-shv-01-fccu4.facebook.com
 fna-internal-services-shv-01-fcky4.facebook.com
-fna-internal-services-shv-01-fcky4u.facebook.com
 fna-internal-services-shv-01-fcpt7.facebook.com
 fna-internal-services-shv-01-fdac52.facebook.com
 fna-internal-services-shv-01-fdel1.facebook.com
@@ -25615,7 +25755,6 @@ fna-star-tcp-shv-01-fdet1.facebook.com
 fna-star-tcp-shv-01-fdet2.facebook.com
 fna-star-tcp-shv-01-fdmm3.facebook.com
 fna-star-tcp-shv-01-fdps9.facebook.com
-fna-star-tcp-shv-01-fdps9c.facebook.com
 fna-star-tcp-shv-01-ffcm1.facebook.com
 fna-star-tcp-shv-01-ffjr1.facebook.com
 fna-star-tcp-shv-01-fgla1.facebook.com
@@ -57536,7 +57675,6 @@ fnainternal-services-shv-01-fbed1.facebook.com
 fnainternal-services-shv-01-fblr1.facebook.com
 fnainternal-services-shv-01-fbna1.facebook.com
 fnainternal-services-shv-01-fbom1.facebook.com
-fnainternal-services-shv-01-fbom1s.facebook.com
 fnainternal-services-shv-01-fccu4.facebook.com
 fnainternal-services-shv-01-fdel1.facebook.com
 fnainternal-services-shv-01-fdet1.facebook.com
@@ -57555,14 +57693,12 @@ fnainternal-services-shv-01-fpat2.facebook.com
 fnainternal-services-shv-01-fric1.facebook.com
 fnainternal-services-shv-01-fruh5.facebook.com
 fnainternal-services-shv-01-fruh6.facebook.com
-fnainternal-services-shv-01-fruh6s.facebook.com
 fnainternal-services-shv-01-fsea1.facebook.com
 fnainternal-services-shv-02-fagc1.facebook.com
 fnainternal-services-shv-02-fapa1.facebook.com
 fnainternal-services-shv-02-fatl1.facebook.com
 fnainternal-services-shv-02-fbed1.facebook.com
 fnainternal-services-shv-02-fblr1.facebook.com
-fnainternal-services-shv-02-fblr1s.facebook.com
 fnainternal-services-shv-02-fbna1.facebook.com
 fnainternal-services-shv-02-fbom1.facebook.com
 fnainternal-services-shv-02-fdel1.facebook.com
@@ -57615,7 +57751,6 @@ fnastar-tcp-shv-01-fsea1.facebook.com
 fnastar-tcp-shv-01-fvga2.facebook.com
 fnastar-tcp-shv-02-fagc1.facebook.com
 fnastar-tcp-shv-02-fapa1.facebook.com
-fnastar-tcp-shv-02-fapa1a.facebook.com
 fnastar-tcp-shv-02-fatl1.facebook.com
 fnastar-tcp-shv-02-fbed1.facebook.com
 fnastar-tcp-shv-02-fblr1.facebook.com
@@ -57654,7 +57789,6 @@ fnedge003.02.iad3.facebook.com
 fnedge003.02.lhr8.facebook.com
 fnedge003.02.xsp1.facebook.com
 fnedge003.04.sin6.facebook.com
-fnedge003g.01.fco2.facebook.com
 fnedge004.01.gua1.facebook.com
 fnedge004.02.gru1.facebook.com
 fnedge004.03.cdg4.facebook.com
@@ -58289,7 +58423,6 @@ fnedge220.01.bkk1.facebook.com
 fnedge221.01.gig4.facebook.com
 fnedge222.01.ham3.facebook.com
 fnedge223.01.dub4.facebook.com
-fnedge223c.01.dub4.facebook.com
 fnedge224.01.prg1.facebook.com
 fnedge227.01.hou1.facebook.com
 fnedge227.01.msp1.facebook.com
@@ -58670,7 +58803,6 @@ fnedge503.01.dus1.facebook.com
 fnedge505.01.ams2.facebook.com
 fnedge505.01.muc2.facebook.com
 fnedge505.02.fra3.facebook.com
-fnedge505e.01.ams2.facebook.com
 fnedge506.01.qro1.facebook.com
 fnedge506.02.atl3.facebook.com
 fnedge507.02.lhr6.facebook.com
@@ -58959,6 +59091,7 @@ forum.dns.facebook.com
 forum.edge-c2p.c10r.facebook.com
 forum.ep2.facebook.com
 forum.eventsmanager-graph.facebook.com
+forum.facebook.com
 forum.fbjs.facebook.com
 forum.fblite-p1.c10r.facebook.com
 forums.dns.facebook.com
@@ -59118,8 +59251,6 @@ franciscan.facebook.com
 franciscanministries.facebook.com
 franklincollege.facebook.com
 frasersproperty.facebook.com
-frc-logrelay19.thefacebook.com.facebook.com
-frc1.facebook.com
 fredonia.facebook.com
 free-fr.facebook.com
 free.beta.facebook.com
@@ -59161,7 +59292,6 @@ friendfeed-mail-shv-09-prn2.facebook.com
 friendfeed-test-shv-05-prn2.facebook.com
 friendfeed-web-shv-05-prn2.facebook.com
 friendfeed-xmpp-bgp-05-prn2.facebook.com
-frieslandcampinag.facebook.com
 friskis.facebook.com
 frm.facebook.com
 froomle.facebook.com
@@ -59400,7 +59530,6 @@ gordon.facebook.com
 gorilla.facebook.com
 goshen.facebook.com
 goucher.facebook.com
-gouvc.beta.facebook.com
 govtrequests.facebook.com
 gow2.channel19.facebook.com
 gowlingwlg.facebook.com
@@ -59441,7 +59570,6 @@ greaterbv.facebook.com
 greaternw.facebook.com
 greeneking.m.facebook.com
 greeninn.facebook.com
-greeninne.facebook.com
 greenland.facebook.com
 greenmtn.facebook.com
 greenville.facebook.com
@@ -59449,7 +59577,6 @@ greenwich.facebook.com
 grinnell.facebook.com
 grnoc.iu.edu.facebook.com
 grossmont.facebook.com
-group1auto.facebook.com
 groupe-bertrand.facebook.com
 groupecolisee.facebook.com
 groupon.facebook.com
@@ -59463,7 +59590,6 @@ gruposancristobal.facebook.com
 gruposancristobal.m.facebook.com
 grupozap.facebook.com
 gruppovos.facebook.com
-grvty.facebook.com
 grxp.channel35.facebook.com
 gsk-workplace.facebook.com
 gsshop.facebook.com
@@ -59648,7 +59774,6 @@ hi-in.af-za.fbjs.facebook.com
 hi-in.alex.c.facebook.com
 hi-in.alpha.facebook.com
 hi-in.apps.prod.facebook.com
-hi-in.ar-ar.es-la.fbjs.facebook.com
 hi-in.ar-ar.m.lite.facebook.com
 hi-in.beta.facebook.com
 hi-in.business.cinyour.facebook.com
@@ -59748,7 +59873,6 @@ highschool.facebook.com
 hihostels.facebook.com
 hiis.facebook.com
 hillsdale.facebook.com
-hillsong.facebook.com
 hiusj.facebook.com
 hku.facebook.com
 hkwk.channel08.facebook.com
@@ -59767,7 +59891,6 @@ home.c10r.facebook.com
 home.dns.facebook.com
 home.edge-mqtt-fallback.facebook.com
 home.fbjs.facebook.com
-homegroupg.facebook.com
 hood.facebook.com
 hootsuite.facebook.com
 hootsuite.m.facebook.com
@@ -59865,7 +59988,6 @@ hub.instagram.c10r.facebook.com
 hub.latest.c10r.facebook.com
 hub.lookaside-fallback.facebook.com
 hudson.facebook.com
-hughesnet.facebook.com
 huh0.channel24.facebook.com
 huji.facebook.com
 hull.facebook.com
@@ -59911,7 +60033,6 @@ ibc.facebook.com
 ibee.channel36.facebook.com
 ibm.facebook.com
 ibmy.channel23.facebook.com
-ibmy7.channel23.facebook.com
 ibrahim.facebook.com
 ica.facebook.com
 icare.facebook.com
@@ -60139,7 +60260,6 @@ ilouse416x21w.atl3.facebook.com
 ilouse416x21x.atl3.facebook.com
 ilouse416x220.atl3.facebook.com
 ilouse416x221.atl3.facebook.com
-ilouse416x221u.atl3.facebook.com
 ilouse416x222.atl3.facebook.com
 ilouse416x225.atl3.facebook.com
 ilouse416x22c.atl3.facebook.com
@@ -60248,7 +60368,6 @@ insead.facebook.com
 inside.facebook.com
 inspire.facebook.com
 inspired.facebook.com
-inspiron.facebook.com
 instagram-nohsts.c10r.facebook.com
 instagram.c10r.facebook.com
 instagram.fallback.c10r.facebook.com
@@ -61473,7 +61592,6 @@ koinor.facebook.com
 kolme.facebook.com
 kolrq.aomen9988.cfbjs.facebook.com
 komp-31-130-217-12.protonethttp-p2-shv-01-atl3.facebook.com
-konfidasg.facebook.com
 kontist-union.facebook.com
 kopavogur.facebook.com
 korea.facebook.com
@@ -61641,7 +61759,6 @@ labdavanac.facebook.com
 labgraph.intern.facebook.com
 lacollege.facebook.com
 lada.channel30.facebook.com
-lafargeholcim.facebook.com
 lafayette.facebook.com
 lagardereactive.facebook.com
 lagcc.facebook.com
@@ -61708,7 +61825,6 @@ leicesteruk.new.facebook.com
 lemoyne.facebook.com
 lepard.facebook.com
 lepard.m.facebook.com
-lerequest.c10r.facebook.com
 lerequest.vvv.facebook.com
 lert-api-shv-01-akl1.facebook.com
 lert-api-shv-01-ams2.facebook.com
@@ -62951,7 +63067,6 @@ livestreamedgetee-upload-shv-01-mia3.facebook.com
 livestreamedgetee-upload-shv-01-mrs1.facebook.com
 livestreamedgetee-upload-shv-01-mxp1.facebook.com
 livestreamedgetee-upload-shv-01-nrt1.facebook.com
-livestreamedgetee-upload-shv-01-nrt1y.facebook.com
 livestreamedgetee-upload-shv-01-ort2.facebook.com
 livestreamedgetee-upload-shv-01-scl1.facebook.com
 livestreamedgetee-upload-shv-01-sea1.facebook.com
@@ -63044,7 +63159,6 @@ login.www.facebook.com
 lojasamericanas.facebook.com
 loko.facebook.com
 lomond.facebook.com
-lomond9.facebook.com
 londonmu.facebook.com
 longwood.facebook.com
 lookaside-fallback.facebook.com
@@ -63103,7 +63217,6 @@ lxve.channel04.facebook.com
 ly.www.facebook.com
 lyceejacquesmonod.facebook.com
 lycoming.facebook.com
-lyft.facebook.com
 lyg8.channel36.facebook.com
 lykil.facebook.com
 lynn.facebook.com
@@ -63344,7 +63457,6 @@ marj3.facebook.com
 marketing.facebook.com
 marquette.facebook.com
 marshall.facebook.com
-marshallc.facebook.com
 marta.facebook.com
 martinmethodist.facebook.com
 martins.facebook.com
@@ -63397,7 +63509,6 @@ mdxuk.facebook.com
 me.www.facebook.com
 mec.facebook.com
 meca.facebook.com
-mecan.m.facebook.com
 medaille.facebook.com
 media.b.ns.facebook.com
 media.chat-e2ee-mini-fallback.facebook.com
@@ -63413,7 +63524,6 @@ media.ep6.facebook.com
 media.facebook.com
 media.fbjs.facebook.com
 media.fblite-p1.c10r.facebook.com
-medialand.facebook.com
 mediaprima.facebook.com
 meetshriram.www.facebook.com
 mega.facebook.com
@@ -63423,7 +63533,6 @@ melbournewater.facebook.com
 melbournewater.m.facebook.com
 melhor-antivirus.scgraph.facebook.com
 meli.facebook.com
-memiraa.facebook.com
 memphis.facebook.com
 menen.lite.facebook.com
 menu-path-https--www.facebook.com
@@ -63867,7 +63976,6 @@ mobilehealth.facebook.com
 mobkom.facebook.com
 mocha.facebook.com
 modern-expo.facebook.com
-moduscreate.facebook.com
 mohamedalibenammarmaba.facebook.com
 mohawkcollege.facebook.com
 mohsen.facebook.com
@@ -63935,7 +64043,6 @@ mpstreamer-fbonly-bgp-01-bru2.facebook.com
 mpstreamer-fbonly-bgp-01-ccu1.facebook.com
 mpstreamer-fbonly-bgp-01-cdg2.facebook.com
 mpstreamer-fbonly-bgp-01-cdg4.facebook.com
-mpstreamer-fbonly-bgp-01-cdg4k.facebook.com
 mpstreamer-fbonly-bgp-01-cdt1.facebook.com
 mpstreamer-fbonly-bgp-01-cgk1.facebook.com
 mpstreamer-fbonly-bgp-01-cgk2.facebook.com
@@ -64344,12 +64451,10 @@ ms-my.tr-tr.prod.facebook.com
 ms-my.www.c.facebook.com
 ms-my.www.www.lite.facebook.com
 ms-my.zh-tw.fbjs.facebook.com
-ms1.facebook.com
 msbcollege.facebook.com
 msc.facebook.com
 mscc.facebook.com
 mscd.facebook.com
-mserv.facebook.com
 msg.facebook.com
 msgin-regional-shv-01-rash0.facebook.com
 msgin-regional-shv-01-rfrc0.facebook.com
@@ -64361,7 +64466,6 @@ msgin-regional6-shv-01-rash0.facebook.com
 msgin-regional6-shv-01-rftw0.facebook.com
 msgin-regional6-shv-01-rprn0.facebook.com
 msgin-regional6-shv-01-rsnb0.facebook.com
-msgin-regionalg.vvv.facebook.com
 msgin-shv-05-prn2.facebook.com
 msgin-shv-07-ash2.facebook.com
 msgin-shv-08-frc2.facebook.com
@@ -64435,7 +64539,6 @@ mx.69-171-232-147.mail-mail.facebook.com
 mx.adsmanager-graph.facebook.com
 mx.an.facebook.com
 mx.ash2.facebook.com
-mx.assistant.facebook.com
 mx.chat-e2ee-mini-fallback.facebook.com
 mx.creators.facebook.com
 mx.dgw.c10r.facebook.com
@@ -64566,7 +64669,6 @@ nebostonrescue.facebook.com
 nebraska.facebook.com
 neiu.facebook.com
 neo.facebook.com
-neomobilee.facebook.com
 neoris.facebook.com
 neospherenepal.m.facebook.com
 nepgroup.facebook.com
@@ -64649,7 +64751,6 @@ netprobe-bgp-01-yyz1.facebook.com
 netprobe-bgp-02-arn2.facebook.com
 netprobe-bgp-02-bom1.facebook.com
 netprobe-bgp-02-dfw5.facebook.com
-netprobe-bgp-02-dfw5y.facebook.com
 netprobe-bgp-02-frt3.facebook.com
 netprobe-bgp-02-gru2.facebook.com
 netprobe-bgp-02-hkg3.facebook.com
@@ -64669,7 +64770,6 @@ netprobebgp-01-ams3.facebook.com
 netprobebgp-01-amt2.facebook.com
 netprobebgp-01-arn2.facebook.com
 netprobebgp-01-atl3.facebook.com
-netprobebgp-01-atl3w.facebook.com
 netprobebgp-01-bog1.facebook.com
 netprobebgp-01-bom1.facebook.com
 netprobebgp-01-bru2.facebook.com
@@ -64746,7 +64846,6 @@ news.facebook.com
 news.fbjs.facebook.com
 news.kaios-d.facebook.com
 newschool.facebook.com
-nextlink.facebook.com
 nexttech.facebook.com
 nexttech.m.facebook.com
 nexus.facebook.com
@@ -64783,7 +64882,6 @@ njit.facebook.com
 njxv.channel35.facebook.com
 nk62.channel08.facebook.com
 nkhb.channel04.facebook.com
-nkhbm.channel04.facebook.com
 nkhi.channel16.facebook.com
 nkiy.channel23.facebook.com
 nku.facebook.com
@@ -64879,7 +64977,6 @@ notantivirus-ru.scgraph.facebook.com
 nottinghamac.facebook.com
 notttr.facebook.com
 nova.facebook.com
-novare.facebook.com
 noxm.channel24.facebook.com
 np1f.channel35.facebook.com
 npe.facebook.com
@@ -65153,7 +65250,6 @@ oculus-verts-shv-04-sin6.facebook.com
 oculus.c10r.facebook.com
 oculus.fallback.c10r.facebook.com
 ocv3.facebook.com
-od-edge.vvv.facebook.com
 od.facebook.com
 ods.facebook.com
 odu.facebook.com
@@ -65351,7 +65447,6 @@ ondemand-edge-shv-01-sof1.facebook.com
 ondemand-edge-shv-01-ssn1.facebook.com
 ondemand-edge-shv-01-syd2.facebook.com
 ondemand-edge-shv-01-tir2.facebook.com
-ondemand-edge-shv-01-tir2c.facebook.com
 ondemand-edge-shv-01-tir3.facebook.com
 ondemand-edge-shv-01-tpe1.facebook.com
 ondemand-edge-shv-01-vie1.facebook.com
@@ -65497,7 +65592,6 @@ origincache.facebook.com
 origincache.t.facebook.com
 ororagroup.facebook.com
 oru.facebook.com
-osakaymca.facebook.com
 oscars.facebook.com
 osiris.facebook.com
 oslo.facebook.com
@@ -65557,7 +65651,6 @@ outappmail013.prn2.facebook.com
 outappmail014.prn2.facebook.com
 outappmail015.prn2.facebook.com
 outappmail016.prn2.facebook.com
-outappmail016u.prn2.facebook.com
 outcampmail001.ash2.facebook.com
 outcampmail001.prn2.facebook.com
 outcampmail001.snc7.facebook.com
@@ -65582,7 +65675,6 @@ outcampmail007.snc7.facebook.com
 outcampmail008.ash2.facebook.com
 outcampmail008.prn2.facebook.com
 outcampmail008.snc7.facebook.com
-outcampmail008w.ash2.facebook.com
 outcampmail009.prn2.facebook.com
 outcampmail010.prn2.facebook.com
 outcampmail011.prn2.facebook.com
@@ -65598,7 +65690,6 @@ outintmail003.prn2.facebook.com
 outintmail004.prn2.facebook.com
 outintmail005.prn2.facebook.com
 outintmail006.prn2.facebook.com
-outintmail006u.prn2.facebook.com
 outintmail007.prn2.facebook.com
 outlook.dns.facebook.com
 outlook.facebook.com
@@ -65682,7 +65773,6 @@ outmail027.prn2.facebook.com
 outmail028.prn2.facebook.com
 outmail029.prn2.facebook.com
 outmail030.prn2.facebook.com
-outmail030o.prn2.facebook.com
 outmail031.prn2.facebook.com
 outmail032.prn2.facebook.com
 outmail033.prn2.facebook.com
@@ -65701,7 +65791,6 @@ outmail045.prn2.facebook.com
 outmail046.prn2.facebook.com
 outmail047.prn2.facebook.com
 outmail048.prn2.facebook.com
-outmail048o.prn2.facebook.com
 outmail049.prn2.facebook.com
 outmail050.prn2.facebook.com
 outmail051.prn2.facebook.com
@@ -66344,7 +66433,6 @@ ptcl.m.facebook.com
 ptest.www.facebook.com
 pttworkplace.facebook.com
 pubinyour.facebook.com
-pubinyouri.facebook.com
 public.b-graph.facebook.com
 public.c.ns.facebook.com
 public.chat-e2ee.c10r.facebook.com
@@ -66582,7 +66670,6 @@ rarx.channel19.facebook.com
 raymond.facebook.com
 razer.facebook.com
 rblp.channel34.facebook.com
-rbmen.facebook.com
 rbs.facebook.com
 rc.facebook.com
 rcci.channel14.facebook.com
@@ -66735,7 +66822,6 @@ roosevelt.facebook.com
 root.dns.facebook.com
 ror-ro.fbjs.facebook.com
 roro.fbjs.facebook.com
-roroo.fbjs.facebook.com
 rose-hulman.facebook.com
 rosetta.facebook.com
 rowan.facebook.com
@@ -67140,7 +67226,6 @@ sc-it.latest.facebook.com
 sc1q.channel19.facebook.com
 scacchicatania.facebook.com
 scad.facebook.com
-scape.facebook.com
 scarlet.facebook.com
 scarolina.facebook.com
 scgraph-entry-regional-prod.vvv.facebook.com
@@ -67157,7 +67242,6 @@ scranton.facebook.com
 screenshot-www.facebook.com
 scu.facebook.com
 scubaham.www.facebook.com
-scuq.facebook.com
 sd.facebook.com
 sdsmt.facebook.com
 sdsnyouth.facebook.com
@@ -67260,7 +67344,6 @@ secure-edge-latest-shv-01-hkt1.facebook.com
 secure-edge-latest-shv-01-hou1.facebook.com
 secure-edge-latest-shv-01-hyd1.facebook.com
 secure-edge-latest-shv-01-iad3.facebook.com
-secure-edge-latest-shv-01-iad3m.facebook.com
 secure-edge-latest-shv-01-icn1.facebook.com
 secure-edge-latest-shv-01-iev1.facebook.com
 secure-edge-latest-shv-01-ist1.facebook.com
@@ -67640,7 +67723,6 @@ skt-shv-05-prn2.facebook.com
 skt-shv-08-frc3.facebook.com
 skt-ssl-01-01-snc4.facebook.com
 skt-ssl-01-02-ash4.facebook.com
-skt-ssl-01-02-ash4u.facebook.com
 sktssl-01-01-snc4.facebook.com
 sktssl-01-02-ash4.facebook.com
 skybrasil.facebook.com
@@ -67688,7 +67770,6 @@ smtpout001-fwd.ash2.facebook.com
 smtpout001-fwd.ash3.facebook.com
 smtpout001-spc.ash2.facebook.com
 smtpout001-spc.ash3.facebook.com
-smtpout001-spcw.ash2.facebook.com
 smtpout001.ash2.facebook.com
 smtpout001.ash3.facebook.com
 smtpout002-bnc.ash2.facebook.com
@@ -67791,7 +67872,6 @@ smtpout021.ash2.facebook.com
 smtpout021.ash3.facebook.com
 smtpout022.ash2.facebook.com
 smtpout022.ash3.facebook.com
-smtpout022o.ash2.facebook.com
 smtpout023.ash2.facebook.com
 smtpout023.ash3.facebook.com
 smtpout024.ash2.facebook.com
@@ -67944,7 +68024,6 @@ snaptu-t2-za-shv-13-prn1.facebook.com
 snaptu-t3-da-shv-06-ash2.facebook.com
 snaptu-t3-da-shv-06-ash5.facebook.com
 snaptu-t3-da-shv-13-prn1.facebook.com
-snaptu-t3-da-shv-13-prn1a.facebook.com
 snaptu-t3-za-shv-06-ash2.facebook.com
 snaptu-t3-za-shv-06-ash5.facebook.com
 snaptu-t3-za-shv-13-prn1.facebook.com
@@ -68236,7 +68315,6 @@ sr-rs.ro-ro.fbjs.facebook.com
 sr-rs.watchhousemdepisodesonline.comwww.ro-ro.fbjs.facebook.comwww.ro-ro.fbjs.facebook.com
 sr-rs.www.facebook.com
 srad.channel11.facebook.com
-srgm.facebook.com
 srmd.facebook.com
 srt.facebook.com
 srt.intern.facebook.com
@@ -69006,7 +69084,6 @@ synthetic-e2e-elbprod-sli-shv-01-fco2.facebook.com
 synthetic-e2e-elbprod-sli-shv-01-fml1.facebook.com
 synthetic-e2e-elbprod-sli-shv-01-fml2.facebook.com
 synthetic-e2e-elbprod-sli-shv-01-fml20.facebook.com
-synthetic-e2e-elbprod-sli-shv-01-fml20g.facebook.com
 synthetic-e2e-elbprod-sli-shv-01-fmx1.facebook.com
 synthetic-e2e-elbprod-sli-shv-01-for1.facebook.com
 synthetic-e2e-elbprod-sli-shv-01-fra3.facebook.com
@@ -69101,7 +69178,6 @@ synthetic-e2e-elbprod-sli-shv-02-del1.facebook.com
 synthetic-e2e-elbprod-sli-shv-02-del2.facebook.com
 synthetic-e2e-elbprod-sli-shv-02-dfw5.facebook.com
 synthetic-e2e-elbprod-sli-shv-02-fra3.facebook.com
-synthetic-e2e-elbprod-sli-shv-02-fra3e.facebook.com
 synthetic-e2e-elbprod-sli-shv-02-fra5.facebook.com
 synthetic-e2e-elbprod-sli-shv-02-frt3.facebook.com
 synthetic-e2e-elbprod-sli-shv-02-frx5.facebook.com
@@ -69160,7 +69236,6 @@ synthetic-e2e-mqtt-edge-shv-01-cpt1.facebook.com
 synthetic-e2e-mqtt-edge-shv-01-del1.facebook.com
 synthetic-e2e-mqtt-edge-shv-01-den4.facebook.com
 synthetic-e2e-mqtt-edge-shv-01-dfw5.facebook.com
-synthetic-e2e-mqtt-edge-shv-01-dfw5w.facebook.com
 synthetic-e2e-mqtt-edge-shv-01-dub4.facebook.com
 synthetic-e2e-mqtt-edge-shv-01-dus1.facebook.com
 synthetic-e2e-mqtt-edge-shv-01-eze1.facebook.com
@@ -69329,7 +69404,6 @@ synthetic-e2e-shivedge-dev-shv-01-tir3.facebook.com
 synthetic-e2e-shivedge-dev-shv-01-tpe1.facebook.com
 synthetic-e2e-shivedge-dev-shv-01-vie1.facebook.com
 synthetic-e2e-shivedge-dev-shv-01-waw2.facebook.com
-synthetic-e2e-shivedge-dev-shv-01-waw2i.facebook.com
 synthetic-e2e-shivedge-dev-shv-01-xsp1.facebook.com
 synthetic-e2e-shivedge-dev-shv-01-xsp2.facebook.com
 synthetic-e2e-shivedge-dev-shv-01-xxd1.facebook.com
@@ -69682,7 +69756,6 @@ thera.facebook.com
 theship.facebook.com
 thetowbesgroup.facebook.com
 thevaccines.alpha.facebook.com
-theworkplace.m.facebook.com
 thf7.channel07.facebook.com
 this.www.facebook.com
 thomas.facebook.com
@@ -69750,7 +69823,6 @@ tools.intern.facebook.com
 tools.jgabbard.devrs104.facebook.com
 tools.secure.facebook.com
 toonsmag.facebook.com
-top.comca3.facebook.com
 toshiba.facebook.com
 touch.beta.facebook.com
 touch.facebook.com
@@ -69930,7 +70002,6 @@ traceroute-fbonly-bgp-01-fra3.facebook.com
 traceroute-fbonly-bgp-01-fra5.facebook.com
 traceroute-fbonly-bgp-01-frt3.facebook.com
 traceroute-fbonly-bgp-01-frx5.facebook.com
-traceroute-fbonly-bgp-01-frx5k.facebook.com
 traceroute-fbonly-bgp-01-gig2.facebook.com
 traceroute-fbonly-bgp-01-gig4.facebook.com
 traceroute-fbonly-bgp-01-gmp1.facebook.com
@@ -70160,7 +70231,6 @@ trans.facebook.com
 translators.facebook.com
 transparency.facebook.com
 transy.facebook.com
-transyi.facebook.com
 trekfederation.facebook.com
 trentu.facebook.com
 trilok.facebook.com
@@ -70257,7 +70327,6 @@ u8jw.channel16.facebook.com
 ua.facebook.com
 ua9t.channel30.facebook.com
 uab.facebook.com
-uabm.facebook.com
 uacomtucson.facebook.com
 uad1.channel35.facebook.com
 uaf.facebook.com
@@ -70343,7 +70412,6 @@ uio.facebook.com
 uis.facebook.com
 uiwtx.facebook.com
 ujtd.channel23.facebook.com
-ujtd7.channel23.facebook.com
 uk-ua.apps.prod.facebook.com
 uk-ua.facebook.com
 uk-ua.fbjs.facebook.com
@@ -70427,7 +70495,6 @@ unisg.facebook.com
 unitec.facebook.com
 united.facebook.com
 unitedway.facebook.com
-unitel.facebook.com
 universaldesign.facebook.com
 universityofmichigan.facebook.com
 uniwestminster.facebook.com
@@ -70543,7 +70610,6 @@ uued.channel30.facebook.com
 uuxt.channel35.facebook.com
 uva.facebook.com
 uvc7.channel30.facebook.com
-uvc77.channel30.facebook.com
 uvic.facebook.com
 uvm-edu.facebook.com
 uvm.facebook.com
@@ -70602,7 +70668,6 @@ v2.kaios-d.facebook.com
 v2.limited.facebook.com
 v2.lookaside.internmc.facebook.com
 v2tn.channel35.facebook.com
-v2tnm.channel35.facebook.com
 v3.b-graph-fallback.facebook.com
 v3.c10r.facebook.com
 v3.connect.facebook.com
@@ -70664,7 +70729,6 @@ vendors.dns.facebook.com
 vendors.fbjs.facebook.com
 ver4.channel30.facebook.com
 vermooooiers.facebook.com
-versterkingi.m.facebook.com
 vertex.facebook.com
 veva.channel23.facebook.com
 vfaq.channel19.facebook.com
@@ -70927,7 +70991,6 @@ weizmann.facebook.com
 welcometolti.facebook.com
 welcometolti.m.facebook.com
 wellesley.facebook.com
-wellsfargo.facebook.com
 wep.facebook.com
 wesleyan.facebook.com
 western.facebook.com
@@ -70936,7 +70999,6 @@ westking.facebook.com
 westminstercollege.facebook.com
 westmont.facebook.com
 westmont.new.facebook.com
-westusa.facebook.com
 westwing.facebook.com
 wfm-service.dns.facebook.com
 wfm-service.fbjs.facebook.com
@@ -70971,7 +71033,6 @@ whatsapp-chatd-edge-shv-01-cph2.facebook.com
 whatsapp-chatd-edge-shv-01-cpt1.facebook.com
 whatsapp-chatd-edge-shv-01-del1.facebook.com
 whatsapp-chatd-edge-shv-01-del2.facebook.com
-whatsapp-chatd-edge-shv-01-del2e.facebook.com
 whatsapp-chatd-edge-shv-01-den2.facebook.com
 whatsapp-chatd-edge-shv-01-den4.facebook.com
 whatsapp-chatd-edge-shv-01-dfw5.facebook.com
@@ -70988,7 +71049,6 @@ whatsapp-chatd-edge-shv-01-fml20.facebook.com
 whatsapp-chatd-edge-shv-01-fmx1.facebook.com
 whatsapp-chatd-edge-shv-01-for1.facebook.com
 whatsapp-chatd-edge-shv-01-fra3.facebook.com
-whatsapp-chatd-edge-shv-01-fra3o.facebook.com
 whatsapp-chatd-edge-shv-01-fra5.facebook.com
 whatsapp-chatd-edge-shv-01-frt3.facebook.com
 whatsapp-chatd-edge-shv-01-frx5.facebook.com
@@ -71194,7 +71254,6 @@ whatsapp-chatd-igd-edge-shv-01-kut2.facebook.com
 whatsapp-chatd-igd-edge-shv-01-lax3.facebook.com
 whatsapp-chatd-igd-edge-shv-01-lcy1.facebook.com
 whatsapp-chatd-igd-edge-shv-01-lga3.facebook.com
-whatsapp-chatd-igd-edge-shv-01-lga3w.facebook.com
 whatsapp-chatd-igd-edge-shv-01-lhr6.facebook.com
 whatsapp-chatd-igd-edge-shv-01-lhr8.facebook.com
 whatsapp-chatd-igd-edge-shv-01-lim1.facebook.com
@@ -71214,7 +71273,6 @@ whatsapp-chatd-igd-edge-shv-01-muc2.facebook.com
 whatsapp-chatd-igd-edge-shv-01-mxp1.facebook.com
 whatsapp-chatd-igd-edge-shv-01-mxp2.facebook.com
 whatsapp-chatd-igd-edge-shv-01-nrt1.facebook.com
-whatsapp-chatd-igd-edge-shv-01-nrt1w.facebook.com
 whatsapp-chatd-igd-edge-shv-01-ord5.facebook.com
 whatsapp-chatd-igd-edge-shv-01-ort2.facebook.com
 whatsapp-chatd-igd-edge-shv-01-otp1.facebook.com
@@ -71599,7 +71657,6 @@ whatsapp-chatd-msgr-edge-shv-02-maa2.facebook.com
 whatsapp-chatd-msgr-edge-shv-02-mia3.facebook.com
 whatsapp-chatd-msgr-edge-shv-02-mrs2.facebook.com
 whatsapp-chatd-msgr-edge-shv-02-mxp1.facebook.com
-whatsapp-chatd-msgr-edge-shv-02-mxp1y.facebook.com
 whatsapp-chatd-msgr-edge-shv-02-nrt1.facebook.com
 whatsapp-chatd-msgr-edge-shv-02-ord5.facebook.com
 whatsapp-chatd-msgr-edge-shv-02-ort2.facebook.com
@@ -72237,7 +72294,6 @@ wit-edge-shv-01-sof1.facebook.com
 wit-edge-shv-01-ssn1.facebook.com
 wit-edge-shv-01-syd2.facebook.com
 wit-edge-shv-01-tir2.facebook.com
-wit-edge-shv-01-tir2y.facebook.com
 wit-edge-shv-01-tir3.facebook.com
 wit-edge-shv-01-tpe1.facebook.com
 wit-edge-shv-01-vie1.facebook.com
@@ -72331,8 +72387,6 @@ wmcarey.facebook.com
 wmgk.channel10.facebook.com
 wmich.facebook.com
 wmlwww.intern.facebook.com
-wmtsymywebmail.facebook.com
-wnco.facebook.com
 wnec.facebook.com
 wnl0.channel24.facebook.com
 wofford.facebook.com
@@ -72493,7 +72547,6 @@ work-47310734.facebook.com
 work-47382841.facebook.com
 work-47482391.facebook.com
 work-47997329.m.facebook.com
-work-48129281o.facebook.com
 work-48216015.facebook.com
 work-48475825.facebook.com
 work-48776440.facebook.com
@@ -72519,7 +72572,6 @@ work-53921833.facebook.com
 work-53921833.m.facebook.com
 work-54229167.facebook.com
 work-55048370.facebook.com
-work-55437442.facebook.com
 work-55599733.facebook.com
 work-56060673.facebook.com
 work-56382074.facebook.com
@@ -72550,7 +72602,6 @@ work-62088535.facebook.com
 work-62219686.facebook.com
 work-62537730.facebook.com
 work-62664114.facebook.com
-work-62664114o.facebook.com
 work-62746722.facebook.com
 work-62941055.facebook.com
 work-62941055.m.facebook.com
@@ -72964,17 +73015,11 @@ www-prod-shv-12-prn2.facebook.com
 www-prod-shv-13-lla1.facebook.com
 www.0.facebook.com
 www.02.01.snc1.facebook.com
-www.66-220-144-129.mail-mail.facebook.com
-www.66-220-144-137.mail-mail.facebook.com
 www.68.209.1.0.facebook.com
 www.69-171-232-143.mail-mail.facebook.com
-www.69-171-232-84.mail-mail.facebook.com
-www.69-171-232-86.mail-mail.facebook.com
-www.69-171-244-125.mail-mail.facebook.com
 www.87.224.141.php.zero.facebook.com
 www.a.c.c.facebook.com
 www.aap.lite.facebook.com
-www.aboitiz.facebook.com
 www.account-control.facebook.com
 www.af-za.fbjs.facebook.com
 www.af-za.ro-ro.fbjs.facebook.com
@@ -72983,7 +73028,6 @@ www.alex.c.facebook.com
 www.alpha.facebook.com
 www.amol.a.c.c.facebook.com
 www.an.facebook.com
-www.anycast-control-ext3-shv-01-any2.facebook.com
 www.apps.cs-cz.bg-bg.fbjs.facebook.com
 www.apps.facebook.com
 www.apps.prod.facebook.com
@@ -72995,8 +73039,6 @@ www.ar-ar.prod.facebook.com
 www.ar-ar.pt-pt.ro-ro.fbjs.facebook.com
 www.ar-ar.youghaluniteda.f.c.facebook.com
 www.ar-ar.zh-cn.hu-hu.fbjs.facebook.com
-www.as-in.facebook.com
-www.attachments.facebook.com
 www.az-az.developers.prod.facebook.com
 www.bankasya.0.facebook.com
 www.beta.facebook.com
@@ -73007,13 +73049,11 @@ www.business.facebook.com
 www.c.c.facebook.com
 www.c.facebook.com
 www.ca-es.ro-ro.fbjs.facebook.com
-www.chat-e2ee-ig-p42.fallback.c10r.facebook.com
 www.chat-e2ee.fallback.c10r.facebook.com
 www.cinyour.facebook.com
 www.cinyourrc.facebook.com
 www.ck.connect.facebook.com
 www.clientsidetesticici.facebook.com
-www.cloud-x2p-edge-http-shv-02-mxp1.facebook.com
 www.com.tr.0.facebook.com
 www.conneclogin.connect.facebook.com
 www.connect.connect.facebook.com
@@ -73042,43 +73082,9 @@ www.dewey-lfs.vip.facebook.com
 www.dewey.vip.facebook.com
 www.dgw-mini.c10r.facebook.com
 www.dns.facebook.com
-www.dohproxy-shv-01-akl1.facebook.com
-www.dohproxy-shv-01-jnb1.facebook.com
 www.e.zero.facebook.com
 www.ebudy.com.0.facebook.com
-www.edge-atlas-shv-01-hkt1.facebook.com
-www.edge-atlas-shv-02-qro1.facebook.com
 www.edge-chat.facebook.com
-www.edge-dgw-mini-shv-01-dub4.facebook.com
-www.edge-dgw-mini-shv-02-frt3.facebook.com
-www.edge-fblite-ws-p1-shv-01-cgk1.facebook.com
-www.edge-fwdproxy-3-bgp-01-iad3.facebook.com
-www.edge-fwdproxy-3-bgp-02-hkg4.facebook.com
-www.edge-iglite-p3-shv-02-lga3.facebook.com
-www.edge-iglite-p42-shv-01-dfw5.facebook.com
-www.edge-latest-shv-01-bom1.facebook.com
-www.edge-msgr-latest-shv-02-arn2.facebook.com
-www.edge-msgr-latest-shv-02-ort2.facebook.com
-www.edge-mws-l-shv-02-maa2.facebook.com
-www.edge-mws-shv-01-cpt1.facebook.com
-www.edge-mws-shv-03-sin6.facebook.com
-www.edge-rtp-relay-40000-shv-01-sjc3.facebook.com
-www.edge-secure-shv-02-mrs2.facebook.com
-www.edge-star-mini-shv-01-atl3.facebook.com
-www.edge-star-mini-shv-01-lis1.facebook.com
-www.edge-star-mini6-shv-02-dfw5.facebook.com
-www.edge-star-shv-01-sju1.facebook.com
-www.edge-star-shv-02-frt3.facebook.com
-www.edge-stun-shv-01-dub4.facebook.com
-www.edge-synthetic-e2e-shv-02-iad3.facebook.com
-www.edge-turnservice-shv-01-man2.facebook.com
-www.edge-xwf-p3-shv-03-sin6.facebook.com
-www.edge-z-m-mini-shv-01-ham3.facebook.com
-www.edge-z-p1-shv-01-ist1.facebook.com
-www.edgeray-cloudgaming-shv-01-zrh1.facebook.com
-www.edgeray-cloudgaming-shv-02-gru1.facebook.com
-www.edgeray-cloudgaming-shv-02-mrs2.facebook.com
-www.edgeray-turn-msgr-shv-01-itm1.facebook.com
 www.ektebeay7aja.www.facebook.com
 www.el-gr.fbjs.facebook.com
 www.en-gb.facebook.com
@@ -73120,7 +73126,6 @@ www.fb.alpha.facebook.com
 www.fb.beta.facebook.com
 www.fb.m.alpha.facebook.com
 www.fb.m.beta.facebook.com
-www.fbcromwelledge-bgp-02-atl3.facebook.com
 www.fbjs.facebook.com
 www.fbjs.facebook.fbjs.facebook.com
 www.fi-fi.hide.lite.facebook.com
@@ -73142,10 +73147,8 @@ www.google.0.facebook.com
 www.google.facebook.com
 www.google.fbjs.facebook.com
 www.graph.facebook.com
-www.gws-api-sandbox.fbjs.facebook.com
 www.ha.lite.facebook.com
 www.hazembaz.facebook.com
-www.helen.facebook.com
 www.hi-in.es-la.fbjs.facebook.com
 www.hi-in.th-th.fbjs.facebook.com
 www.hr-hr.google.fbjs.facebook.com
@@ -73164,7 +73167,6 @@ www.intern.facebook.com
 www.interngraph-entry-regional.vvv.facebook.com
 www.internmc.facebook.com
 www.inyour.facebook.com
-www.iorg-fba-edge-shv-02-dfw5.facebook.com
 www.is-is.fbjs.facebook.com
 www.it-it.en-gb.ro-ro.fbjs.facebook.com
 www.it-it.es-es.prod.facebook.com
@@ -73174,7 +73176,6 @@ www.it-it.fr-fr.ro-ro.fbjs.facebook.com
 www.it-it.hi-in.fbjs.facebook.com
 www.it-it.it-it.fbjs.facebook.com
 www.it-it.ja-jp.ro-ro.fbjs.facebook.com
-www.it-it.pt-br.de-de.prod.facebook.com
 www.it-it.pt-pt.fbjs.facebook.com
 www.it-it.ror-ro.fbjs.facebook.com
 www.it-it.th-th.ro-ro.fbjs.facebook.com
@@ -73192,19 +73193,12 @@ www.ko-kr.developers.prod.facebook.com
 www.ku-tr.nl-nl.fr-fr.prod.facebook.com
 www.latest.c10r.facebook.com
 www.latest.facebook.com
-www.leap.facebook.com
-www.lert-api-shv-01-tpe1.facebook.com
 www.lisp4.facebook.com
 www.lisp6.facebook.com
 www.lite.facebook.com
 www.lite.lite.facebook.com
 www.lite.lite.lite.facebook.com
 www.lithium.facebook.com
-www.livestream-edgetee-upload-shv-02-gru1.facebook.com
-www.livestream-edgetee-upload-shv-02-hkg4.facebook.com
-www.livestream-edgetee-ws-upload-staging-shv-01-pnq1.facebook.com
-www.livestream-edgetee-ws-upload-staging-shv-03-sin6.facebook.com
-www.livinggoods.m.facebook.com
 www.lm.prod.facebook.com
 www.log.in.lite.facebook.com
 www.login.facebook.com
@@ -73221,10 +73215,6 @@ www.m.intern.facebook.com
 www.m.internmc.facebook.com
 www.m.lite.facebook.com
 www.m.prod.facebook.com
-www.m.pt-br.prod.facebook.com
-www.microsite-edge-shv-01-prg1.facebook.com
-www.microsite-edge-shv-01-sju1.facebook.com
-www.microsite-edge-shv-02-lhr8.facebook.com
 www.ms-my.fbjs.facebook.com
 www.ms-my.prod.facebook.com
 www.ms-my.pt-br.lite.lite.facebook.com
@@ -73244,11 +73234,7 @@ www.nl-nl.prod.facebook.com
 www.nl-nl.roro.fbjs.facebook.com
 www.nn-no.hi-in.fbjs.facebook.com
 www.o.facebook.com
-www.oculus-verts-shv-02-sof1.facebook.com
-www.ondemand-edge-shv-01-cdg2.facebook.com
-www.ondemand-edge-shv-01-los2.facebook.com
 www.other.test.facebook.com
-www.page-https-www.facebook.com
 www.pastebaneasa.rowww.facebook.com
 www.pinterest.comwww.facebook.com
 www.pl-pl.de-de.prod.facebook.com
@@ -73261,7 +73247,6 @@ www.pl-pl.ru-ru.pl-pl.lite.facebook.com
 www.pl-pl.tr-tr.prod.facebook.com
 www.presto.vip.facebook.com
 www.prod.facebook.com
-www.prod.new.facebook.com
 www.prod.scgraph.facebook.com
 www.prod.t.facebook.com
 www.prod.vvv.facebook.com
@@ -73292,8 +73277,6 @@ www.ru-ru.prod.facebook.com
 www.runningtotravel.facebook.com
 www.s-static.ak.facebook.com
 www.scgraph.facebook.com
-www.secure-edge-latest-shv-01-sea1.facebook.com
-www.secure-edge-latest-shv-02-frx5.facebook.com
 www.secure.alpha.facebook.com
 www.secure.beta.facebook.com
 www.secure.facebook.com
@@ -73306,7 +73289,6 @@ www.sims.vvv.facebook.com
 www.sopranas62.facebook.com
 www.sr-rs.facebook.com
 www.staging.scgraph.facebook.com
-www.static-dev.facebook.com
 www.static.ak.facebook.com
 www.sv-se.es-es.prod.facebook.com
 www.sv-se.es-la.prod.facebook.com
@@ -73361,8 +73343,6 @@ www.svcscm.rampart044.rampart.facebook.com
 www.svcscm.rampart045.rampart.facebook.com
 www.svn.vip.facebook.com
 www.symsrv.vip.facebook.com
-www.synthetic-e2e-elbprod-sli-shv-01-dub4.facebook.com
-www.synthetic-e2e-elbprod-sli-shv-02-maa2.facebook.com
 www.tala.or.thwww.facebook.com
 www.te-in.developers.prod.facebook.com
 www.te-in.it-it.register.lite.facebook.com
@@ -73382,7 +73362,6 @@ www.tps.facebook.com
 www.tr-tr.es-la.prod.facebook.com
 www.tr-tr.fbjs.facebook.com
 www.tr-tr.prod.facebook.com
-www.traceroute-fbonly-bgp-01-dub4.facebook.com
 www.tran.facebook.com
 www.trunkstable.facebook.com
 www.turkcell-imbenim.0.facebook.com
@@ -73399,14 +73378,6 @@ www.vybaveniprouklid.czwww.facebook.com
 www.walyaung.facebook.com
 www.watchhousemdepisodesonline.comwww.ro-ro.fbjswww.ro-ro.fbjs.facebook.com
 www.web.facebook.com
-www.whatsapp-chatd-igd-edge-shv-01-lax3.facebook.com
-www.whatsapp-chatd-msgr-edge-shv-01-lax3.facebook.com
-www.whatsapp-chatd-msgr-edge-shv-01-sju1.facebook.com
-www.whatsapp-chatd-msgr-mini-edge-shv-02-mrs2.facebook.com
-www.whatsapp-chatd-msgr-p4-edge-shv-01-iev1.facebook.com
-www.wit-edge-shv-01-atl3.facebook.com
-www.wit-edge-shv-01-for1.facebook.com
-www.work-79612588.facebook.com
 www.ww.lite.facebook.com
 www.www.facebook.com
 www.www.lite.facebook.com
@@ -73432,7 +73403,6 @@ www2.dns.facebook.com
 www2.facebook.com
 www2.fbjs.facebook.com
 wwwa.facebook.com
-wwwe.lisp4.facebook.com
 wwww.facebook.com
 wwwwww.facebook.com
 wwwwww.lite.facebook.com
@@ -73455,7 +73425,6 @@ xc7e.channel20.facebook.com
 xcellencerealty.facebook.com
 xchange.facebook.com
 xdg9.channel23.facebook.com
-xek.facebook.com
 xerox.facebook.com
 xerox.prod.facebook.com
 xfia.channel30.facebook.com
@@ -73468,7 +73437,6 @@ xing.facebook.com
 xjts.channel10.facebook.com
 xkqz.channel35.facebook.com
 xku2.channel13.facebook.com
-xlq.facebook.com
 xmpp-shv-01-frc3.facebook.com
 xmpp-shv-04-frc3.facebook.com
 xmpp-shv-05-atn1.facebook.com
@@ -73798,7 +73766,6 @@ zh-tw.zh-tw.fbjs.facebook.com
 zh.lite.facebook.com
 zitecromania.facebook.com
 ziti.channel30.facebook.com
-zizoo.facebook.com
 zjts.channel13.facebook.com
 zm.c10r.facebook.com
 zmgu.channel01.facebook.com
